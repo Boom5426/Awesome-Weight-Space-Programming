@@ -91,10 +91,14 @@ assert.ok(foundation.get("count").textContent.includes(fastFoundationCount+" mat
 
 const reports=harness("index.html","?branch=resources&leaf=reports");
 assert.equal(reports.evaluate("group"),"reports");
-assert.equal(cards(reports),9);
+const reportCount=ENTRIES.filter(e=>e.group==="reports").length;
+assert.ok(reportCount>0);
+assert.equal(cards(reports),Math.min(24,reportCount));
 const tools=harness("index.html","?branch=resources&leaf=tools");
 assert.equal(tools.evaluate("group"),"resources");
-assert.equal(cards(tools),6);
+const toolCount=ENTRIES.filter(e=>e.group==="resources").length;
+assert.ok(toolCount>0);
+assert.equal(cards(tools),Math.min(24,toolCount));
 
 const chinese=harness("index.html","?lang=zh&group=weight-centric&q=权重");
 assert.equal(chinese.document.documentElement.lang,"zh");

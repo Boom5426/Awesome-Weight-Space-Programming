@@ -4,7 +4,7 @@
 
 **收录标准：** 能够为权重读取或写入、跨模型计算迁移、多次更新的组合、旧能力保留等问题提供具体、可验证的思路。没有明确关联的一般微调、压缩与优化工作不纳入。下文的“潜在启发”是研究假设，不是已得到验证的 WSP 结论。
 
-**当前收录：** 76 篇论文，6 条研究线。在原有 21 篇基础上进行多关键词系统补充，仅保留能提出可检验权重编程启发的文献。已在[主仓库相关工作](../README_zh.md#related-research)收录的论文不在此重复列出。
+**当前收录：** 77 篇论文，6 条研究线。在原有 21 篇基础上进行多关键词系统补充，仅保留能提出可检验权重编程启发的文献。已在[主仓库相关工作](../README_zh.md#related-research)收录的论文不在此重复列出。
 
 ## 阅读路线
 
@@ -123,6 +123,8 @@
 ## 权重算术、合并与干扰
 
 *多个参数变化如何组合，才能避免破坏已有能力？*
+
+- **[One Offset, Many Models: A Weight-Space Audit of Decision Models](https://arxiv.org/abs/2611.39674)**（arXiv 预印本 2026）。**核心思路：**将已发布微调模型的权重更新拆分为常量偏移（更新作用于校准输入均值的结果）与依赖输入的剩余部分。31 个决策模型发布的偏移可以互换，其平均值无需训练即可使未改动的基座在 Decision Index 上提升 8.8 至 10.5 分。 **对未来权重编程的启发：**评估权重程序收益时，可用共享常量偏移作为参照，因为相当一部分决策收益不需要依赖提示内容的计算。结果仅覆盖单一提示下的决策基准，未检验广泛的能力保持。 [[代码](https://github.com/knoveleng/one-offset)] ![GitHub stars](https://img.shields.io/github/stars/knoveleng/one-offset.svg?logo=github&label=Stars)
 
 - **[Latent Merger: Latent-Space Composition of Hypernetwork-Generated LoRAs](https://arxiv.org/abs/2611.33048)**（arXiv 预印本 2026）。**核心思路：**学习型合并器先组合超网络潜变量，再解码为固定秩 LoRA；其几何结构不同于直接微调的适配器。 **对未来权重编程的启发：**检验共享编辑生成器是否提供更合适的组合空间；学习型潜合并不能等同于任意程序的直接相加。
 

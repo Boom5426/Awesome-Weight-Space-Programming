@@ -5,9 +5,75 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 
 本表整理原始来源报告的证据，并非独立复现实验。修复现有功能不等于安装此前缺失的能力。
 
-**Coverage:** 63 direct-WSP papers; 57 source-checked examples; 6 metadata-only entries.
+**Coverage:** 69 direct-WSP papers; 63 source-checked examples; 6 metadata-only entries.
 
 ## Source-checked examples / 已核对来源的案例
+
+### [Edits Without Abilities](https://arxiv.org/abs/2611.39858v1)
+
+- **Model / 对象:** Qwen3.5-0.8B vision-language model on six handwriting, document OCR, table-extraction and visual-math tasks; Claude Opus 5.5 agent in twelve runs.
+- **Intervention / 干预:** Agent writes closed-form edits (last-layer readout corrections, position-keyed rank-1 updates, gated neurons, gated steering) under 10 to 50 forward-pass budgets; embeddings, output head and final norm are locked.
+- **Reported outcome / 结果:** Private-set CER falls by up to 46% on English OCR and 20% on Arabic handwriting, mostly through output-format and convention changes. No edit adds reading ability, table extraction does not improve, and MathVision accuracy falls from 24.8% to 19.9% and 17.1%.
+- **Comparisons / 对照:** Unedited base under a frozen paired protocol on private test sets; rule-based formatting fixes measured on practice data only. No prompting or fine-tuning baseline on the private sets.
+- **Old capability / 保持:** One cross-task check: an Arabic-handwriting edit scores 27.6% versus 24.8% on MathVision, within noise. Other tasks are not measured.
+- **Transfer / 迁移:** One host model and one agent; edits are task-specific and reuse across models is not tested.
+- **Evidence boundary / 证据边界:** Preprint; two runs per task, single private evaluations mostly under sampling, and budget pairs that also differ in effort or split. Closed-form linear solves are the main tool, and the authors call the try-check-patch loop fitting by another name: development gains shrink on holdout, and holdout misuse occurred in 8-pair tasks. Where rule-based fixes existed, they matched or beat the edits on practice data.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
+
+### [Bench the Weights](https://arxiv.org/abs/2611.37936v1)
+
+- **Model / 对象:** 42 public pretrained networks from seven domains (about 1M to 230M parameters), each with two or three injected bugs; 19 frontier models as solver agents.
+- **Intervention / 干预:** Solver agent locates and reverses structural bugs by direct weight edits within 25 minutes, 50 forward passes on dev examples and a 3% edit cap, without gradients or training.
+- **Reported outcome / 结果:** GPT-6.2 Astra recovers 80.0% of lost performance and solves 30 to 31 of 42 problems; most models recover 10% to 38%. Agents usually locate the bugs but often undo correct edits that do not yet raise the score.
+- **Comparisons / 对照:** Problems must defeat shortcut fixes (deleting, averaging or refitting a layer recovers under 50%, undoing one bug under 20%) and admit an exact reference repair; time, reasoning-effort and harness ablations on nine problems.
+- **Old capability / 保持:** Scores recovery of each network's own task metric on a hidden split; no separate check of other behaviors.
+- **Transfer / 迁移:** Spans seven domains, but every repair is specific to one problem and the bugs come from one structural family.
+- **Evidence boundary / 证据边界:** Preprint; two seeds per model, bugs designed by agents (mainly Claude Opus 5.5, Claude Fable 5.1 and GPT-6 Astra) and networks of at most 230M parameters. Closed-form computations, including least squares, are permitted. Each repair is guided by up to 50 dev forward passes and scored once on a hidden split; time changes results strongly (Gemini 4 Neon 25% to 83% at two hours on nine problems). The 42 problems are scheduled for release on 8 December.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
+
+### [WEBench](https://arxiv.org/abs/2611.37841v2)
+
+- **Model / 对象:** Small constructed and learned networks (learned up to about 400K parameters, constructed up to about 2.4M) in 210 tasks; GPT-6-Astra on all 1,461 scored instances and seven more models on 30.
+- **Intervention / 干预:** Solver writes analysis programs over supplied weights to construct, repair, edit, compress, convert, merge, adapt, read, diagnose or verify networks, with no training or output fitting and at most 50 network runs.
+- **Reported outcome / 结果:** GPT-6-Astra passes 1,218 of 1,461 scored instances (83%, family-resampled 95% interval 75% to 91%) and all 448 weight-determined instances; 241 of 243 failures are on learned weights, 228 of them graded on unseen real data.
+- **Comparisons / 对照:** Each qualified instance defeats a fixed suite of simple procedures and has a reference answer, leak audit and guessing check; short 2 to 40 line programs solve several failing families. On 30 hard instances Astra 6.2 passes 29 versus 13 for Astra.
+- **Old capability / 保持:** Edit and merge specifications grade agreement with the source networks outside the targeted change; no broader retention measure.
+- **Transfer / 迁移:** Tests rare activation units, million-step recurrences and at least three instances per task, mostly on different networks; no target is a large language model.
+- **Evidence boundary / 证据边界:** Preprint v2. Tasks were hardened adaptively against Astra and families were added while its failures were studied, so pass rates describe this curated set; counting 149 unscored misses lowers the rate to 76%. Each instance is attempted once without hidden-test feedback. Claude Fable 5.2 helped build tasks before being evaluated, and the 30-instance comparison selects Astra's worst tasks under differing harnesses.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
+
+### [Steering Out of the Loop](https://arxiv.org/abs/2611.38097v1)
+
+- **Model / 对象:** Qwen3.5-0.8B on MATH-500, GSM8K, MMLU-Pro math/health and MedQA; flag checks on Qwen3.5-2B.
+- **Intervention / 干预:** Rebuilds the published agent edit (64 columns in two MLP output matrices) and reruns the task with two frontier agents (50 forward passes, no test data), then reads correct answers against an eight-fix decoding reach.
+- **Reported outcome / 结果:** Thinking off with no weight change recovers 93% of the reproduced MATH-500 gain (7.6% to 51.7%). 97.7% of the edit's correct answers on always-looping problems lie within the decoding reach, and matched thinking-off sampling solves 21 [9, 33] more problems beyond it.
+- **Comparisons / 对照:** Eight decoding-only fixes, the unedited model resampled, a mean-difference textbook edit, fine-tunes on the model's own answers, self-training, a 9B-distilled positive control and token-matched majority voting.
+- **Old capability / 保持:** Not a retention study. Transferred unchanged to MedQA, the edit gains 3.5 points, only 1.5 [-0.04, 3.2] more than sampling at T=1.0.
+- **Transfer / 迁移:** Frontier-agent edits gain 35.1 and 25.7 MATH-500 points but stay 5.9 and 15.4 points below thinking off; on Qwen3.5-2B only the flag runs, on a textbook edit.
+- **Evidence boundary / 证据边界:** Preprint; one 0.8B main model, one published edit run and one run per frontier agent. One strict sample of the edit still beats the best decoding fix by 3.1–9.3 points, but thinking-off voting at no more tokens matches or beats it on MATH-500 and GSM8K, though not on MMLU-Pro math. On MATH-500 the test only bounds additions, and several reading rules were fixed after part of the data was known.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
+
+### [OpenWSP](https://arxiv.org/abs/2611.36676v1)
+
+- **Model / 对象:** 152 tasks (168 scored cells) on 14 public 360M–1.7B checkpoints from five open families plus 27 author fine-tunes; eleven agent configurations.
+- **Intervention / 干预:** Agents inspect permutation-disguised weights in a sandboxed kernel with forward-pass budgets and no gradients, then answer read questions or submit replaced tensors for edit and skill tasks.
+- **Reported outcome / 结果:** GPT-6.1 Sol leads with an improvement index of 51.0 [45.2, 57.1]; Claude Opus 5.5 scores 37.6 and the best open-weights agent, Qwen3.8-27B, 7.5. No agent averages above 3.2 on function completion.
+- **Comparisons / 对照:** Unedited models for edit and skill tasks, weights-withheld guesses for read tasks, weights-only versus forward-pass variants, and hand-design, one-step and search rule variants.
+- **Old capability / 保持:** Edit tasks penalize collateral damage (math accuracy kept after backdoor removal; unaffected words and text loss for word associations). Skill tasks do not measure retention.
+- **Transfer / 迁移:** Compares agents across five model families and 76 skills; a second model that already has the skill helps none of the four strongest agents. Edit reuse across hosts is not tested.
+- **Evidence boundary / 证据边界:** Preprint; one run per agent per cell, refused runs score 0, and agents use different interfaces. Main skill tasks allow any computation except gradients (closed-form fits and search with up to 50 practice-set passes), and the strongest agents score far lower under hand-design rules. The agent harness is not yet released, and HumanEval and grade-school math held-out items are public.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
+
+### [WeightRec](https://arxiv.org/abs/2611.36398v1)
+
+- **Model / 对象:** SASRec, GRU4Rec and BERT4Rec (64-dimensional tied embeddings) on Amazon Beauty, Toys and MovieLens-1M, three seeds each; the editor is the open-weight LLM hy4.
+- **Intervention / 干预:** Agent writes symbolic row, bias, rank-one and ablation edits whose values come from feedback statistics, keeps an edit only if it gains on later feedback, and re-materializes the edit chain as feedback arrives.
+- **Reported outcome / 结果:** A single update raises NDCG@10 by 60% on average over the unedited model, versus 19% for the best re-tuned correction and 29% for fine-tuning. After three streaming steps it beats incremental fine-tuning by 25% on average (28% as a plug-in after fine-tuning).
+- **Comparisons / 对照:** Full, incremental and cumulative fine-tuning, prior shift, PDA, folding-in, genre initialization, a fixed editor stacking corrections, and random edit search with 20 or 100 evaluations.
+- **Old capability / 保持:** Reports aggregate accuracy for later, disjoint test users; retention of earlier-period behaviour is not measured separately.
+- **Transfer / 迁移:** One edit language and prompt serve three backbones and three datasets. Programs re-materialize on new feedback and on fine-tuned weights of the same model; cross-model program reuse is not tested.
+- **Evidence boundary / 证据边界:** Preprint; gains concentrate on new and rarely seen items and sit on small absolute values (Amazon NDCG@10 about 1–2%). On MovieLens-1M fine-tuning beats the single update with BERT4Rec (7.60 vs 7.11), and the standalone stream is significant for one of three backbones. Each round allows 20 ideas and up to 80 validation evaluations, and plug-in results include gradient fine-tuning.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
 ### [AME](https://arxiv.org/abs/2611.34036v1)
 
@@ -119,15 +185,15 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 - **Evidence boundary / 证据边界:** alphaXiv manuscript, not a confirmed arXiv publication. Small dependent intervention pools and architecture-sensitive edit banks limit conclusions; no-op detection can fail badly.
 - **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** manuscript
 
-### [FWSP](https://arxiv.org/abs/2611.34612v1)
+### [FWSP](https://arxiv.org/abs/2611.34612v2)
 
-- **Model / 对象:** Thirteen models across five modalities; DINOv2-Base for blind routing and DeepSeek-R1-0528-8B for reasoning calibration.
-- **Intervention / 干预:** Deterministic probing, localization, closed-form operators and paired verification; a separate hybrid variant adds gradient-trained LoRA.
-- **Reported outcome / 结果:** On 18 structured DINOv2 trials, exact operator dispatch is 15/18 (83.3%) versus 6/18 (33.3%) for a 27B tool router.
-- **Comparisons / 对照:** Same-library 8B/27B agents, random routing, exhaustive operator search, MeZO and budget-forcing comparisons.
+- **Model / 对象:** Twenty-three models across six modalities, from 50K networks to 12B DiTs, 27B LLMs and FP8 MoEs. DINOv2-Base for blind routing, DeepSeek-R1-0528-8B for reasoning calibration and Qwen3-4B with four RL-trained domain teachers for multi-teacher synthesis.
+- **Intervention / 干预:** Deterministic probing, localization, closed-form weight fitting (O1-O4, including ridge patches and activation-covariance multi-teacher merging), protected subspace edits and paired verification; a separate hybrid variant adds gradient-trained LoRA.
+- **Reported outcome / 结果:** On 18 structured DINOv2 trials, exact operator dispatch is 15/18 (83.3%) versus 6/18 (33.3%) for a 27B tool router. Closed-form merging of four RL teachers reaches a 70.30% four-domain test average, against 68.78-71.43% quoted for RL multi-teacher distillation.
+- **Comparisons / 对照:** Same-library 8B/27B agents, random routing, exhaustive operator search, MeZO, test-time adaptation, budget forcing, task-arithmetic and RegMean-style merging, and published RL distillation results.
 - **Old capability / 保持:** Uses retention guards; some calibration subsets fail verification, so passing-subset results must remain conditional.
 - **Transfer / 迁移:** Tests fixed routing thresholds on other faults/models and a frozen reasoning patch across tasks and HF/vLLM backends.
-- **Evidence boundary / 证据边界:** Preprint; comparisons cover structured faults and open 8B/27B editors, not all frontier hypothesis discovery. Frozen-feature limits remain; the hybrid LoRA arm uses gradients.
+- **Evidence boundary / 证据边界:** Preprint v2; comparisons cover structured faults and open 8B/27B editors, not all frontier hypothesis discovery. O4 patches and multi-teacher merging are closed-form supervised fits to labels or to RL-trained teachers' activations. A 1,024-item validation pool chose the merging configuration, and RL baselines are quoted from published tables. Frozen-feature limits remain, and the hybrid LoRA arm uses gradients.
 - **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
 ### [Kolpona](https://arxiv.org/abs/2611.33973v1)
@@ -163,7 +229,7 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 - **Evidence boundary / 证据边界:** Preprint; chunked responses and an explicit accuracy-loss hint matter. The discovered correction resembles an existing quantization rule and does not outperform calibrated PTQ.
 - **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
-### [Robot Foundation Model Repair](https://arxiv.org/abs/2611.31715v1)
+### [Robot Foundation Model Repair](https://arxiv.org/abs/2611.31715v2)
 
 - **Model / 对象:** 3.35B-parameter pi0.5 policy in RoboTwin 2.0 simulation, including a task-fine-tuned basket checkpoint.
 - **Intervention / 干预:** Claude writes state-triggered corrective movements into two near-silent action-expert neurons, changing about 6,000 parameters without training.
@@ -218,15 +284,15 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 - **Evidence boundary / 证据边界:** Preprint; four edits are accepted across five generations, with no gain in the fifth. Repeated gate selection and one model/domain limit claims about open-ended improvement.
 - **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
-### [PAWP-TTS](https://arxiv.org/abs/2611.29455v1)
+### [PAWP-TTS](https://arxiv.org/abs/2611.29455v2)
 
 - **Model / 对象:** A trained 1.49M-parameter English/Nepali TTS model; compact 281K models provide architecture comparisons.
-- **Intervention / 干预:** Activation-guided post-training weight edits target pauses and pronunciation; the acoustic model itself was trained conventionally.
-- **Reported outcome / 结果:** A 96-weight pause edit shows 27:1 duration selectivity, but does not establish accuracy improvement beyond matched controls.
+- **Intervention / 干预:** ROME-style rank-1 edits (covariance-whitened class-mean key, validation-swept scale), proposed with an AI research agent, target pauses and pronunciation; the acoustic model itself was trained conventionally.
+- **Reported outcome / 结果:** A 96-weight pause edit shows 27:1 duration selectivity but no accuracy gain beyond a matched random edit. A Nepali-gated nasal edit leaves its target confusion rate unchanged (41.07%).
 - **Comparisons / 对照:** Matched-norm random edits, same-parameter gradient fine-tuning, validation-selected global bias and untouched test utterances.
-- **Old capability / 保持:** Shared edits can hurt both languages; language-gated residuals isolate the measured collateral effects.
+- **Old capability / 保持:** An unconstrained shared edit raises PER in both languages (NE +1.22%, EN +1.75%). Edits inside the Nepali-gated residual leave English unchanged by construction, an architectural guarantee rather than measured retention.
 - **Transfer / 迁移:** Evaluates bilingual utterances, not cross-checkpoint reusable programs.
-- **Evidence boundary / 证据边界:** Preprint; label/version artifacts and phonology errors explain apparent editing targets. Synthesis quality and compactness gains must not be attributed to WSP.
+- **Evidence boundary / 证据边界:** Preprint v2; weight-editing results are exploratory, uncorrected for multiple comparisons, and no listening test has been run. Label/version artifacts and frontend phonology choices explain apparent editing targets. Synthesis quality and compactness gains must not be attributed to WSP.
 - **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
 ### [Self-WSP](https://arxiv.org/abs/2611.28833v1)
@@ -317,7 +383,7 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 - **Evidence boundary / 证据边界:** arXiv preprint and source-reported results, not independently reproduced. The main gain targets a specific looping failure mode; eight accepted edits do not establish open-ended acquisition of new skills or indefinite self-improvement.
 - **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
-### [WeightCode](https://arxiv.org/abs/2611.25476)
+### [WeightCode](https://arxiv.org/abs/2611.25476v2)
 
 - **Model / 对象:** SCAN sequence model; BabyAI policy; ImageNet ResNet-18; independently trained ViTs
 - **Intervention / 干预:** Frozen LLM writes a reusable executable program p(W,I), without gradient training.
@@ -325,7 +391,7 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 - **Comparisons / 对照:** Eight fine-tuning comparisons on ImageNet with matched information and preservation constraints.
 - **Old capability / 保持:** Original SCAN commands and BabyAI navigation were retained; six successive ViT programs preserve previously installed noise robustness.
 - **Transfer / 迁移:** Ten programs rerun on five independently trained ViTs retain 83–110% of source gains on average; fixed ΔW transfers do not reproduce the gains.
-- **Evidence boundary / 证据边界:** arXiv v1 reports tested SCAN, BabyAI and ImageNet models; not evidence of architecture-independent transfer or new skills in every foundation model.
+- **Evidence boundary / 证据边界:** arXiv v2 reports tested SCAN, BabyAI and ImageNet models; not evidence of architecture-independent transfer or new skills in every foundation model.
 - **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
 ### [WSP Beyond Transformers](https://arxiv.org/abs/2611.22055)

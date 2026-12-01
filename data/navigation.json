@@ -13,6 +13,8 @@
           "name": "Capability installation & adaptation",
           "name_zh": "能力安装与反馈适应",
           "ids": [
+            "edits-without-abilities",
+            "weightrec",
             "weightcode",
             "weightloop",
             "language-models-rewrite-own-weights",
@@ -96,6 +98,10 @@
           "name": "Benchmarking editors",
           "name_zh": "编辑器评估",
           "ids": [
+            "bench-the-weights",
+            "webench",
+            "steering-out-of-the-loop",
+            "openwsp",
             "wsp-scope",
             "iwibench",
             "weightbench",

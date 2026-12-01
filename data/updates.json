@@ -2,6 +2,11 @@
   "version": 1,
   "updates": [
     {
+      "date": "2026-12-01",
+      "en": "Added 11 entries: six direct-WSP papers (three benchmarks of weight editors, a decoding-control audit of the *Sparks* math repair, edit programs for recommenders, and a negative result on a small vision-language model), one weight-centric paper, two related repair baselines and two reports, including the community-suggested *Knowing Is Not Committing* ([#18](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/18)). Moved FWSP, PAWP-TTS, WeightCode and Robot Foundation Model Repair to their latest arXiv versions and added OpenWSP to Start Here; see the [dated review](docs/literature-update-2026-12-01.md).",
+      "zh": "新增 11 条：直接 WSP 论文 6 篇（3 个权重编辑基准、1 项对 *Sparks* 数学修复的解码对照审计、推荐模型的编辑程序，以及小型视觉语言模型上的负面结果），权重相关研究 1 篇，相关修复基线 2 篇，报告 2 篇，其中包括社区推荐的 *Knowing Is Not Committing*（[#18](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/18)）。FWSP、PAWP-TTS、WeightCode 和机器人基础模型修复已更新到 arXiv 最新版本，入门表格加入 OpenWSP；详见[本轮整理](docs/literature-update-2026-12-01.md)。"
+    },
+    {
       "date": "2026-11-26",
       "en": "Expanded the 26 November update with 25 additional papers/manuscripts: 11 direct-WSP items, 9 weight-centric papers and 5 related foundations. Reduced Start Here to five research questions, with up to three complementary, evidence-driven papers per question. The two search passes add 42 entries in total; see the [dated review](docs/literature-update-2026-11-26.md). Community PRs [#12](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/12) and [#13](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/13) are merged.",
       "zh": "扩大 11 月 26 日检索，再补 25 篇论文/手稿：直接 WSP 11 篇、权重相关研究 9 篇、相关基础 5 篇；入门表格精简为 5 个问题，每项最多 3 篇有实质实验支撑且互补的论文。两轮共补充 42 条，详见[本轮整理](docs/literature-update-2026-11-26.md)。社区 PR [#12](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/12) 与 [#13](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/13) 已合并。"

@@ -34,7 +34,7 @@ Planning an experiment? See the [evaluation research guide](docs/wsp-research-op
 
 | Research question | Selected papers |
 | --- | --- |
-| **What can WSP reliably do?** | **[WSP-Scope](https://arxiv.org/abs/2611.09382)** (systematic trajectories and held-out tests) · **[iWSP](https://arxiv.org/abs/2611.18114)** (transparent network construction and hidden algorithmic tests). |
+| **What can WSP reliably do?** | **[WSP-Scope](https://arxiv.org/abs/2611.09382)** (systematic trajectories and held-out tests) · **[iWSP](https://arxiv.org/abs/2611.18114)** (transparent network construction and hidden algorithmic tests) · **[OpenWSP](https://arxiv.org/abs/2611.36676)** (152 read, edit and skill tasks across frontier and open agents, with search and hand-design scored apart). |
 | **Can programs install and preserve capabilities?** | **[WeightCode](https://arxiv.org/abs/2611.25476)** — matched fine-tuning comparisons, retention, program reuse and successive installation. |
 | **Can an editing recipe transfer across checkpoints?** | **[TowerBridge](https://arxiv.org/abs/2611.31233)** — 21 CLIP checkpoints, unseen hosts and an explicit retention guard. |
 | **Can scientific feedback improve an editing plan?** | **[HypoLoop](https://arxiv.org/abs/2611.23718)** (22 scientific tasks; editing locations and fitting rules) · **[WeightLoop](https://arxiv.org/abs/2611.07319)** (reusable feedback-driven weight updates). |
@@ -48,9 +48,9 @@ Planning an experiment? See the [evaluation research guide](docs/wsp-research-op
 <!-- AUTO:START updates -->
 | Date | What changed |
 | --- | --- |
+| `2026-12-01` | Added 11 entries: six direct-WSP papers (three benchmarks of weight editors, a decoding-control audit of the *Sparks* math repair, edit programs for recommenders, and a negative result on a small vision-language model), one weight-centric paper, two related repair baselines and two reports, including the community-suggested *Knowing Is Not Committing* ([#18](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/18)). Moved FWSP, PAWP-TTS, WeightCode and Robot Foundation Model Repair to their latest arXiv versions and added OpenWSP to Start Here; see the [dated review](docs/literature-update-2026-12-01.md). |
 | `2026-11-26` | Expanded the 26 November update with 25 additional papers/manuscripts: 11 direct-WSP items, 9 weight-centric papers and 5 related foundations. Reduced Start Here to five research questions, with up to three complementary, evidence-driven papers per question. The two search passes add 42 entries in total; see the [dated review](docs/literature-update-2026-11-26.md). Community PRs [#12](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/12) and [#13](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/13) are merged. |
 | `2026-11-22` | Added [Language Models Can Rewrite Their Own Weights](https://arxiv.org/abs/2611.21885) to Direct WSP and the evidence matrix: a 27B model reports gradient-free self-editing (+6.6 percentage points on held-out problems) and eight accepted improvement sessions, with scope and retention caveats. |
-| `2026-11-20` | Curated a selective, evidence-driven [Start Here](#start-here): prominently featured [HypoLoop](https://arxiv.org/abs/2611.23718) for feedback-driven scientific editing, removed unsupported conjectural and preliminary diffusion entries, and kept weak or negative experimental results accessible without treating them as recommended starting points. Earlier this day, updated [WeightCode](https://arxiv.org/abs/2611.25476) and added new WSP studies. |
 <!-- AUTO:END updates -->
 
 <a id="research-papers"></a>
@@ -59,12 +59,24 @@ Planning an experiment? See the [evaluation research guide](docs/wsp-research-op
 <!-- AUTO:START direct -->
 Research directly involving programmatic inspection, construction, or modification of neural-network weights, with informative method and task tags.
 
-**63 papers and manuscripts** · [2026 (63)](#2026)
+**69 papers and manuscripts** · [2026 (69)](#2026)
 
 **Evidence audit:** [WSP Evidence Matrix](docs/wsp-evidence.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 63 papers
+### 🗓️ 2026 — 69 papers
+
+- **[Edits Without Abilities]** `[VLM Document OCR]` `[Proxy Optimization]` Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.39858)] [[code](https://github.com/misraj-ai/wsp-vlm)] ![GitHub stars](https://img.shields.io/github/stars/misraj-ai/wsp-vlm.svg?logo=github&label=Stars)
+
+- **[Bench the Weights]** `[Injected Bugs]` `[Trajectory Analysis]` Bench the Weights: Can AI Agents Debug Neural Networks? (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.37936)] [[code](https://github.com/Rhine-AI-Lab/BenchTheWeights)] ![GitHub stars](https://img.shields.io/github/stars/Rhine-AI-Lab/BenchTheWeights.svg?logo=github&label=Stars)
+
+- **[WEBench]** `[Difficulty Ladders]` `[Constructed vs Learned Weights]` Generalization, Explainability and Limitation of Weight-Space Programming (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.37841)] [[code](https://github.com/StanfordBioinformatics/WEBench)] ![GitHub stars](https://img.shields.io/github/stars/StanfordBioinformatics/WEBench.svg?logo=github&label=Stars)
+
+- **[Steering Out of the Loop]** `[Beyond-reach Test]` `[Reasoning Loops]` Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability? (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.38097)] [[code](https://github.com/Yangxinyee/steering-out-of-the-loop)] ![GitHub stars](https://img.shields.io/github/stars/Yangxinyee/steering-out-of-the-loop.svg?logo=github&label=Stars)
+
+- **[OpenWSP]** `[Benchmark]` `[Read/Edit/Skill Tasks]` How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.36676)] [[code](https://github.com/MoreiraP12/OpenWSP)] ![GitHub stars](https://img.shields.io/github/stars/MoreiraP12/OpenWSP.svg?logo=github&label=Stars) [[project](https://moreirap12.github.io/OpenWSP/)]
+
+- **[WeightRec]** `[Streaming Recommenders]` `[Forward Validation]` WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.36398)]
 
 - **[AME]** `[Few-shot VLM Adaptation]` `[Agent-designed Programs]` Few-Shot Adaptation of Vision-Language Models via Agentic Model Editing (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.34036)]
 
@@ -88,7 +100,7 @@ Research directly involving programmatic inspection, construction, or modificati
 
 - **[Weight-Space Reading]** `[Behavior Forecasting]` `[No-op Controls]` Weight-Space Reading (**alphaXiv manuscript 2026**) [[paper](https://www.alphaxiv.org/abs/2611.weight-space-reading-language-models)] [[code](https://github.com/suayptalha/wsr)] ![GitHub stars](https://img.shields.io/github/stars/suayptalha/wsr.svg?logo=github&label=Stars)
 
-- **[FWSP]** `[Deterministic Editing]` `[Capability Boundaries]` Do We Really Need an LLM for Weight-Space Programming? A Deterministic Forward-Only Paradigm and Its Capability Boundaries (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.34612)]
+- **[FWSP]** `[Deterministic Editing]` `[Capability Boundaries]` Do We Really Need an LLM for Weight-Space Programming? A Unified Forward-Only Optimization Framework and Its Capability Boundaries (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.34612)]
 
 - **[Kolpona]** `[RTL Generation]` `[Neuron Programming]` Kolpona: An Agentic Framework with Gradient-Free Neuron Programming for RTL Generation (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.33973)]
 
@@ -96,7 +108,7 @@ Research directly involving programmatic inspection, construction, or modificati
 
 - **[Tool-Free Quantization Repair]** `[Quantization]` `[Tool-free Weight Reading]` Can a Frontier LLM Repair a Quantized Network by Tool-Free Weight-Space Programming? (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.33031)] [[code](https://github.com/urbste/weight-space-programming-ptq)] ![GitHub stars](https://img.shields.io/github/stars/urbste/weight-space-programming-ptq.svg?logo=github&label=Stars)
 
-- **[Robot Foundation Model Repair]** `[Robot Foundation Model]` `[Physical Execution Repair]` Sparks of Weight-Space Programming for Robot Foundation Models (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.31715)]
+- **[Robot Foundation Model Repair]** `[Robot Foundation Model]` `[Physical Execution Repair]` Weight-Space Programming for Targeted Repair of Robot Foundation Models (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.31715)]
 
 - **[TowerBridge]** `[Cross-checkpoint Recipe]` `[Multimodal Retrieval]` TowerBridge: Bridging the Dual-Encoder Modality Gap via Weight-Space Programming (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.31233)]
 
@@ -197,6 +209,10 @@ Research directly involving programmatic inspection, construction, or modificati
 ## 📝 Reports and Blogs
 
 <!-- AUTO:START reports -->
+- **[Knowing Is Not Committing]** `[Replication]` `[Truth-gated Reflex]` Knowing Is Not Committing: Replicating MIT's weight-space edit and programming a truth-gated reflex into a 0.8B reasoning model (**Zenodo Report 2026**) [[report](https://doi.org/10.5281/zenodo.24601235)] [[code](https://github.com/NeoCortex0815/knowing-is-not-committing)] [[WT-A weights](https://huggingface.co/NeoCortex0815/Qwen3.5-0.8B-WT-A)] [[R-MLP weights](https://huggingface.co/NeoCortex0815/Qwen3.5-0.8B-R-MLP)] ![GitHub stars](https://img.shields.io/github/stars/NeoCortex0815/knowing-is-not-committing.svg?logo=github&label=Stars) · Rebuilds the *Sparks* math-looping repair edit and writes a closing reflex, gated by a fitted truth probe, into 16 MLP neurons. The reflex trails that edit on fresh MATH problems. Copying the pre-trained base's MLP blocks into the post-trained model restores closing at correct answers but lowers instruction following.
+
+- **[Auto-WSP Part 1]** `[Self-Reading]` `[Trained Reader]` Auto Weight-Space Programming (Part 1): Defining the Problem and Initial Experiments (**Technical Blog 2026**) [[blog](https://atharva-naik.github.io/blog/awsp-part-1/)] [[code](https://github.com/atharva-naik/auto-weight-space-programming)] ![GitHub stars](https://img.shields.io/github/stars/atharva-naik/auto-weight-space-programming.svg?logo=github&label=Stars) · A LoRA-trained Qwen3.5-4B reads held-out 128-number slices of its own MLP neurons (99.8% on a four-way test, 26.3% with shuffled numbers); weight writing, circuit tracing and activation prediction stay near chance.
+
 - **[EditLens]** `[Mechanistic Audit]` `[Replication]` What Did Astra's Edit Actually Do? (**Technical Blog 2026**) [[blog](https://xxlya.github.io/editlens/)] [[code](https://github.com/assassin808/edit-lens)] ![GitHub stars](https://img.shields.io/github/stars/assassin808/edit-lens.svg?logo=github&label=Stars) — Tests loop-repair explanations and contrasts weight swaps with activation patches.
 
 - **[Fable WSP Replication]** `[Replication]` `[Cross-Model Comparison]` Claude Fable 5.2 can do "weight-space-programming" about as well as GPT-6 Astra (**LessWrong Post 2026**) [[post](https://www.lesswrong.com/posts/wg3K6xFFTdM6RmRgn/claude-fable-5-2-can-do-weight-space-programming-about-as)] [[data](https://huggingface.co/datasets/shawnghu/fable-weight-space-programming)]
@@ -221,7 +237,7 @@ Research directly involving programmatic inspection, construction, or modificati
 
 Not all useful ideas for future weight programming come from editing papers. Our new **[Weight-Centric Research](docs/weight-centric-research.md)** reading series explores neural weights as objects to understand, represent, generate, compose, and protect. These studies are **inspirations and baselines**, not automatically direct WSP.
 
-**76 curated papers across six research tracks:**
+**77 curated papers across six research tracks:**
 
 | Track | Research question |
 | --- | --- |
@@ -275,6 +291,10 @@ Learned compilers, hypernetworks, and adapter generators that map instructions o
 ### Model Editing & Weight-Space Foundations
 
 Research on modifying facts or behaviors, parameter differences, symmetries, and learned weight representations.
+
+- **[VEFR]** `[Gradient-guided Search]` `[Simulation-based Inference]` Post-training weight repair for simulation-based inference (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.41264)] · Gradient-proposed and evolutionary edits to trained likelihood-ratio networks are kept only when paired mock fits improve a Higgs-coupling estimate. All 18 networks improve on fresh mock datasets, though one of 32 event resamples reverses the mean gain. Gradients drive the search and no language model is used, so this is a repair baseline, not gradient-free WSP.
+
+- **[Repair-Support Backdoor]** `[Projected Gradient]` `[Edit Auditing]` A Useful Weight Repair Can Carry a Second Behaviour in the Same Coordinates (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.38350)] · Projected Adam confined to the released p50c repair's 130,188 coordinates adds a trigger-conditioned marker (268/283 triggered, 0/283 clean IFEval prompts) while MATH-500 stays at 50.5% versus 51.5% for the repair. A gradient-built existence proof, not an LLM-written edit; instruction-following preservation at the preset margin is not established.
 
 - **[Tiny Gradient Loop Repair]** `[Gradient Baseline]` `[Looping Mechanism]` A Bias in Disguise: Tiny Gradient Edits Stop a Small Language Model's Thinking Loops and Complement a Frontier Model's Weight Edit (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.33133)] — Sparse gradient edits and constant residual shifts complement a published WSP patch; a trained baseline, not gradient-free WSP. Gains depend strongly on decoding budget.
 
