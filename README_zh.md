@@ -51,7 +51,7 @@
 <!-- AUTO:START updates -->
 | 日期 | 更新内容 |
 | --- | --- |
-| `2026-12-01` | 新增 11 条：直接 WSP 论文 6 篇（3 个权重编辑基准、1 项对 *Sparks* 数学修复的解码对照审计、推荐模型的编辑程序，以及小型视觉语言模型上的负面结果），权重相关研究 1 篇，相关修复基线 2 篇，报告 2 篇，其中包括社区推荐的 *Knowing Is Not Committing*（[#18](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/18)）。FWSP、PAWP-TTS、WeightCode 和机器人基础模型修复已更新到 arXiv 最新版本，入门表格加入 OpenWSP；详见[本轮整理](docs/literature-update-2026-12-01.md)。 |
+| `2026-12-01` | 新增 12 条：直接 WSP 论文 6 篇（3 个权重编辑基准、1 项对 *Sparks* 数学修复的解码对照审计、推荐模型的编辑程序，以及小型视觉语言模型上的负面结果），权重相关研究 1 篇，相关修复基线 2 篇，报告 3 篇，包括 LLM 直接写出循环 Transformer 的 LoopedWSP 和社区推荐的 *Knowing Is Not Committing*（[#18](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/18)）。FWSP、PAWP-TTS、WeightCode 和机器人基础模型修复已更新到 arXiv 最新版本，入门表格加入 OpenWSP；详见[本轮整理](docs/literature-update-2026-12-01.md)。 |
 | `2026-11-26` | 扩大 11 月 26 日检索，再补 25 篇论文/手稿：直接 WSP 11 篇、权重相关研究 9 篇、相关基础 5 篇；入门表格精简为 5 个问题，每项最多 3 篇有实质实验支撑且互补的论文。两轮共补充 42 条，详见[本轮整理](docs/literature-update-2026-11-26.md)。社区 PR [#12](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/12) 与 [#13](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/13) 已合并。 |
 | `2026-11-22` | 新增[Language Models Can Rewrite Their Own Weights](https://arxiv.org/abs/2611.21885) 至直接 WSP 与证据矩阵：27B 模型通过免梯度自我编辑，在未见测试题上报告提升 6.6 个百分点，并经历 8 轮被接受的修改；同时标明能力保持与泛化证据边界。 |
 <!-- AUTO:END updates -->
@@ -213,6 +213,8 @@
 
 <!-- AUTO:START reports -->
 - **[Knowing Is Not Committing]** `[复现]` `[真值门控反射]` Knowing Is Not Committing: Replicating MIT's weight-space edit and programming a truth-gated reflex into a 0.8B reasoning model（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24601235)] [[代码](https://github.com/NeoCortex0815/knowing-is-not-committing)] [[WT-A 权重](https://huggingface.co/NeoCortex0815/Qwen3.5-0.8B-WT-A)] [[R-MLP 权重](https://huggingface.co/NeoCortex0815/Qwen3.5-0.8B-R-MLP)] ![GitHub stars](https://img.shields.io/github/stars/NeoCortex0815/knowing-is-not-committing.svg?logo=github&label=Stars) · 重建 *Sparks* 中的数学推理死循环修复编辑，并以拟合的真值探针为门控，向 16 个 MLP 神经元写入收尾反射，该反射在新题上的准确率低于原编辑。将预训练基座的 MLP 块拷回后训练模型可恢复在正确答案处收尾，但指令遵循下降。
+
+- **[LoopedWSP]** `[循环 Transformer]` `[算法构造]` Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning（**技术博客 2026**）[[博客](https://mbzuai-oryx.github.io/LoopedWSP/)] [[代码](https://github.com/mbzuai-oryx/LoopedWSP)] ![GitHub stars](https://img.shields.io/github/stars/mbzuai-oryx/LoopedWSP.svg?logo=github&label=Stars) · Claude Opus 5.5 不经训练，用代码写出单块循环 Transformer 的全部权重：以 19,936 个权重解对 1,000 个 Maze-Hard 测试迷宫（直接作答为 26%），在所测的 Sudoku-Extreme、汉诺塔和 GraphWalks 上也全部正确。所用算法事先已知；同一架构从随机权重训练则解不出任何测试迷宫。
 
 - **[Auto-WSP Part 1]** `[自我读取]` `[训练型读取器]` Auto Weight-Space Programming (Part 1): Defining the Problem and Initial Experiments（**技术博客 2026**）[[博客](https://atharva-naik.github.io/blog/awsp-part-1/)] [[代码](https://github.com/atharva-naik/auto-weight-space-programming)] ![GitHub stars](https://img.shields.io/github/stars/atharva-naik/auto-weight-space-programming.svg?logo=github&label=Stars) · 经 LoRA 训练的 Qwen3.5-4B 读取自身未见 MLP 神经元的 128 维切片（四选一测试 99.8%，打乱数字后为 26.3%）；写权重、电路追踪和激活预测仍接近随机水平。
 
@@ -429,7 +431,7 @@
 <a id="contributing"></a>
 ## 🤝 参与贡献
 
-欢迎补充和勘误。请提交 [Issue](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues) 或 [Pull Request](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pulls)，并附上完整标题、论文一手链接、首次公开日期、发表状态、已核实的代码 / 项目链接，以及一段简短的相关性说明。
+欢迎补充和勘误。请提交 [Issue](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/new/choose)（推荐表单会提示所需信息）或 [Pull Request](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pulls)，并附上完整标题、论文一手链接、首次公开日期、发表状态、已核实的代码 / 项目链接，以及一段简短的相关性说明。
 
 <a id="star-history"></a>
 ## ⭐ Star 历史

@@ -1,0 +1,61 @@
+name: Suggest a paper, report or resource
+description: Propose an addition to the WSP bibliography. A maintainer reads the source before adding it.
+title: "Suggest: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. The list is selective: see the [scope](https://github.com/Boom5426/Awesome-Weight-Space-Programming#scope) and [inclusion rules](https://github.com/Boom5426/Awesome-Weight-Space-Programming#inclusion-rules). Authors are welcome to suggest their own work; please say so below.
+  - type: input
+    id: link
+    attributes:
+      label: Primary link
+      description: arXiv, DOI, OpenReview, report or project page.
+      placeholder: https://arxiv.org/abs/...
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - Peer-reviewed paper
+        - Preprint or manuscript
+        - Technical report or blog
+        - Code, benchmark or other resource
+    validations:
+      required: true
+  - type: dropdown
+    id: group
+    attributes:
+      label: Where should it go?
+      options:
+        - Direct WSP (an agent or program reads, writes or edits weights)
+        - Reports and blogs
+        - Related research (compilation, model editing, merging, fast weights)
+        - Weight-centric inspiration
+        - Resources and tools
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What the work shows
+      description: Target model and task, how the weights are changed (and whether gradients are used anywhere), the main result, the baselines, and any retention or held-out tests.
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: Code or weights
+      description: Official repository or model page, if any.
+  - type: dropdown
+    id: authorship
+    attributes:
+      label: Are you an author of this work?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true

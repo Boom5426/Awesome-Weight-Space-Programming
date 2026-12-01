@@ -1,0 +1,64 @@
+name: WSP watch
+
+# Twice a week: list new WSP work (arXiv, Zenodo, GitHub) and changes to catalogued papers (new arXiv
+# versions, retitles, publication hints, code links) in one issue. Nothing is added to the catalog
+# automatically; a maintainer reviews the issue and edits data/entries.json or config/watch_reviewed.json.
+
+on:
+  schedule:
+    - cron: "30 3 * * 1,4"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Window in days (default: config/watch.json)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: wsp-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run the watch
+        id: watch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DAYS: ${{ github.event.inputs.days }}
+        run: python3 scripts/watch.py ${DAYS:+--days "$DAYS"}
+
+      - name: Show the digest on the run page
+        if: always() && hashFiles('watch_digest.md') != ''
+        run: cat watch_digest.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the full report
+        if: always() && hashFiles('watch_report.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: watch-report
+          path: |
+            watch_report.json
+            watch_digest.md
+          retention-days: 30
+
+      - name: Open this run's issue and close older ones
+        if: always() && steps.watch.outputs.actionable == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create wsp-watch --color 5319E7 --description "Automated WSP watch digest" --force
+          url=$(gh issue create --title "WSP watch $(date -u +%F)" --label wsp-watch --body-file watch_digest.md)
+          for n in $(gh issue list --label wsp-watch --state open --json number --jq '.[].number'); do
+            if [ "$n" != "${url##*/}" ]; then gh issue close "$n" --comment "Superseded by $url"; fi
+          done

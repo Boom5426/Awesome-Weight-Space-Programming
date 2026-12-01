@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - 'data/**'
+      - 'config/**'
+      - 'scripts/watch.py'
       - 'scripts/build.py'
       - 'scripts/validate.py'
       - 'README.md'
@@ -23,6 +25,8 @@ on:
   pull_request:
     paths:
       - 'data/**'
+      - 'config/**'
+      - 'scripts/watch.py'
       - 'scripts/build.py'
       - 'scripts/validate.py'
       - 'README.md'

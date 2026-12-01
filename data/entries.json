@@ -2055,6 +2055,16 @@
       "render_zh": "- **[Knowing Is Not Committing]** `[复现]` `[真值门控反射]` Knowing Is Not Committing: Replicating MIT's weight-space edit and programming a truth-gated reflex into a 0.8B reasoning model（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24601235)] [[代码](https://github.com/NeoCortex0815/knowing-is-not-committing)] [[WT-A 权重](https://huggingface.co/NeoCortex0815/Qwen3.5-0.8B-WT-A)] [[R-MLP 权重](https://huggingface.co/NeoCortex0815/Qwen3.5-0.8B-R-MLP)] ![GitHub stars](https://img.shields.io/github/stars/NeoCortex0815/knowing-is-not-committing.svg?logo=github&label=Stars) · 重建 *Sparks* 中的数学推理死循环修复编辑，并以拟合的真值探针为门控，向 16 个 MLP 神经元写入收尾反射，该反射在新题上的准确率低于原编辑。将预训练基座的 MLP 块拷回后训练模型可恢复在正确答案处收尾，但指令遵循下降。"
     },
     {
+      "id": "looped-weight-space-programming",
+      "group": "reports",
+      "section": "reports",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://mbzuai-oryx.github.io/LoopedWSP/",
+      "year": 2026,
+      "render_en": "- **[LoopedWSP]** `[Looped Transformers]` `[Algorithm Construction]` Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning (**Technical Blog 2026**) [[blog](https://mbzuai-oryx.github.io/LoopedWSP/)] [[code](https://github.com/mbzuai-oryx/LoopedWSP)] ![GitHub stars](https://img.shields.io/github/stars/mbzuai-oryx/LoopedWSP.svg?logo=github&label=Stars) · Claude Opus 5.5 writes, in code and without training, every weight of single-block looped transformers: 100% on 1,000 Maze-Hard mazes with 19,936 weights (26% when it answers directly), and 100% on the tested Sudoku-Extreme, Tower of Hanoi and GraphWalks sets. The algorithms were known in advance, and the same architecture trained from random weights solved no test maze.",
+      "render_zh": "- **[LoopedWSP]** `[循环 Transformer]` `[算法构造]` Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning（**技术博客 2026**）[[博客](https://mbzuai-oryx.github.io/LoopedWSP/)] [[代码](https://github.com/mbzuai-oryx/LoopedWSP)] ![GitHub stars](https://img.shields.io/github/stars/mbzuai-oryx/LoopedWSP.svg?logo=github&label=Stars) · Claude Opus 5.5 不经训练，用代码写出单块循环 Transformer 的全部权重：以 19,936 个权重解对 1,000 个 Maze-Hard 测试迷宫（直接作答为 26%），在所测的 Sudoku-Extreme、汉诺塔和 GraphWalks 上也全部正确。所用算法事先已知；同一架构从随机权重训练则解不出任何测试迷宫。"
+    },
+    {
       "id": "auto-weight-space-programming-part-1",
       "group": "reports",
       "section": "reports",

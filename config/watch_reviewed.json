@@ -1,0 +1,41 @@
+{
+  "description": "Watch items a maintainer has already decided. scripts/watch.py drops a candidate listed here, and a catalogued-paper signal listed here, so the digest shows only open decisions. Record the decision and the reason; to act on an item instead, edit data/entries.json.",
+  "candidates": [
+    {
+      "source": "arxiv",
+      "id": "2611.40030",
+      "reviewed_at": "2026-12-01",
+      "decision": "excluded",
+      "reason": "Protocol and reanalysis of published scores; no weight-editing experiment."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.04268",
+      "reviewed_at": "2026-11-26",
+      "decision": "excluded",
+      "reason": "Diffusion conjecture without a completed large-model experiment."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.18690",
+      "reviewed_at": "2026-11-26",
+      "decision": "excluded",
+      "reason": "Preliminary proposal without a completed large-model experiment."
+    },
+    {
+      "source": "github",
+      "id": "wspnest/wspnest",
+      "reviewed_at": "2026-12-01",
+      "decision": "deferred",
+      "reason": "Evaluation framework at v0.1 with two tasks; reconsider at its first frozen release."
+    }
+  ],
+  "signals": [
+    {
+      "entry": "repair-support-backdoor",
+      "signal": "code:rodrgo/wsp-patch",
+      "reviewed_at": "2026-12-01",
+      "reason": "Repository linked from arXiv is empty (no files, no README); add the link by hand once code is released."
+    }
+  ]
+}

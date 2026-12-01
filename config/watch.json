@@ -1,0 +1,27 @@
+{
+  "description": "Settings for scripts/watch.py. The arXiv queries are the twelve used for the 2026-12-01 literature update. A record whose title or abstract matches core_pattern is listed with an abstract snippet; other query hits are listed by title only.",
+  "window_days": 10,
+  "arxiv_queries": [
+    "all:\"weight-space programming\"",
+    "all:\"weight space programming\"",
+    "all:\"weight programming\"",
+    "ti:\"weight space\" AND cat:cs.*",
+    "abs:\"weight-space programming\"",
+    "ti:\"weight editing\"",
+    "ti:\"self-editing\" AND cat:cs.*",
+    "ti:\"model editing\" AND abs:agent",
+    "abs:\"edit its own weights\"",
+    "abs:\"edits its own weights\"",
+    "ti:\"parameter editing\"",
+    "abs:\"directly edit\" AND abs:weights AND abs:\"language model\""
+  ],
+  "core_pattern": "weight[- ]space programm",
+  "zenodo_query": "\"weight-space programming\" OR \"weight space programming\"",
+  "github_queries": [
+    "\"weight-space programming\" in:name,description,readme",
+    "\"weight space programming\" in:name,description,readme"
+  ],
+  "github_name_pattern": "weight[-_ ]?space|\\bwsp\\b",
+  "github_max_listed": 25,
+  "title_match_similarity": 0.9
+}

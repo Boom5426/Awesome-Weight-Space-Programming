@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+watch_digest.md
+watch_report.json

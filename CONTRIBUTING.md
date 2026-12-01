@@ -20,6 +20,12 @@ python3 scripts/build.py --check
 
 Commit changes to the JSON and all regenerated Markdown files.
 
+## Automated watch / 自动追踪
+
+Twice a week, `.github/workflows/watch.yml` opens a `wsp-watch` issue listing new arXiv, Zenodo and GitHub candidates and changes to catalogued papers (newer arXiv versions, retitles, publication hints, broken code links). It never edits the data. Act on an item by editing `data/entries.json`; dismiss it by recording the decision in `config/watch_reviewed.json`. Details: [docs/automation.md](docs/automation.md).
+
+每周两次自动生成 `wsp-watch` issue，列出新候选及已收录论文的变化；它不修改数据。处理方式见 [docs/automation.md](docs/automation.md)。
+
 ## Featured reading / 首页精选
 
 Keep the **Start Here / Research question** table to about **five questions, at most three papers per question**, with the English and Chinese versions aligned. Select one to three complementary papers according to their evidence, rather than filling a quota. Choose papers for substantive experiments, useful controls, held-out evaluation and a distinct research contribution. Keep blogs, conjectures and studies awaiting evidence review out of this table. Adding a paper to the bibliography does not automatically make it featured.

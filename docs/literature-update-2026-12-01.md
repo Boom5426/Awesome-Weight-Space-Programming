@@ -1,7 +1,7 @@
 # Literature update, 1 December 2026
 
-This round adds 11 entries and moves four catalogued papers to their latest arXiv versions. The additions are six
-direct-WSP papers, one weight-centric paper, two related repair baselines and two reports. One of the reports is the
+This round adds 12 entries and moves four catalogued papers to their latest arXiv versions. The additions are six
+direct-WSP papers, one weight-centric paper, two related repair baselines and three reports. One of the reports is the
 community suggestion in [#18](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/18). Full fields
 for every entry are in [entries.json](../data/entries.json) and the [evidence matrix](wsp-evidence.md).
 
@@ -37,6 +37,7 @@ Each candidate was read in full (arXiv HTML or PDF). Code links were checked aga
 | [Repair-Support Backdoor](https://arxiv.org/abs/2611.38350) | Related, editing foundations | A second behaviour fitted by projected Adam inside the coordinates of a released WSP repair. Gradient-fitted, so not direct WSP. Non-inferiority on instruction following was not established. |
 | [VEFR](https://arxiv.org/abs/2611.41264) | Related, editing foundations | Gradient-proposed and evolutionary repair of likelihood-ratio networks for a Higgs-coupling fit. A repair baseline without a language model. |
 | [Knowing Is Not Committing](https://doi.org/10.5281/zenodo.24601235) | Reports | Community suggestion (#18), author-disclosed. Rebuilds the *Sparks* math-looping repair and writes a probe-gated closing reflex into 16 MLP neurons. The reflex trails that edit on fresh problems (63 versus 82 of 140), and the gate is a fitted probe. |
+| [LoopedWSP](https://mbzuai-oryx.github.io/LoopedWSP/) | Reports | Claude Opus 5.5 writes every weight of looped transformers in code, without training: 100% on 1,000 Maze-Hard mazes with 19,936 weights (26% answering directly) and on the tested Sudoku-Extreme, Tower of Hanoi and GraphWalks sets. The algorithms were known in advance; the same architecture trained from random weights solved no test maze. Found by the GitHub check of the new watch (blog only, not on arXiv). |
 | [Auto-WSP Part 1](https://atharva-naik.github.io/blog/awsp-part-1/) | Reports | A LoRA-trained Qwen3.5-4B reads held-out slices of its own MLP neurons (99.8% on a four-way test, 26.3% with shuffled numbers). Weight writing, circuit tracing and activation prediction stay near chance. |
 
 ## Revisions
@@ -55,5 +56,5 @@ Each candidate was read in full (arXiv HTML or PDF). Code links were checked aga
   and `2611.18690`.
 - New GitHub repositories are mostly course projects and replications without a written report. WSPNest, a WSP
   evaluation framework, is at v0.1 with two tasks; it can be reconsidered at its first frozen release.
-- Zenodo holds several WSP reports posted in this window. They were found after this review and are left to the next
-  screening.
+- Zenodo holds several WSP reports posted in this window. They were found after this review by the new
+  [automated watch](automation.md) and are left to its first digest.
