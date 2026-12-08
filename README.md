@@ -59,12 +59,12 @@ Planning an experiment? See the [evaluation research guide](docs/wsp-research-op
 <!-- AUTO:START direct -->
 Research directly involving programmatic inspection, construction, or modification of neural-network weights, with informative method and task tags.
 
-**69 papers and manuscripts** · [2026 (69)](#2026)
+**70 papers and manuscripts** · [2026 (70)](#2026)
 
 **Evidence audit:** [WSP Evidence Matrix](docs/wsp-evidence.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 69 papers
+### 🗓️ 2026 — 70 papers
 
 - **[Edits Without Abilities]** `[VLM Document OCR]` `[Proxy Optimization]` Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.39858)] [[code](https://github.com/misraj-ai/wsp-vlm)] ![GitHub stars](https://img.shields.io/github/stars/misraj-ai/wsp-vlm.svg?logo=github&label=Stars)
 
@@ -203,6 +203,8 @@ Research directly involving programmatic inspection, construction, or modificati
 - **[Robot Policy Debugging]** `[Robot Foundation Model]` `[Lexical Repair]` Can LLMs Debug Robots by Editing Their Weights? (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.09376)]
 
 - **[Instruction Distillation]** `[Robot Policy]` `[Closed-Form Editing]` Distilling Instructions into Weights: Closed-Form Edits Fix a Robot Policy's Misreading (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.11894)] [[code](https://github.com/adeeb10abbas/weightsmith)] ![GitHub stars](https://img.shields.io/github/stars/adeeb10abbas/weightsmith.svg?logo=github&label=Stars)
+
+- **[Bench-DoReMi]** `[Fault Disclosure]` `[Missing Information]` Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information? (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.04093)] [[code](https://github.com/HeartyHaven/Bench-DoReMi)] ![GitHub stars](https://img.shields.io/github/stars/HeartyHaven/Bench-DoReMi.svg?logo=github&label=Stars)
 <!-- AUTO:END direct -->
 
 <a id="reports-and-blogs"></a>

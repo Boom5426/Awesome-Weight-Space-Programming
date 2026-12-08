@@ -62,12 +62,12 @@
 <!-- AUTO:START direct -->
 直接通过程序读取、构建或修改神经网络权重的研究，并标注方法与任务属性。
 
-**69 篇论文与手稿** · [2026（69）](#2026)
+**70 篇论文与手稿** · [2026（70）](#2026)
 
 **证据整理：** [WSP 证据矩阵](docs/wsp-evidence.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 69 篇
+### 🗓️ 2026 — 70 篇
 
 - **[Edits Without Abilities]** `[视觉语言文档 OCR]` `[代理指标优化]` Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.39858)] [[代码](https://github.com/misraj-ai/wsp-vlm)] ![GitHub stars](https://img.shields.io/github/stars/misraj-ai/wsp-vlm.svg?logo=github&label=Stars)
 
@@ -206,6 +206,8 @@
 - **[Robot Policy Debugging]** `[机器人基础模型]` `[词汇修复]` Can LLMs Debug Robots by Editing Their Weights?（**arXiv 2026**）[[论文](https://arxiv.org/abs/2611.09376)]
 
 - **[Instruction Distillation]** `[机器人策略]` `[闭式编辑]` Distilling Instructions into Weights: Closed-Form Edits Fix a Robot Policy's Misreading（**arXiv 2026**）[[论文](https://arxiv.org/abs/2611.11894)] [[代码](https://github.com/adeeb10abbas/weightsmith)] ![GitHub stars](https://img.shields.io/github/stars/adeeb10abbas/weightsmith.svg?logo=github&label=Stars)
+
+- **[Bench-DoReMi]** `[故障披露]` `[信息缺失]` Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.04093)] [[代码](https://github.com/HeartyHaven/Bench-DoReMi)] ![GitHub stars](https://img.shields.io/github/stars/HeartyHaven/Bench-DoReMi.svg?logo=github&label=Stars)
 <!-- AUTO:END direct -->
 
 <a id="reports-and-blogs"></a>
