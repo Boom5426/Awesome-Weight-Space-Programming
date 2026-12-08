@@ -3801,6 +3801,35 @@
       "year": 2026,
       "render_en": "- **[Robotic Policy Adaptation via Weight-Space Meta-Learning]** `[Historical Foundation]` Robotic Policy Adaptation via Weight-Space Meta-Learning (**Preprint 2026**) [[paper](https://arxiv.org/abs/2606.07217)] — A learned meta-network predicts adaptation weights for robot policies.",
       "render_zh": "- **[Robotic Policy Adaptation via Weight-Space Meta-Learning]** `[历史基础]` Robotic Policy Adaptation via Weight-Space Meta-Learning（**预印本 2026**）[[论文](https://arxiv.org/abs/2606.07217)] — 学习型元网络为机器人策略生成适应性权重。"
+    },
+    {
+      "id": "bench-doremi",
+      "group": "direct",
+      "section": "direct",
+      "title": "Bench-DoReMi",
+      "url": "https://arxiv.org/abs/2612.04093",
+      "year": 2026,
+      "paper_title": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?",
+      "published": "2026-12-02",
+      "source_updated": "2026-12-02",
+      "source_version": "2612.04093v1",
+      "cataloged_on": "2026-12-08",
+      "reviewed_on": "2026-12-08",
+      "render_en": "- **[Bench-DoReMi]** `[Fault Disclosure]` `[Missing Information]` Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information? (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.04093)] [[code](https://github.com/HeartyHaven/Bench-DoReMi)] ![GitHub stars](https://img.shields.io/github/stars/HeartyHaven/Bench-DoReMi.svg?logo=github&label=Stars)",
+      "render_zh": "- **[Bench-DoReMi]** `[故障披露]` `[信息缺失]` Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.04093)] [[代码](https://github.com/HeartyHaven/Bench-DoReMi)] ![GitHub stars](https://img.shields.io/github/stars/HeartyHaven/Bench-DoReMi.svg?logo=github&label=Stars)",
+      "evidence": {
+        "level": "preprint",
+        "review": "source_checked",
+        "gradient_free": true,
+        "source_url": "https://arxiv.org/abs/2612.04093v1",
+        "target_model": "65 faulty domain classifiers from 10 public datasets, seven domains and three modalities (ResNet-18, DistilBERT, a 69K-parameter MLP): 54 with training-data faults (flipped labels, backdoors, shortcuts, missing subgroups, missing classes), 11 with deployment or conversion errors, plus 2 healthy controls; seven LLMs as editors.",
+        "intervention": "An LLM editor changes the faulty model's weights in a sandbox for up to 30 turns, without retraining. Information varies by labeled examples (0, 5 or 100), tool tier (read weights as text, write code over the weights, or also run the model 10 to 50 times) and whether the fault is disclosed.",
+        "claim": "Main evaluation (23 tasks; no examples, code access, fault disclosed): GPT-6.2 astra and GPT-6.2 sol each pass 12 of 23, DeepSeek V4 Pro 2. Information study (six tasks, 30 conditions, 1,244 runs): 62% pass with the fault disclosed and model runs, 4% with the fault undisclosed and weights read as text; a disclosed fault with no examples (46%) beats 100 examples without disclosure (38%).",
+        "baselines": "Random edits that change as many weights never pass; two healthy control models test whether editors edit models that need no repair.",
+        "preservation": "A pass requires recovering at least half of the symptom gap and keeping accuracy on a held-out side set within 2 points of the lower of the faulty and clean models.",
+        "transfer": "Covers three modalities and seven domains; each repair targets one model and one known fault type.",
+        "caveat": "Preprint; one run per editor and condition, so no confidence intervals; small classifiers only; faults are constructed through poisoned or deleted training data."
+      }
     }
   ]
 }

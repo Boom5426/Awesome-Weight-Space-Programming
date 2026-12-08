@@ -106,7 +106,8 @@
             "iwibench",
             "weightbench",
             "spatial-wsp-vs-lora",
-            "edit-ready-vision-training"
+            "edit-ready-vision-training",
+            "bench-doremi"
           ]
         },
         {
