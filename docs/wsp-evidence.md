@@ -5,7 +5,7 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 
 本表整理原始来源报告的证据，并非独立复现实验。修复现有功能不等于安装此前缺失的能力。
 
-**Coverage:** 69 direct-WSP papers; 63 source-checked examples; 6 metadata-only entries.
+**Coverage:** 70 direct-WSP papers; 64 source-checked examples; 6 metadata-only entries.
 
 ## Source-checked examples / 已核对来源的案例
 
@@ -700,6 +700,17 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 - **Old capability / 保持:** Two other tasks improve, no detectable harm on remaining 13 in reported test.
 - **Transfer / 迁移:** A 0.16%-parameter variant retains much of the effect; cross-host transfer not established.
 - **Evidence boundary / 证据边界:** Repairs an existing instruction-following capability; seven blind editors rarely succeeded without the rewording clue.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
+
+### [Bench-DoReMi](https://arxiv.org/abs/2612.04093v1)
+
+- **Model / 对象:** 65 faulty domain classifiers from 10 public datasets, seven domains and three modalities (ResNet-18, DistilBERT, a 69K-parameter MLP): 54 with training-data faults (flipped labels, backdoors, shortcuts, missing subgroups, missing classes), 11 with deployment or conversion errors, plus 2 healthy controls; seven LLMs as editors.
+- **Intervention / 干预:** An LLM editor changes the faulty model's weights in a sandbox for up to 30 turns, without retraining. Information varies by labeled examples (0, 5 or 100), tool tier (read weights as text, write code over the weights, or also run the model 10 to 50 times) and whether the fault is disclosed.
+- **Reported outcome / 结果:** Main evaluation (23 tasks; no examples, code access, fault disclosed): GPT-6.2 astra and GPT-6.2 sol each pass 12 of 23, DeepSeek V4 Pro 2. Information study (six tasks, 30 conditions, 1,244 runs): 62% pass with the fault disclosed and model runs, 4% with the fault undisclosed and weights read as text; a disclosed fault with no examples (46%) beats 100 examples without disclosure (38%).
+- **Comparisons / 对照:** Random edits that change as many weights never pass; two healthy control models test whether editors edit models that need no repair.
+- **Old capability / 保持:** A pass requires recovering at least half of the symptom gap and keeping accuracy on a held-out side set within 2 points of the lower of the faulty and clean models.
+- **Transfer / 迁移:** Covers three modalities and seven domains; each repair targets one model and one known fault type.
+- **Evidence boundary / 证据边界:** Preprint; one run per editor and condition, so no confidence intervals; small classifiers only; faults are constructed through poisoned or deleted training data.
 - **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
 ## Other direct-WSP entries / 尚待逐篇核对实证信息
