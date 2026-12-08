@@ -251,7 +251,7 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 - **Evidence boundary / 证据边界:** Preprint; supervised construction and retention data are required. This is a recomputed recipe, not copying a fixed delta; retention is limited to evaluated tasks.
 - **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
-### [Self-Upgrading Embodied Agents](https://arxiv.org/abs/2611.31117v1)
+### [Self-Upgrading Embodied Agents](https://arxiv.org/abs/2611.31117v2)
 
 - **Model / 对象:** Qwen3.5-27B acting in ALFWorld, a text household environment; smaller same-family models are compared.
 - **Intervention / 干预:** Uses its own experience and hidden-state contrasts to edit one tensor, with paired practice tests and an accept-or-abstain loop.

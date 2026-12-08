@@ -28,6 +28,104 @@
       "reviewed_at": "2026-12-01",
       "decision": "deferred",
       "reason": "Evaluation framework at v0.1 with two tasks; reconsider at its first frozen release."
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.08369",
+      "reviewed_at": "2026-12-08",
+      "decision": "excluded",
+      "reason": "A GRPO-trained editor changes an agent harness's code gates, not model weights."
+    },
+    {
+      "source": "zenodo",
+      "id": "24667114",
+      "reviewed_at": "2026-12-08",
+      "decision": "deferred",
+      "reason": "Record has no attached manuscript; reconsider when a PDF or arXiv version is posted."
+    },
+    {
+      "source": "zenodo",
+      "id": "24667094",
+      "reviewed_at": "2026-12-08",
+      "decision": "deferred",
+      "reason": "Record has no attached manuscript; reconsider when a PDF or arXiv version is posted."
+    },
+    {
+      "source": "zenodo",
+      "id": "24682681",
+      "reviewed_at": "2026-12-08",
+      "decision": "excluded",
+      "reason": "System design for decentralised mixture-of-experts training, not weight-space programming."
+    },
+    {
+      "source": "zenodo",
+      "id": "24812021",
+      "reviewed_at": "2026-12-08",
+      "decision": "excluded",
+      "reason": "Mainly a persona stance study; its secondary weight-edit arm found no contrast that passed Holm correction."
+    },
+    {
+      "source": "zenodo",
+      "id": "24867717",
+      "reviewed_at": "2026-12-08",
+      "decision": "excluded",
+      "reason": "Mainly context-harness optimisation; its locked weight-programming comparison reports no accuracy gain."
+    },
+    {
+      "source": "zenodo",
+      "id": "24861227",
+      "reviewed_at": "2026-12-08",
+      "decision": "excluded",
+      "reason": "Mainly a document-image attack study; the rank-2 weight patch is one secondary experiment."
+    },
+    {
+      "source": "zenodo",
+      "id": "24746619",
+      "reviewed_at": "2026-12-08",
+      "decision": "deferred",
+      "reason": "Exploratory curvature analysis of archived edit pairs; its own two-model gate failed."
+    },
+    {
+      "source": "zenodo",
+      "id": "24640320",
+      "reviewed_at": "2026-12-08",
+      "decision": "deferred",
+      "reason": "Main contribution is a differentiable-ontology representation; the LLM edits are on a toy network. Reconsider if the WSP results are reported on their own."
+    },
+    {
+      "source": "zenodo",
+      "id": "24578746",
+      "reviewed_at": "2026-12-08",
+      "decision": "deferred",
+      "reason": "Single-author early-stage scoping review, not primary research; consider for resources once it is updated."
+    },
+    {
+      "source": "zenodo",
+      "id": "24915405",
+      "reviewed_at": "2026-12-08",
+      "decision": "deferred",
+      "reason": "Software release; reconsider when the manuscript is posted as a paper or report."
+    },
+    {
+      "source": "zenodo",
+      "id": "24971533",
+      "reviewed_at": "2026-12-08",
+      "decision": "deferred",
+      "reason": "Framework description; the record does not report a controlled evaluation of its weight edits."
+    },
+    {
+      "source": "zenodo",
+      "id": "24971472",
+      "reviewed_at": "2026-12-08",
+      "decision": "deferred",
+      "reason": "Software release of the Metacog framework; see 24971533."
+    },
+    {
+      "source": "zenodo",
+      "id": "24983008",
+      "reviewed_at": "2026-12-08",
+      "decision": "deferred",
+      "reason": "Posted on the day of the 8 December review; read in the next round."
     }
   ],
   "signals": [

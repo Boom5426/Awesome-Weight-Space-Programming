@@ -89,7 +89,7 @@
 
 *能否把网络作为可生成的对象，而不是每个任务都重新优化？*
 
-- **[Towards Autoregressive Neural Network Parameter Generation](https://arxiv.org/abs/2611.25538)**（arXiv 预印本 2026）。**核心思路：**IGPG 训练权重 VQ-VAE 分词器和条件自回归生成器；部分留出结果衡量后续适应后的初始化收益。 **对未来权重编程的启发：**比较离散权重先验与智能体程序，并分别报告生成后的零样本性能及后续训练收益。
+- **[Towards Autoregressive Neural Network Parameter Generation](https://arxiv.org/abs/2611.25538)**（TMLR 2026）。**核心思路：**IGPG 训练权重 VQ-VAE 分词器和条件自回归生成器；部分留出结果衡量后续适应后的初始化收益。 **对未来权重编程的启发：**比较离散权重先验与智能体程序，并分别报告生成后的零样本性能及后续训练收益。
 
 - **[CrossGMN: Graph Metanetworks for Cross-Architecture Weight-Space Transformations](https://arxiv.org/abs/2610.01649)**（arXiv 预印本 2026）。**核心思路：**图元网络共同读取训练后的源权重和目标初始化，在蒸馏前生成压缩模型初始化。 **对未来权重编程的启发：**评估跨架构权重程序时，分别衡量源不变性、目标等变性及后续蒸馏过程。
 
@@ -128,13 +128,13 @@
 
 - **[Latent Merger: Latent-Space Composition of Hypernetwork-Generated LoRAs](https://arxiv.org/abs/2611.33048)**（arXiv 预印本 2026）。**核心思路：**学习型合并器先组合超网络潜变量，再解码为固定秩 LoRA；其几何结构不同于直接微调的适配器。 **对未来权重编程的启发：**检验共享编辑生成器是否提供更合适的组合空间；学习型潜合并不能等同于任意程序的直接相加。
 
-- **[Large-scale Model Merging via Recovery-aware Task Weighting](https://arxiv.org/abs/2611.33315)**（arXiv 预印本 2026）。**核心思路：**RaTW 依据可恢复的专家能力赋权，并在 CLIPMerge-100 同时评估均值和尾部任务保持。 **对未来权重编程的启发：**多程序验收可加入尾部任务保持指标，并公开权重计算所需的标注验证数据。
+- **[Large-scale Model Merging via Recovery-aware Task Weighting](https://arxiv.org/abs/2611.33315)**（arXiv 预印本 2026）。**核心思路：**RaTW 依据可恢复的专家能力赋权，并在 CLIPMerge-100 同时评估均值和尾部任务保持。 **对未来权重编程的启发：**多程序验收可加入尾部任务保持指标，并公开权重计算所需的标注验证数据。 [[代码](https://github.com/kaiyangli-ml/ratw-merging)] ![GitHub stars](https://img.shields.io/github/stars/kaiyangli-ml/ratw-merging.svg?logo=github&label=Stars)
 
-- **[Change Partners at Every Layer: Balanced Random Regrouping for Model Merging](https://arxiv.org/abs/2611.33308)**（arXiv 预印本 2026）。**核心思路：**在各层或矩阵重新平衡分组专家，减少相关的特征干扰。 **对未来权重编程的启发：**比较模块化编辑分配与固定分组；须注明任务身份及多组权重存储成本，不能当作单一通用检查点。
+- **[Change Partners at Every Layer: Balanced Random Regrouping for Model Merging](https://arxiv.org/abs/2611.33308)**（arXiv 预印本 2026）。**核心思路：**在各层或矩阵重新平衡分组专家，减少相关的特征干扰。 **对未来权重编程的启发：**比较模块化编辑分配与固定分组；须注明任务身份及多组权重存储成本，不能当作单一通用检查点。 [[代码](https://github.com/kaiyangli-ml/brr-merging)] ![GitHub stars](https://img.shields.io/github/stars/kaiyangli-ml/brr-merging.svg?logo=github&label=Stars)
 
 - **[Watch Where You Linearize: Predicting and Correcting Model-Merging Interference](https://arxiv.org/abs/2611.25000)**（arXiv 预印本 2026）。**核心思路：**接收模型附近的导数比原始骨干处更能预测合并干扰，LR-Merge 利用无标签探针构造代理。 **对未来权重编程的启发：**在已编辑宿主上测量第二个程序，并加入等计算量教师匹配；局部代理不保证远距离外推。
 
-- **[Model Merging Does Not Require Uniform LoRA Ranks](https://arxiv.org/abs/2611.06486)**（arXiv 预印本 2026）。**核心思路：**研究不同秩适配器，揭示按幅值筛选谱成分可能丢弃某个专家的有效分量。 **对未来权重编程的启发：**压缩组合编辑时逐项审计能力损失，避免只按参数范数决定保留何种行为。
+- **[Model Merging Does Not Require Uniform LoRA Ranks](https://arxiv.org/abs/2611.06486)**（NeurIPS 2026 Neural Network Artifacts 研讨会）。**核心思路：**研究不同秩适配器，揭示按幅值筛选谱成分可能丢弃某个专家的有效分量。 **对未来权重编程的启发：**压缩组合编辑时逐项审计能力损失，避免只按参数范数决定保留何种行为。
 
 - **[Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time](https://arxiv.org/abs/2203.05482)**（ICML 2022）。**核心思路：**通过平均兼容的微调检查点来组合模型。 **对未来权重编程的启发：**是权重组合的简单基线，也提示模型兼容性不可忽视。
 
