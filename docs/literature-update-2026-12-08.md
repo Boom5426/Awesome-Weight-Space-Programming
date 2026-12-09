@@ -15,7 +15,7 @@ read, not that its results were reproduced.
 - **Watch.** `scripts/watch.py` for 26 November to 8 December: arXiv (6 records that mention WSP and 7 adjacent hits),
   Zenodo (17 records), GitHub (53 new repositories that name the topic, 46 that mention it only in a README) and
   revision, title, venue and code-link signals for catalogued papers. The 7 December digest
-  ([#20](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/20)) is closed by this review.
+  ([#20](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/20)) is covered by this review.
 - **Community.** Open issues and pull requests.
 
 Each arXiv candidate was read in full (arXiv HTML), and each Zenodo report from its attached PDF. Every number in a
