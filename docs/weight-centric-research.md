@@ -4,7 +4,7 @@
 
 **Selection rule:** Include a paper when it offers a concrete, testable idea for reading or writing weights, transferring computations across networks, composing multiple updates, or preserving existing capabilities. General fine-tuning, compression, or optimization papers without such a connection are not included. A proposed connection is a research hypothesis, not an established result.
 
-**Current selection:** 77 papers across 6 research tracks. The original 21-paper selection has been supplemented by a systematic cross-keyword search, with entries retained only when they suggest a testable weight-programming idea. Papers already listed in the [main related-work catalog](../README.md#related-research) are not duplicated here.
+**Current selection:** 78 papers across 6 research tracks. The original 21-paper selection has been supplemented by a systematic cross-keyword search, with entries retained only when they suggest a testable weight-programming idea. Papers already listed in the [main related-work catalog](../README.md#related-research) are not duplicated here.
 
 ## Reading map
 
@@ -123,6 +123,8 @@
 ## Weight Arithmetic, Merging & Interference
 
 *How can changes be combined without destroying existing capabilities?*
+
+- **[SkillVec: Extracting Composable Skills via Weight-Space Editing](https://arxiv.org/abs/2612.02295)** (arXiv preprint 2026). **Weight-centric idea:** Turns independently trained LoRA adapters into skill vectors by removing their response to common input directions (base-model activation means, mostly at chat-template slots) and keeping output directions shared across three seeds. Summing six such vectors averages 70.5% over six open-weight models, against 61.3% for Iso-C, the best merging baseline, and 77.2% for joint multitask training. **Potential WSP inspiration:** Test whether projecting each weight edit off the host's shared chat-template input directions lets independently written programs be summed; here that projection alone, on single adapters, averages 72.7%, above the three-seed version. Results cover gradient-trained rank-16 LoRA adapters for non-conflicting skills, each tied to its base model; hand-written edits and conflicting skills are untested. [[code](https://github.com/Rituraj003/SkillVec)] ![GitHub stars](https://img.shields.io/github/stars/Rituraj003/SkillVec.svg?logo=github&label=Stars)
 
 - **[One Offset, Many Models: A Weight-Space Audit of Decision Models](https://arxiv.org/abs/2611.39674)** (arXiv preprint 2026). **Weight-centric idea:** Splits each released fine-tune update into a constant offset, the update applied to a mean calibration input, and an input-dependent remainder. Across 31 decision-model releases, offsets are exchangeable, and their average adds +8.8 to +10.5 Decision Index points to an untouched base without training. **Potential WSP inspiration:** Compare weight-program gains with a shared constant-offset reference, because much of a decision gain needs no prompt-dependent computation. Results cover decision benchmarks under one prompt, not broad capability retention. [[code](https://github.com/knoveleng/one-offset)] ![GitHub stars](https://img.shields.io/github/stars/knoveleng/one-offset.svg?logo=github&label=Stars)
 

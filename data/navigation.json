@@ -59,7 +59,10 @@
             "wsp-tabular-foundation-models",
             "wsp-structured-tabular-zero-shot",
             "closed-form-frozen-encoder-classifiers",
-            "materials-science-wsp"
+            "materials-science-wsp",
+            "bio-wsp",
+            "coretab",
+            "llm-written-cxr-weights"
           ]
         },
         {
@@ -90,7 +93,12 @@
             "llm-guided-transformer-repair",
             "vlm-repair-low-bit-audit",
             "diffusion-program-construction",
-            "jepa-world-model-wsp"
+            "jepa-world-model-wsp",
+            "patch-dont-retrain",
+            "wsp-weather",
+            "rv-wsp",
+            "policypolish",
+            "autonomous-safety-control"
           ]
         },
         {
@@ -106,7 +114,9 @@
             "iwibench",
             "weightbench",
             "spatial-wsp-vs-lora",
-            "edit-ready-vision-training"
+            "edit-ready-vision-training",
+            "inference-configuration-check",
+            "bench-doremi"
           ]
         },
         {

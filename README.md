@@ -48,9 +48,9 @@ Planning an experiment? See the [evaluation research guide](docs/wsp-research-op
 <!-- AUTO:START updates -->
 | Date | What changed |
 | --- | --- |
+| `2026-12-08` | Added 18 entries: ten direct-WSP papers (LLM-built predictors for 74 biomedical tasks in BioWSP and for tabular data in CoreTab, a chest X-ray test against matched baselines, weight patches for a robot policy, AI weather models and optical-network policies, a closed-form VLM edit compared with LoRA, a dual-use safety-editing study, a preregistered check of the *Sparks* edit, and the community-suggested Bench-DoReMi ([#21](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/21))), two related repair baselines, one weight-centric paper and five Zenodo reports. Moved FWSP, Autonomous Parameter Surgery, Blind Deployment-Fault Repair, Orbit Audits, Language Models Can Rewrite Their Own Weights, BaseRSI and Self-Upgrading Embodied Agents to their latest arXiv versions, and recorded two formal venues and two new code links; see the [dated review](docs/literature-update-2026-12-08.md). |
 | `2026-12-01` | Added 12 entries: six direct-WSP papers (three benchmarks of weight editors, a decoding-control audit of the *Sparks* math repair, edit programs for recommenders, and a negative result on a small vision-language model), one weight-centric paper, two related repair baselines and three reports, including the LLM-written looped transformers of LoopedWSP and the community-suggested *Knowing Is Not Committing* ([#18](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/18)). Moved FWSP, PAWP-TTS, WeightCode and Robot Foundation Model Repair to their latest arXiv versions and added OpenWSP to Start Here; see the [dated review](docs/literature-update-2026-12-01.md). |
 | `2026-11-26` | Expanded the 26 November update with 25 additional papers/manuscripts: 11 direct-WSP items, 9 weight-centric papers and 5 related foundations. Reduced Start Here to five research questions, with up to three complementary, evidence-driven papers per question. The two search passes add 42 entries in total; see the [dated review](docs/literature-update-2026-11-26.md). Community PRs [#12](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/12) and [#13](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/13) are merged. |
-| `2026-11-22` | Added [Language Models Can Rewrite Their Own Weights](https://arxiv.org/abs/2611.21885) to Direct WSP and the evidence matrix: a 27B model reports gradient-free self-editing (+6.6 percentage points on held-out problems) and eight accepted improvement sessions, with scope and retention caveats. |
 <!-- AUTO:END updates -->
 
 <a id="research-papers"></a>
@@ -59,12 +59,32 @@ Planning an experiment? See the [evaluation research guide](docs/wsp-research-op
 <!-- AUTO:START direct -->
 Research directly involving programmatic inspection, construction, or modification of neural-network weights, with informative method and task tags.
 
-**69 papers and manuscripts** · [2026 (69)](#2026)
+**79 papers and manuscripts** · [2026 (79)](#2026)
 
 **Evidence audit:** [WSP Evidence Matrix](docs/wsp-evidence.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 69 papers
+### 🗓️ 2026 — 79 papers
+
+- **[BioWSP]** `[Biomedical Benchmark]` `[Example-free Construction]` BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.10537)]
+
+- **[Patch, Don't Retrain]** `[Robot Policy]` `[Git-style Patches]` Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy? (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.10458)]
+
+- **[WSP-Weather]** `[AI Weather Models]` `[Long-Rollout Repair]` Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.11187)] [[code](https://github.com/AGI-2030/WSP-Weather)] ![GitHub stars](https://img.shields.io/github/stars/AGI-2030/WSP-Weather.svg?logo=github&label=Stars)
+
+- **[LLM-Written CXR Weights]** `[Chest X-ray]` `[Matched Baselines]` Can an LLM Write a Medical Classifier's Weights? A Controlled Test of Weight-Space Programming on Pediatric Chest X-rays (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.08165)] [[code](https://github.com/mahdhindi/llm-written-cxr-weights)] ![GitHub stars](https://img.shields.io/github/stars/mahdhindi/llm-written-cxr-weights.svg?logo=github&label=Stars)
+
+- **[RV-WSP]** `[VLM Ten-class Recognition]` `[Supervised Ridge Fit]` RV-WSP: Forward-Only Weight Editing for Ten-Class Visual Recognition (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.07010)]
+
+- **[Inference-Configuration Check]** `[Preregistered Replication]` `[Thinking-off Baseline]` How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.05890)] [[preregistration](https://osf.io/w4g7u)] [[data](https://osf.io/3r9vq)]
+
+- **[Autonomous Safety Control]** `[Safety Alignment]` `[Weakening & Restoration]` Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.05484)]
+
+- **[Bench-DoReMi]** `[Fault Disclosure]` `[Missing Information]` Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information? (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.04093)] [[code](https://github.com/HeartyHaven/Bench-DoReMi)] ![GitHub stars](https://img.shields.io/github/stars/HeartyHaven/Bench-DoReMi.svg?logo=github&label=Stars)
+
+- **[PolicyPolish]** `[Optical Network RL]` `[Policy Repair]` PolicyPolish: LLM-Guided Weight Editing of Reinforcement Learning Policies for Dynamic RMSA in Elastic Optical Networks (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.02938)]
+
+- **[CoreTab]** `[Tabular Classification]` `[Sparse Rule Networks]` Neural Engineering with Weight-Space Programming: Efficient Tabular Predictors Built by LLMs (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.01168)] [[code](https://github.com/CORE-COgnitive-softwaRE-Labs/corewsp)] ![GitHub stars](https://img.shields.io/github/stars/CORE-COgnitive-softwaRE-Labs/corewsp.svg?logo=github&label=Stars)
 
 - **[Edits Without Abilities]** `[VLM Document OCR]` `[Proxy Optimization]` Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.39858)] [[code](https://github.com/misraj-ai/wsp-vlm)] ![GitHub stars](https://img.shields.io/github/stars/misraj-ai/wsp-vlm.svg?logo=github&label=Stars)
 
@@ -88,7 +108,7 @@ Research directly involving programmatic inspection, construction, or modificati
 
 - **[Weight Coding]** `[Production Recommenders]` `[Online A/B Evaluation]` Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.29613)]
 
-- **[Blind Deployment-Fault Repair]** `[Blind Diagnosis]` `[Script Controls]` Where Does a Weight-Editing Agent Help? Blind Diagnosis and Repair of Deployment Faults in Vision Models (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.28781)]
+- **[Blind Deployment-Fault Repair]** `[Blind Diagnosis]` `[Script Controls]` Where Does Weight-Space Programming Help in Repairing Vision Models? (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.28781)]
 
 - **[LLM-Guided Transformer Repair]** `[Controller vs Operator]` `[Matched Search]` Can an LLM Repair a Language Model in Weight Space Without Gradient Training? (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.25613)]
 
@@ -100,7 +120,7 @@ Research directly involving programmatic inspection, construction, or modificati
 
 - **[Weight-Space Reading]** `[Behavior Forecasting]` `[No-op Controls]` Weight-Space Reading (**alphaXiv manuscript 2026**) [[paper](https://www.alphaxiv.org/abs/2611.weight-space-reading-language-models)] [[code](https://github.com/suayptalha/wsr)] ![GitHub stars](https://img.shields.io/github/stars/suayptalha/wsr.svg?logo=github&label=Stars)
 
-- **[FWSP]** `[Deterministic Editing]` `[Capability Boundaries]` Do We Really Need an LLM for Weight-Space Programming? A Unified Forward-Only Optimization Framework and Its Capability Boundaries (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.34612)]
+- **[FWSP]** `[Deterministic Editing]` `[Capability Boundaries]` Do We Really Need an LLM for Weight-Space Programming? A Unified Forward-Only Optimization Framework and Its Capability Boundaries (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.34612)]
 
 - **[Kolpona]** `[RTL Generation]` `[Neuron Programming]` Kolpona: An Agentic Framework with Gradient-Free Neuron Programming for RTL Generation (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.33973)]
 
@@ -196,7 +216,7 @@ Research directly involving programmatic inspection, construction, or modificati
 
 - **[WeightLoop]** `[Experimental Feedback]` `[Continual Adaptation]` WeightLoop: Weight-Space Programming with Experimental Feedback (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.07319)] [[code](https://github.com/limengran98/WeightLoop)] ![GitHub stars](https://img.shields.io/github/stars/limengran98/WeightLoop.svg?logo=github&label=Stars)
 
-- **[Orbit Audits]** `[Weight Reading]` `[Symmetry]` Consistency Is Not Understanding: Orbit Audits for Neural Field Weight Readers (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.05798)]
+- **[Orbit Audits]** `[Weight Reading]` `[Symmetry]` Function-Preserving Audits of Visual Weight Readers (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.05798)]
 
 - **[Clinical Network Audits]** `[Clinical AI]` `[Auditing & Repair]` Weight-space programming for auditing clinical decision networks (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.05341)] [[code](https://github.com/hnusrat1/weightspace-rt)] ![GitHub stars](https://img.shields.io/github/stars/hnusrat1/weightspace-rt.svg?logo=github&label=Stars)
 
@@ -209,6 +229,16 @@ Research directly involving programmatic inspection, construction, or modificati
 ## 📝 Reports and Blogs
 
 <!-- AUTO:START reports -->
+- **[Written, Not Trained]** `[Fault Detection]` `[Single-Error Repair]` Written, Not Trained: An LLM Repairs a Deployed Fault Detector from a Single Error, and the Repair Carries Over to New Machines (**Zenodo Report 2026**) [[report](https://doi.org/10.5281/zenodo.24950205)] [[code](https://github.com/RobertoVetere/t2w-llm-sweep)] ![GitHub stars](https://img.shields.io/github/stars/RobertoVetere/t2w-llm-sweep.svg?logo=github&label=Stars) · From one missed race-fault window and five healthy ones, Claude Opus 5.5, Claude Sonnet 5.5 and Qwen3.8-27B agents rewrite a small LLM-written bearing-fault network without gradients, restoring the deleted class (+77 to +86 points on clean CWRU) and beating gradient, prototype, kurtosis and CNN rivals there and on the mean over five other machines. Ball faults stay hard; with twenty cases, gradient fine-tuning ties or wins on CWRU.
+
+- **[WSP of LoRA Adapters]** `[LoRA Adapters]` `[Closed-form Readout]` Weight-Space Programming of LoRA Adapters (**Zenodo Report 2026**) [[report](https://doi.org/10.5281/zenodo.24816051)] · Claude Opus 5.5 fits LoRA weights by ridge regression on training-example activations (supervised closed-form fit, no gradients). On Qwen3-0.6B Banking77, one written readout at step 10 of Adam training reaches plain training's step-300 test accuracy by step 100 at about half the KL; a higher learning rate catches up by step 150 and matches the edit on SmolLM2-135M. Whole written adapters trail training by about 0.2; one run per arm.
+
+- **[Weight-Space Repair]** `[Repair Acceptance]` `[Off-Target Regressions]` Accepting Weight-Space Repairs: Off-Target Regressions in Weight-Space Programming (**Zenodo Report 2026**) [[report](https://doi.org/10.5281/zenodo.24763214)] [[code](https://github.com/ayushh0110/Weight-Space-Repair)] ![GitHub stars](https://img.shields.io/github/stars/ayushh0110/Weight-Space-Repair.svg?logo=github&label=Stars) [[PyPI](https://pypi.org/project/wsr/0.1.1/)] · With a Claude Opus 5.5 agent on three 0.5B–1.5B models, 45 of 75 task-improving candidates broke an off-target guardrail, including 10 of 11 from standard baselines; the judge (held-out sign test plus guardrails) accepted none of 210 random candidates. Most accepted repairs (22 of 29) are inference-time probe-gated steering, not weight files, and the language patches are fitted with Adam.
+
+- **[Handwritten Weights]** `[Capability Installation]` `[Arithmetic Graft]` Handwritten Weights: Writing New Capabilities into a Pretrained Language Model by Hand (**Zenodo Report 2026**) [[report](https://doi.org/10.5281/zenodo.24713989)] [[code](https://github.com/RobertoVetere/handwritten-weights)] ![GitHub stars](https://img.shields.io/github/stars/RobertoVetere/handwritten-weights.svg?logo=github&label=Stars) · Claude hand-writes weights for stories15M: a 7-layer, 800-weight circuit grafted beside the frozen model takes GPT-3 addition and subtraction from 0% to 100% for one prompt template, leaving story-text outputs unchanged, and in-weight edits teach seven capitals (0% to 91.4% on held-out paraphrases) and single-digit addition (6.3% to 27.5% exact). One model, one session, no baseline methods; the 91.4% version also names a taught capital on 65% of untaught-country prompts.
+
+- **[Installed, Not Trained]** `[Program Installation]` `[Tape Machine]` Installed, not trained: plugging programs into a model's weights (**Zenodo Report 2026**) [[report](https://doi.org/10.5281/zenodo.24570919)] [[project](https://dtsbourg.me/en/articles/installed-not-trained)] · Closed-form edits turn one first-layer delta-rule head of Qwen3.5-4B-Base into a tape machine that writes the 1,023-move ten-disk Tower of Hanoi solution without error; prompting solves four disks once in six attempts, and a LoRA trained on one to six disks fails at seven. On English and code the patch costs what deleting the head costs. One model, full precision; Claude and the author wrote the edits over many attempts.
+
 - **[Knowing Is Not Committing]** `[Replication]` `[Truth-gated Reflex]` Knowing Is Not Committing: Replicating MIT's weight-space edit and programming a truth-gated reflex into a 0.8B reasoning model (**Zenodo Report 2026**) [[report](https://doi.org/10.5281/zenodo.24601235)] [[code](https://github.com/NeoCortex0815/knowing-is-not-committing)] [[WT-A weights](https://huggingface.co/NeoCortex0815/Qwen3.5-0.8B-WT-A)] [[R-MLP weights](https://huggingface.co/NeoCortex0815/Qwen3.5-0.8B-R-MLP)] ![GitHub stars](https://img.shields.io/github/stars/NeoCortex0815/knowing-is-not-committing.svg?logo=github&label=Stars) · Rebuilds the *Sparks* math-looping repair edit and writes a closing reflex, gated by a fitted truth probe, into 16 MLP neurons. The reflex trails that edit on fresh MATH problems. Copying the pre-trained base's MLP blocks into the post-trained model restores closing at correct answers but lowers instruction following.
 
 - **[LoopedWSP]** `[Looped Transformers]` `[Algorithm Construction]` Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning (**Technical Blog 2026**) [[blog](https://mbzuai-oryx.github.io/LoopedWSP/)] [[code](https://github.com/mbzuai-oryx/LoopedWSP)] ![GitHub stars](https://img.shields.io/github/stars/mbzuai-oryx/LoopedWSP.svg?logo=github&label=Stars) · Claude Opus 5.5 writes, in code and without training, every weight of single-block looped transformers: 100% on 1,000 Maze-Hard mazes with 19,936 weights (26% when it answers directly), and 100% on the tested Sudoku-Extreme, Tower of Hanoi and GraphWalks sets. The algorithms were known in advance, and the same architecture trained from random weights solved no test maze.
@@ -239,7 +269,7 @@ Research directly involving programmatic inspection, construction, or modificati
 
 Not all useful ideas for future weight programming come from editing papers. Our new **[Weight-Centric Research](docs/weight-centric-research.md)** reading series explores neural weights as objects to understand, represent, generate, compose, and protect. These studies are **inspirations and baselines**, not automatically direct WSP.
 
-**77 curated papers across six research tracks:**
+**78 curated papers across six research tracks:**
 
 | Track | Research question |
 | --- | --- |
@@ -293,6 +323,10 @@ Learned compilers, hypernetworks, and adapter generators that map instructions o
 ### Model Editing & Weight-Space Foundations
 
 Research on modifying facts or behaviors, parameter differences, symmetries, and learned weight representations.
+
+- **[StratEdit]** `[Fisher Static Edit]` `[Overthinking Repair]` StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.04220)] · One answer-free update along length-coupled Fisher directions edits 0.28% of Qwen3-8B and 0.24% of Qwen3.5-35B-A3B weights and cuts blind MATH thinking length by 57%, with accuracy 92.6%→92.3% (8B) and 83.3%→93.3% (35B, mostly from fewer 16k truncations). 8B WikiText-2 perplexity rises 16.1%, and a step-60 length-penalty RL checkpoint is shorter at 92.7%. Gradient-built and LLM-free, it is a repair baseline for loop and length edits, not gradient-free WSP.
+
+- **[Generator-Gap Repair]** `[Fisher Steering]` `[Jet Tagging]` Bridging the generator gap: weight-space repair of neural networks for jet tagging with Fisher steering (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.00181)] · Fisher scouting picks the two layers most sensitive to a Herwig/Pythia switch; K Fisher-direction and two logit-recalibration coefficients are fitted by L-BFGS on labelled target jets. With 10,000 jets, five directions recover 0.39 (Herwig→Pythia) and 0.50 (Pythia→Herwig) of ParticleNet's gluon-rejection gap at 70% quark efficiency, versus 0.55 and 0.65 for full fine-tuning. Scouting uses a further 100,000 labelled jets; gradient-based and LLM-free, this is a repair baseline, not gradient-free WSP.
 
 - **[VEFR]** `[Gradient-guided Search]` `[Simulation-based Inference]` Post-training weight repair for simulation-based inference (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.41264)] · Gradient-proposed and evolutionary edits to trained likelihood-ratio networks are kept only when paired mock fits improve a Higgs-coupling estimate. All 18 networks improve on fresh mock datasets, though one of 32 event resamples reverses the mean gain. Gradients drive the search and no language model is used, so this is a repair baseline, not gradient-free WSP.
 

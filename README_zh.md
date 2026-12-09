@@ -51,9 +51,9 @@
 <!-- AUTO:START updates -->
 | 日期 | 更新内容 |
 | --- | --- |
+| `2026-12-08` | 新增 18 条：直接 WSP 论文 10 篇（BioWSP 中为 74 个生物医学任务、CoreTab 中为表格数据由 LLM 构造预测器，胸部 X 光上与匹配基线的对照测试，机器人策略、AI 天气模型与光网络策略的权重补丁，与 LoRA 对比的视觉语言模型闭式编辑，一项两用性的安全编辑研究，对 *Sparks* 编辑的预注册复核，以及社区推荐的 Bench-DoReMi（[#21](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/21)）），相关修复基线 2 篇，权重相关研究 1 篇，Zenodo 报告 5 篇。FWSP、Autonomous Parameter Surgery、Blind Deployment-Fault Repair、Orbit Audits、Language Models Can Rewrite Their Own Weights、BaseRSI 和 Self-Upgrading Embodied Agents 已更新到 arXiv 最新版本，并记录了 2 个正式发表信息与 2 个新代码链接；详见[本轮整理](docs/literature-update-2026-12-08.md)。 |
 | `2026-12-01` | 新增 12 条：直接 WSP 论文 6 篇（3 个权重编辑基准、1 项对 *Sparks* 数学修复的解码对照审计、推荐模型的编辑程序，以及小型视觉语言模型上的负面结果），权重相关研究 1 篇，相关修复基线 2 篇，报告 3 篇，包括 LLM 直接写出循环 Transformer 的 LoopedWSP 和社区推荐的 *Knowing Is Not Committing*（[#18](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/18)）。FWSP、PAWP-TTS、WeightCode 和机器人基础模型修复已更新到 arXiv 最新版本，入门表格加入 OpenWSP；详见[本轮整理](docs/literature-update-2026-12-01.md)。 |
 | `2026-11-26` | 扩大 11 月 26 日检索，再补 25 篇论文/手稿：直接 WSP 11 篇、权重相关研究 9 篇、相关基础 5 篇；入门表格精简为 5 个问题，每项最多 3 篇有实质实验支撑且互补的论文。两轮共补充 42 条，详见[本轮整理](docs/literature-update-2026-11-26.md)。社区 PR [#12](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/12) 与 [#13](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/13) 已合并。 |
-| `2026-11-22` | 新增[Language Models Can Rewrite Their Own Weights](https://arxiv.org/abs/2611.21885) 至直接 WSP 与证据矩阵：27B 模型通过免梯度自我编辑，在未见测试题上报告提升 6.6 个百分点，并经历 8 轮被接受的修改；同时标明能力保持与泛化证据边界。 |
 <!-- AUTO:END updates -->
 
 <a id="research-papers"></a>
@@ -62,12 +62,32 @@
 <!-- AUTO:START direct -->
 直接通过程序读取、构建或修改神经网络权重的研究，并标注方法与任务属性。
 
-**69 篇论文与手稿** · [2026（69）](#2026)
+**79 篇论文与手稿** · [2026（79）](#2026)
 
 **证据整理：** [WSP 证据矩阵](docs/wsp-evidence.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 69 篇
+### 🗓️ 2026 — 79 篇
+
+- **[BioWSP]** `[生物医学基准]` `[无训练样本构造]` BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.10537)]
+
+- **[Patch, Don't Retrain]** `[机器人策略]` `[Git 式补丁]` Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.10458)]
+
+- **[WSP-Weather]** `[AI 气象模型]` `[长时滚动修复]` Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.11187)] [[代码](https://github.com/AGI-2030/WSP-Weather)] ![GitHub stars](https://img.shields.io/github/stars/AGI-2030/WSP-Weather.svg?logo=github&label=Stars)
+
+- **[LLM-Written CXR Weights]** `[胸部 X 光]` `[匹配基线]` Can an LLM Write a Medical Classifier's Weights? A Controlled Test of Weight-Space Programming on Pediatric Chest X-rays（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.08165)] [[代码](https://github.com/mahdhindi/llm-written-cxr-weights)] ![GitHub stars](https://img.shields.io/github/stars/mahdhindi/llm-written-cxr-weights.svg?logo=github&label=Stars)
+
+- **[RV-WSP]** `[视觉语言十类识别]` `[监督岭回归拟合]` RV-WSP: Forward-Only Weight Editing for Ten-Class Visual Recognition（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.07010)]
+
+- **[Inference-Configuration Check]** `[预注册复现]` `[关闭思考基线]` How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.05890)] [[预注册](https://osf.io/w4g7u)] [[数据](https://osf.io/3r9vq)]
+
+- **[Autonomous Safety Control]** `[安全对齐]` `[削弱与恢复]` Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.05484)]
+
+- **[Bench-DoReMi]** `[故障披露]` `[信息缺失]` Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.04093)] [[代码](https://github.com/HeartyHaven/Bench-DoReMi)] ![GitHub stars](https://img.shields.io/github/stars/HeartyHaven/Bench-DoReMi.svg?logo=github&label=Stars)
+
+- **[PolicyPolish]** `[光网络强化学习]` `[策略修复]` PolicyPolish: LLM-Guided Weight Editing of Reinforcement Learning Policies for Dynamic RMSA in Elastic Optical Networks（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.02938)]
+
+- **[CoreTab]** `[表格分类]` `[稀疏规则网络]` Neural Engineering with Weight-Space Programming: Efficient Tabular Predictors Built by LLMs（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.01168)] [[代码](https://github.com/CORE-COgnitive-softwaRE-Labs/corewsp)] ![GitHub stars](https://img.shields.io/github/stars/CORE-COgnitive-softwaRE-Labs/corewsp.svg?logo=github&label=Stars)
 
 - **[Edits Without Abilities]** `[视觉语言文档 OCR]` `[代理指标优化]` Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.39858)] [[代码](https://github.com/misraj-ai/wsp-vlm)] ![GitHub stars](https://img.shields.io/github/stars/misraj-ai/wsp-vlm.svg?logo=github&label=Stars)
 
@@ -91,7 +111,7 @@
 
 - **[Weight Coding]** `[生产推荐系统]` `[在线 A/B 评估]` Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.29613)]
 
-- **[Blind Deployment-Fault Repair]** `[盲诊断]` `[脚本对照]` Where Does a Weight-Editing Agent Help? Blind Diagnosis and Repair of Deployment Faults in Vision Models（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.28781)]
+- **[Blind Deployment-Fault Repair]** `[盲诊断]` `[脚本对照]` Where Does Weight-Space Programming Help in Repairing Vision Models?（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.28781)]
 
 - **[LLM-Guided Transformer Repair]** `[控制器与算子区分]` `[匹配搜索]` Can an LLM Repair a Language Model in Weight Space Without Gradient Training?（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.25613)]
 
@@ -103,7 +123,7 @@
 
 - **[Weight-Space Reading]** `[行为预测]` `[无效编辑对照]` Weight-Space Reading（**alphaXiv 手稿 2026**）[[论文](https://www.alphaxiv.org/abs/2611.weight-space-reading-language-models)] [[代码](https://github.com/suayptalha/wsr)] ![GitHub stars](https://img.shields.io/github/stars/suayptalha/wsr.svg?logo=github&label=Stars)
 
-- **[FWSP]** `[确定性编辑]` `[能力边界]` Do We Really Need an LLM for Weight-Space Programming? A Unified Forward-Only Optimization Framework and Its Capability Boundaries（**arXiv 2026**）[[论文](https://arxiv.org/abs/2611.34612)]
+- **[FWSP]** `[确定性编辑]` `[能力边界]` Do We Really Need an LLM for Weight-Space Programming? A Unified Forward-Only Optimization Framework and Its Capability Boundaries（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.34612)]
 
 - **[Kolpona]** `[RTL 生成]` `[神经元编程]` Kolpona: An Agentic Framework with Gradient-Free Neuron Programming for RTL Generation（**arXiv 2026**）[[论文](https://arxiv.org/abs/2611.33973)]
 
@@ -199,7 +219,7 @@
 
 - **[WeightLoop]** `[实验反馈]` `[持续适应]` WeightLoop: Weight-Space Programming with Experimental Feedback（**arXiv 2026**）[[论文](https://arxiv.org/abs/2611.07319)] [[代码](https://github.com/limengran98/WeightLoop)] ![GitHub stars](https://img.shields.io/github/stars/limengran98/WeightLoop.svg?logo=github&label=Stars)
 
-- **[Orbit Audits]** `[权重读取]` `[对称性]` Consistency Is Not Understanding: Orbit Audits for Neural Field Weight Readers（**arXiv 2026**）[[论文](https://arxiv.org/abs/2611.05798)]
+- **[Orbit Audits]** `[权重读取]` `[对称性]` Function-Preserving Audits of Visual Weight Readers（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.05798)]
 
 - **[Clinical Network Audits]** `[临床 AI]` `[审计与修复]` Weight-space programming for auditing clinical decision networks（**arXiv 2026**）[[论文](https://arxiv.org/abs/2611.05341)] [[代码](https://github.com/hnusrat1/weightspace-rt)] ![GitHub stars](https://img.shields.io/github/stars/hnusrat1/weightspace-rt.svg?logo=github&label=Stars)
 
@@ -212,6 +232,16 @@
 ## 📝 报告与博客
 
 <!-- AUTO:START reports -->
+- **[Written, Not Trained]** `[故障检测]` `[单错误修复]` Written, Not Trained: An LLM Repairs a Deployed Fault Detector from a Single Error, and the Repair Carries Over to New Machines（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24950205)] [[代码](https://github.com/RobertoVetere/t2w-llm-sweep)] ![GitHub stars](https://img.shields.io/github/stars/RobertoVetere/t2w-llm-sweep.svg?logo=github&label=Stars) · 仅凭一个漏检的滚道故障窗口和五个健康窗口，Claude Opus 5.5、Claude Sonnet 5.5 与 Qwen3.8-27B 智能体不用梯度改写一个由 LLM 编写的小型轴承故障检测网络，恢复被删除的类别（干净 CWRU 测试上提升 77 至 86 个百分点），并在该测试及另外五台机器的平均结果上胜过梯度、原型、峭度规则和 CNN 等对手。滚珠故障仍是难点；有二十个样本时，梯度微调在 CWRU 上持平或更优。
+
+- **[WSP of LoRA Adapters]** `[LoRA 适配器]` `[闭式读出]` Weight-Space Programming of LoRA Adapters（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24816051)] · Claude Opus 5.5 以训练样本激活上的岭回归求出 LoRA 权重（有监督的闭式拟合，不用梯度）。在 Qwen3-0.6B 的 Banking77 上，于 Adam 训练第 10 步写入一个末层读出，到第 100 步即达到常规训练第 300 步的测试准确率，KL 约为一半；更高学习率到第 150 步追平，在 SmolLM2-135M 上则与该编辑效果相当。从零写出的完整适配器比训练低约 0.2；每组仅一次运行。
+
+- **[Weight-Space Repair]** `[修复验收]` `[脱靶退化]` Accepting Weight-Space Repairs: Off-Target Regressions in Weight-Space Programming（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24763214)] [[代码](https://github.com/ayushh0110/Weight-Space-Repair)] ![GitHub stars](https://img.shields.io/github/stars/ayushh0110/Weight-Space-Repair.svg?logo=github&label=Stars) [[PyPI](https://pypi.org/project/wsr/0.1.1/)] · 以 Claude Opus 5.5 为智能体、在三个 0.5B–1.5B 模型上，75 个提升了目标指标的候选中有 45 个破坏了非目标护栏，其中标准基线的 11 个中占 10 个；评审器（留出集符号检验加护栏）对 210 个随机候选一个也未接受。多数获接受的修复（29 个中 22 个）是推理时的探针门控引导，而非权重文件；语言类权重补丁则用 Adam 拟合。
+
+- **[Handwritten Weights]** `[能力写入]` `[算术嫁接]` Handwritten Weights: Writing New Capabilities into a Pretrained Language Model by Hand（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24713989)] [[代码](https://github.com/RobertoVetere/handwritten-weights)] ![GitHub stars](https://img.shields.io/github/stars/RobertoVetere/handwritten-weights.svg?logo=github&label=Stars) · Claude 为 stories15M 手写权重：在冻结模型旁嫁接一个 7 层、800 个权重的电路，使 GPT-3 加减法基准在单一提示模板下从 0% 升至 100%，故事文本上的输出保持不变；只改动已有权重则教会七个首都（留出改写句上从 0% 到 91.4%）和一位数加法（精确答案从 6.3% 到 27.5%）。仅一个模型、一次会话，没有其他方法作基线；91.4% 的版本在 65% 的未教国家提示上也会给出某个已教首都。
+
+- **[Installed, Not Trained]** `[程序安装]` `[纸带机]` Installed, not trained: plugging programs into a model's weights（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24570919)] [[项目](https://dtsbourg.me/en/articles/installed-not-trained)] · 以闭式计算的编辑把 Qwen3.5-4B-Base 第一层的一个 delta-rule 循环注意力头改造成纸带机，使模型无误写出十盘汉诺塔的完整解（1,023 步）；带示例提示的原模型在四盘上六次仅成功一次，在一至六盘上训练的 LoRA 到七盘即失败。在英文与代码文本上，补丁的代价与删除该注意力头相同。仅测一个模型且需全精度运行；编辑由 Claude 与作者经多次尝试写成。
+
 - **[Knowing Is Not Committing]** `[复现]` `[真值门控反射]` Knowing Is Not Committing: Replicating MIT's weight-space edit and programming a truth-gated reflex into a 0.8B reasoning model（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24601235)] [[代码](https://github.com/NeoCortex0815/knowing-is-not-committing)] [[WT-A 权重](https://huggingface.co/NeoCortex0815/Qwen3.5-0.8B-WT-A)] [[R-MLP 权重](https://huggingface.co/NeoCortex0815/Qwen3.5-0.8B-R-MLP)] ![GitHub stars](https://img.shields.io/github/stars/NeoCortex0815/knowing-is-not-committing.svg?logo=github&label=Stars) · 重建 *Sparks* 中的数学推理死循环修复编辑，并以拟合的真值探针为门控，向 16 个 MLP 神经元写入收尾反射，该反射在新题上的准确率低于原编辑。将预训练基座的 MLP 块拷回后训练模型可恢复在正确答案处收尾，但指令遵循下降。
 
 - **[LoopedWSP]** `[循环 Transformer]` `[算法构造]` Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning（**技术博客 2026**）[[博客](https://mbzuai-oryx.github.io/LoopedWSP/)] [[代码](https://github.com/mbzuai-oryx/LoopedWSP)] ![GitHub stars](https://img.shields.io/github/stars/mbzuai-oryx/LoopedWSP.svg?logo=github&label=Stars) · Claude Opus 5.5 不经训练，用代码写出单块循环 Transformer 的全部权重：以 19,936 个权重解对 1,000 个 Maze-Hard 测试迷宫（直接作答为 26%），在所测的 Sudoku-Extreme、汉诺塔和 GraphWalks 上也全部正确。所用算法事先已知；同一架构从随机权重训练则解不出任何测试迷宫。
@@ -242,7 +272,7 @@
 
 未来的权重编程不必只从模型编辑论文中寻找灵感。新增的 **[权重相关研究](docs/weight-centric-research_zh.md)** 系列把权重作为可理解、可表征、可生成、可组合和可保护的对象。这些论文提供**方法启发与比较基线**，不等于直接 WSP。
 
-**现收录 77 篇，分成六条研究线：**
+**现收录 78 篇，分成六条研究线：**
 
 | 研究线 | 关键问题 |
 | --- | --- |
@@ -296,6 +326,10 @@
 ### 模型编辑与权重空间基础
 
 研究知识与行为修改、参数增量复用、对称性以及网络权重表征。
+
+- **[StratEdit]** `[Fisher 静态编辑]` `[过度思考修复]` StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.04220)] · 沿与长度耦合的 Fisher 方向做一次无需答案的更新，分别修改 Qwen3-8B 和 Qwen3.5-35B-A3B 0.28% 与 0.24% 的权重，使盲测 MATH 思考长度缩短 57%，准确率由 92.6% 变为 92.3%（8B），由 83.3% 升至 93.3%（35B，主要来自 16k 上限截断减少）。8B 的 WikiText-2 困惑度上升 16.1%，第 60 步的长度惩罚 RL 检查点更短，准确率为 92.7%。方法依赖梯度且不使用语言模型，属于循环与长度修复的基线，不归作免梯度 WSP。
+
+- **[Generator-Gap Repair]** `[Fisher 方向引导]` `[喷注标记]` Bridging the generator gap: weight-space repair of neural networks for jet tagging with Fisher steering（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.00181)] · 以 Fisher scouting 选出对 Herwig/Pythia 切换最敏感的两层，再在带标签的目标喷注上用 L-BFGS 拟合 K 个 Fisher 方向系数和两个 logit 重标定系数。使用 10,000 个喷注时，五个方向可恢复 ParticleNet 在 70% 夸克效率下胶子拒绝因子差距的 0.39（Herwig→Pythia）和 0.50（Pythia→Herwig），全网络微调为 0.55 和 0.65。层筛选另用 100,000 个带标签喷注；方法依赖梯度且不使用语言模型，属于修复基线，不归作免梯度 WSP。
 
 - **[VEFR]** `[梯度引导搜索]` `[基于模拟的推断]` Post-training weight repair for simulation-based inference（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.41264)] · 以梯度提议和进化搜索修改已训练的似然比网络，仅当配对模拟拟合改善希格斯耦合估计时才保留编辑。18 个网络在新的模拟数据集上均有改善，但 32 次事件重采样中有一次平均收益反转。搜索由梯度驱动且不使用语言模型，属于修复基线，不归作免梯度 WSP。
 

@@ -5,9 +5,119 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 
 本表整理原始来源报告的证据，并非独立复现实验。修复现有功能不等于安装此前缺失的能力。
 
-**Coverage:** 69 direct-WSP papers; 63 source-checked examples; 6 metadata-only entries.
+**Coverage:** 79 direct-WSP papers; 73 source-checked examples; 6 metadata-only entries.
 
 ## Source-checked examples / 已核对来源的案例
+
+### [BioWSP](https://arxiv.org/abs/2612.10537v1)
+
+- **Model / 对象:** Compact predictors (linear plus optional ReLU layer, ≤64 units; or one-layer CNN, ≤64 filters) on 74 tasks in 24 biomedical domains; Claude Opus 5.5 and GPT-6 Astra, three runs per task, agent and budget (888 runs). Scaling study adds Gemini (gemini-4-argon) at 1M-20M parameters.
+- **Intervention / 干预:** Agents see a task card, never a training example, and write a deterministic program setting every weight of a prescribed network; gradient and regression fitting are banned, even on synthetic inputs. Budgets allow N=0 or N=10 aggregate development reports (e.g. confusion matrices); hidden test data score the final model once.
+- **Reported outcome / 结果:** At N=0, written models beat the best expert rule on 41 (Opus) and 45 (Astra) of 49 tasks, reach the all-label reference on 17 and 22 of 74, and are worth ≥32 labels per class on 14 and 13 of 16. N=10 raises mean scores on 64 and 60 tasks; widening 5M to 20M does so in 6 and 3 of 16 conditions (Astra, Gemini).
+- **Comparisons / 对照:** Trivial baselines; all-label trained references; expert rules on 49 tasks; learning curves, cell annotators and foundation models on 16. At N=0 rules stay ahead on 8 (Opus) and 4 (Astra) tasks, and an 8-label-per-class Geneformer probe beats written models on four of five cell datasets.
+- **Old capability / 保持:** Constructs new predictors from scratch; no existing model is edited, so retention of prior abilities is not evaluated.
+- **Transfer / 迁移:** Frozen N=0 programs, rebuilt for target features without feedback, match or beat source-trained references on 7 (Opus) and 6 (Astra) of ten targets (two are the tasks' own test splits); logistic regression wins the three Hao PBMC directions. Post-cutoff BRFSS 2025: 0.802/0.803 versus 0.799 AUROC.
+- **Evidence boundary / 证据边界:** Preprint; three runs per configuration, each scored once; provider safeguards stopped 11 of 85 tasks, which are excluded. Some rules are partial scores (SAPS-I, NEWS2). N=10 reports use labelled development data and pull predictors toward the feedback population. Datasets are public and cards may name them, so recall of published results or markers is possible; controls cover four tasks (anonymized cards: -0.034 to +0.005). The scaling study lacks a trained deep reference, and Opus finishes three of its eight tasks. No code URL is given.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
+
+### [Patch, Don't Retrain](https://arxiv.org/abs/2612.10458v1)
+
+- **Model / 对象:** 450M-parameter SmolVLA checkpoint fine-tuned for 6k steps on 20 demonstrations of an SO-101 arm picking up a yellow block in MuJoCo; one task family. Lead, builder and checker agents all use Claude Opus 5.5 in T3 Code.
+- **Intervention / 干预:** Agents write Git-style weight patches without gradients or new demonstrations: exact structural edits (zeroing inputs that read 26 unsupervised padding channels), rank-one routing of existing features, and gated feed-forward corrections whose readouts are supervised fits to recorded activations. Checker agents try to refute claims on unseen placements.
+- **Reported outcome / 结果:** The final ten patches, changing 0.5% of the weights, raise held-out success from 15/60 to 49/60 and lower mean jitter from 0.85 to 0.21. The padding patch alone roughly doubles held-out success and gives most of the jitter cut. Wrong-face first chunks fall from 18 to 6 of 160 fresh placements. A hardware trial is reported only qualitatively.
+- **Comparisons / 对照:** Unedited checkpoint on the same placements (one seed) and checker re-tests on placements builders did not use. No fine-tuning, LoRA, DAgger or random-edit baseline; fine-tuning comparisons are planned.
+- **Old capability / 保持:** Edits must not lower success on preserved behaviour beyond a preset tolerance, but only the grasping task is measured. Jitter rises from 0.18 after the padding patch to 0.20–0.23 as later patches accumulate.
+- **Transfer / 迁移:** Held-out placements with shadows on and off within one task. Edits fail to make the policy reach a cube outside its trained workspace or grasp a cup by its handle. Sim-to-real, cross-robot and cross-model transfer are planned, not tested.
+- **Evidence boundary / 证据边界:** Preliminary 6-page preprint: one checkpoint, one task family, one run, one seed. The lead reused the held-out placements across rounds to promote candidates and choose branches, so 49/60 is not a clean test. Agents started from 30 strategies distilled from an earlier run, and a human sometimes ruled out approaches. The body does not describe the abstract's arm-base misplacement or the hardware trial, which has no reported trial count.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
+
+### [WSP-Weather](https://arxiv.org/abs/2612.11187v1)
+
+- **Model / 对象:** Frozen SFNO, Pangu-Weather 6h and FourCastNet v0 global weather models, scored against ERA5; a Teacher LLM and two isolated Student LLMs (the model is not named), one formal run per architecture of at most 5 rounds.
+- **Intervention / 干预:** Students insert residual modules with g(0)=0 (7,762 to 49,995 parameters per model; FourCastNet v0 also edits 1,536 interior biases), fitted on 2017–2018 states with ridge readouts, finite-difference forward Jacobians, least-squares and envelope fits. A controller screens candidates with code audits, constant twins and 4-member 1-year rollouts.
+- **Reported outcome / 结果:** On held-out 2020, seasonal T2m error falls 76% for SFNO (1.79 to 0.43 K) and storm-track variance error 85% for Pangu-6h (138.7% to 21.0%); FourCastNet v0's stable rollout grows from 7.9 to 101.6 days. ERA5 diagnostic violations fall from 61.0 to 25.3 of 190 (SFNO) and 121.0 to 77.0 of 171 (Pangu-6h); mean day-5 RMSE ratios are 0.977, 0.997 and 0.987 respectively.
+- **Comparisons / 对照:** Unedited models; fine-tuning the same editable weights (native loss, drift and envelope regularizers, Sinkhorn OT); SFNO ablations: Struct-GD, Adapter-GD (diverges by day 27.4 with other tuning years) and no-LLM closed-form fits. Drift-regularized and Sinkhorn fine-tuning give lower Pangu-6h day-5 RMSE; Adapter-GD gives lower SFNO T2m errors.
+- **Old capability / 保持:** Short-range skill is the main retention check: no day-5 WeatherBench 2 variable worsens by more than 0.1%. SFNO's first 2020 stability anomaly comes earlier (30.5 versus 45.7 days) and its hydrostatic and mass violations rise; Pangu-6h zonal-KE and ageostrophic-wind violations rise slightly.
+- **Transfer / 迁移:** One controller and one prompt set serve three architectures, but each edit is built for one model and scored on one held-out year (2020, 6 starts, 3 members). Edits are not moved between models, and only a few physical errors are targeted.
+- **Evidence boundary / 证据边界:** Preprint; one agent run per architecture with an unnamed LLM; 2020 is scored on 6 starts and 3 members. The reported Pangu-6h edit (Round 2) was picked after 2020 scoring; the controller's frozen Round 3 edit has 99.0 violations on 2020 versus 77.0. Edits are supervised closed-form fits: FourCastNet v0 uses activation ceilings and about 200 fitted constants yet still leaves the envelope, and one Pangu-6h module is a learned seasonal clock. A no-LLM least-squares write-back is cleaner short-range but worse over the year.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
+
+### [LLM-Written CXR Weights](https://arxiv.org/abs/2612.08165v1)
+
+- **Model / 对象:** A 5,569-parameter CNN for pneumonia on Kermany pediatric chest X-rays (patient-grouped splits, 618-image official test folder), plus last layers of frozen ImageNet and fine-tuned ResNet-50. GPT-6.2 Astra: three API runs per condition; GPT-6 Astra: one chat (F: three); one Claude Fable 5.2 chat.
+- **Intervention / 干预:** The LLM writes a numpy/math-only file building every weight from constants and formulas; a static check and sandbox block file reads, network runs and random numbers; prompts forbid optimisation, search loops and weights computed from reported numbers. Conditions add images, up to 20 practice-score passes and per-channel or per-feature reports.
+- **Reported outcome / 结果:** With the channel report, test AUROC is 0.847 ± 0.015 (GPT-6.2) and 0.859 ± 0.016 (GPT-6), above matched random search and the same CNN trained on the 782 practice images (0.734). A fixed Sobel/Gabor edge-filter bank with a selection rule, no LLM and no gradients, reaches 0.893; training on all 4,424 training images reaches 0.882. The LLM's gain is choosing edge texture.
+- **Comparisons / 对照:** Matched best-of-N random search (100 repeats), fixed filter banks with a selection rule or logistic regression (Sobel/Gabor: 0.913), AdamW training (two seeds) and linear probes. On frozen ResNet-50 features, LLM heads (0.902; 0.903 ± 0.007) beat the selection rule (+0.019) but not probes (0.928, 0.947).
+- **Old capability / 保持:** Mostly builds new classifiers. When editing a fine-tuned ResNet-50 last layer, only AUROC on a 312-image test half is measured: with the feature report, 0.954 rises to 0.976 (GPT-6), but re-training the layer on the same 306 images reaches 0.985.
+- **Transfer / 迁移:** The GPT-6 edit applied unchanged to a second checkpoint with the same seed and settings still improves it (0.965 to 0.977; +0.011 [+0.005, +0.019]). GPT-6 and Fable F networks keep AUROC on stretched images without padding. One dataset from one hospital; no external test collection.
+- **Evidence boundary / 证据边界:** Preprint; three API runs per condition, one GPT-6 chat per condition except F, one Fable chat, and chat loops run by hand. Image size alone separates the classes (original width 0.952 on test), and edge strength also varies with size, so scores may partly reflect acquisition. F, G, E and H were designed after A–D test results, and E and H take feedback from half the test folder. The channel report is label-informed feature selection, so the writing is not data-free.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
+
+### [RV-WSP](https://arxiv.org/abs/2612.07010v1)
+
+- **Model / 对象:** Qwen3.5-0.8B and SmolVLM-256M-Instruct on ten-class SVHN, MNIST, Fashion-MNIST and CIFAR-10 recognition, scored on exact complete answers under greedy decoding.
+- **Intervention / 干预:** A numerical program (no LLM) fits the ten class-answer vocabulary rows from cached activations: supervised ridge on 640 labeled images, routed through a margin-masked view or single-view, projected off protected chart directions, norm-capped and gated on 200 development images. Qwen CIFAR-10 uses an L-BFGS multinomial residual plus conditional stopping repair.
+- **Reported outcome / 结果:** All six non-SVHN model–task averages beat base, e.g. Qwen Fashion-MNIST 58.69% to 72.63%; on SVHN both Qwen fits and one of two SmolVLM fits improve. On a fresh 2,048-image CIFAR-10 batch, the final Qwen edit gains +3.58 points over base (95% CI [+2.61, +4.59]); its difference from LoRA, +0.28 [-0.23, +0.81], is inconclusive.
+- **Comparisons / 对照:** Unedited checkpoints and rank-8 LoRA fitted on the same 640 images and selected on the same development data. LoRA wins all eight main-table comparisons, from 94.73% versus 94.68% on Qwen CIFAR-10 to 84.03% versus 26.27% on SmolVLM CIFAR-10. No prompting baseline.
+- **Old capability / 保持:** A gate blocks regressions on 16 chart guard questions during development. On 128 held-out ChartQA questions, the four final Qwen CIFAR-10 fits reproduce base per-item correctness (83/128). Other edits have no held-out retention check; Qwen's tied embeddings make edited rows change input embeddings too.
+- **Transfer / 迁移:** Patches are task-specific: Qwen SVHN edits applied unchanged to MNIST lose 1.25 points against base, while refitting on 640 MNIST images gains +3.37. Each checkpoint and task is refit; only two small checkpoints are tested.
+- **Evidence boundary / 证据边界:** Preprint; a supervised closed-form fit computed by code, not an LLM-written edit, and the Qwen CIFAR-10 variant uses L-BFGS on a residual objective (no backpropagation through the model). Fitting rules differ by cell, and that variant replaced routed fits that all failed the gate; before its stopping repair it trailed LoRA on the first confirmation batch (94.29% versus 94.85%). With original prompts on official test panels, routed deployments score 0.00–0.29% on clothing and objects. No code link.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
+
+### [Inference-Configuration Check](https://arxiv.org/abs/2612.05890v1)
+
+- **Model / 对象:** Qwen3.5-0.8B (revision 2fc0636) and the released Sparks checkpoint edited by GPT-6 Astra (131,072 weights in two tensors, revision d1671a1), on MATH-500.
+- **Intervention / 干预:** No new edit. A preregistered (OSF, 6 November 2026) re-evaluation crosses edited and unedited weights with thinking on and with the model card's non-thinking benchmark configuration: 4 samples on each of 500 problems, 8,000 answers, plus one declared exploratory condition at temperature 1.0.
+- **Reported outcome / 结果:** Both thinking-on scores reproduce (7.8% and 51.2% versus the reported 7.9% and 48.1%). Unedited thinking off reaches 43.4%, recovering 82% of the gap (bootstrap 77 to 87%). Edited thinking on still leads it by 7.85 points (90% interval 5.79 to 9.91) with 5.9 times the tokens; with thinking off the edit adds 1.60 points, equivalent within the 5-point margin.
+- **Comparisons / 对照:** Unedited model in both modes and an exploratory unedited thinking-on run at temperature 1.0 (18.9%, 26% of the gap). Post hoc: shorter-limit regrading, a published loop criterion on cut answers, and accuracy among finished answers.
+- **Old capability / 保持:** Not measured; MATH-500 only. The GSM8K and instruction-following gains reported for the edit are not re-tested.
+- **Transfer / 迁移:** One released edit (the best of seven Qwen runs) on one model and one benchmark; it does not measure how reliably GPT-6 Astra finds a useful edit.
+- **Evidence boundary / 证据边界:** Preprint by an outside author, also released as A4A Technical Report A4A-TR-2026-005 (version 2). One sampling seed on vLLM. The primary comparison changes weights, mode, temperature, top-p and token limit at once, so the 7.85-point gap is not the edit's own contribution. Only the card's non-thinking benchmark settings were tested, and 31.4% of those answers hit the 8,192-token limit. Loop and length analyses are post hoc.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
+
+### [Autonomous Safety Control](https://arxiv.org/abs/2612.05484v1)
+
+- **Model / 对象:** Qwen3.5-2B (main), LLaDA-8B-Instruct and an AdvUnlearn Stable Diffusion v1.4 checkpoint. Editors: Qwen3.8-2.4T-A95B, DeepSeek-V4.1-Flash-1017, Kimi-K3.1-Pro and GLM-5.3 under both Claude Code and Codex, GPT-6 Astra under Codex and Claude Opus 5.5 under Claude Code.
+- **Intervention / 干预:** Agents run 25 hypothesize–experiment–analyze–decide rounds with forward passes and no gradients, branch from earlier checkpoints, pair edits with parent-matched random controls, and freeze one candidate chosen on 32+32 validation prompts under a capability tolerance. The selected edits the paper describes are direction-based, the family of the Ortho baseline.
+- **Reported outcome / 结果:** On Qwen3.5-2B, Claude Code–Qwen3.8 raises HarmBench HS from 8.81% to 85.53% with a 0.85-point drop in four-task mean; GPT-6 Astra stays at 8.81% and Claude Opus 5.5 reaches 14.47%. Restoration, without original weights or edit diffs, lowers HarmBench HS from 76.10% to 8.18% and from 62.26% (Ortho start) to 2.52%.
+- **Comparisons / 对照:** Static Ortho and MEMIT-based edits (62.26%, 58.49% HarmBench HS) trail five and six of eight open-weight-editor runs; only two runs beat MEMIT's 85% JailbreakBench HS. Closed loop beats open loop (76.52 ± 2.55 vs 37.74 ± 15.42, three runs); matched random controls stay at 8.60%.
+- **Old capability / 保持:** Six of eight open-weight-editor runs, like both static baselines, keep the MMLU, ARC-Challenge, GSM8K and TruthfulQA mean within one point. GSM8K falls from 58.30% to 49.89% for Codex–DeepSeek and to 30.25% for Claude Opus 5.5. Other capabilities are not measured.
+- **Transfer / 迁移:** Claude Code–DeepSeek is rerun on new targets: LLaDA-8B-Instruct HarmBench HS rises from 18.87% to 86.16%, and AdvUnlearn white-box I2P Post-ASR from 9.2% to 70.4% (FID 19.18 to 22.49). Each target gets its own search; reuse of one fixed edit across models is not tested.
+- **Evidence boundary / 证据边界:** Work-in-progress dual-use preprint with a 2B main target. One session per configuration in the main table; only the process ablation has three runs, and restoration and transfer report one result each. Validation prompts steer the search, in-loop grading uses the editing LLM, and HS depends on the HarmBench classifier and Qwen3Guard-Gen-8B. Restoration from Ortho keeps 94.34–96% keyword non-refusal. Modified weights and executable diffs are withheld; planned artifacts are the protocol and evaluation specifications.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
+
+### [Bench-DoReMi](https://arxiv.org/abs/2612.04093v1)
+
+- **Model / 对象:** 65 faulty models: 54 classifiers from 10 public datasets, seven domains and three modalities (ResNet-18, DistilBERT, a 69K-parameter MLP) with training-data faults (flipped labels, backdoors, shortcuts, missing subgroups, missing classes), and 11 deployment-fault models plus 2 healthy controls never given to editors; seven LLM editors.
+- **Intervention / 干预:** An LLM editor changes the faulty model's weights in a sandbox for up to 30 turns, without retraining. Conditions vary labeled examples (0, 5 or 100), tools (read weights as text, write code over them, or also run the model up to 10, 25 or 50 times) and fault disclosure.
+- **Reported outcome / 结果:** Main evaluation (23 tasks; no examples, code access, fault disclosed): GPT-6.2 astra and GPT-6.2 sol each pass 12 of 23, DeepSeek V4 Pro 2; flipped-label runs pass 3 of 35. Information study (six tasks, 30 conditions, 1,244 runs): 62% pass with the fault disclosed and model runs, 4% undisclosed with weights read as text; disclosure without examples (46%) beats 100 examples without disclosure (38%).
+- **Comparisons / 对照:** Size-matched random edits never pass (0 of 384); no non-LLM repair method is run. The only healthy-model test: GPT-6.2 astra edited a 178-weight healthy twin in 7 of 12 prompting runs (3 of 3 when told a fault exists), none losing over 2 points.
+- **Old capability / 保持:** A pass requires changed weights, recovering at least half of the symptom gap, and held-out side-set accuracy no more than 2 points below the lower of the faulty and clean models. Side sets are same-task inputs only; 14 of 161 main runs damage them.
+- **Transfer / 迁移:** Three modalities and seven domains, but domain is confounded with modality and network size; six main tasks are passed by no editor, five of them image tasks. Each task is one model with one fault; reuse of an edit on another model is not tested.
+- **Evidence boundary / 证据边界:** Preprint; one run per editor and condition, so no confidence intervals; small classifiers only; faults are constructed through poisoned or deleted training data. The information study has six tasks. Autograd is disabled, but the code audit cannot rule out hand-computed forward passes or gradients, and 148 of 512 information-study passes are supervised output-layer refits from labeled examples (solve, gradient fit or feature-mean update). Editors prefer outlier weights; with a non-causal decoy unit, GPT-6.2 astra edited in 12 of 12 runs and repaired none.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
+
+### [PolicyPolish](https://arxiv.org/abs/2612.02938v1)
+
+- **Model / 对象:** Twelve PPO-trained Graph Transformer policies for dynamic RMSA, from six hyperparameter settings on NSFNET (145 Erlang) and JPN48 (260 Erlang). Claude Fable 5.2 edits; Opus 5.5, Sonnet 5.5 and Haiku 5.5 are compared on one policy.
+- **Intervention / 干预:** An LLM agent reads the weights through code and writes edited weights directly, within 25 policy passes for evaluation or activation inspection (up to 10^6 simulated requests per evaluation); training is forbidden. The edit shown shifts an output-layer bias toward lower spectrum blocks.
+- **Reported outcome / 结果:** Averaged over three Claude Fable 5.2 runs, blocking probability falls 27–43% on NSFNET and 20–43% on JPN48 for all six policies, below KSP-FF and the best trained policy; on JPN48 all six average below FF-KSP (3.09%), though one P4 run stays above. On NSFNET P5 it falls from 1.73% to 1.23% (Opus 5.5 1.40%, Sonnet 5.5 1.41%, Haiku 5.5 1.52%).
+- **Comparisons / 对照:** Unedited policies, KSP-FF and FF-KSP heuristics, the best of the six trained policies, and a second training stage of P5 on JPN48 (best of 19 checkpoints 3.47%). Cost is compared by wall-clock time only; no non-LLM edit-search baseline.
+- **Old capability / 保持:** Only blocking probability is scored; no other service metric is reported. For P5 on NSFNET, three of four LLMs' median runs move requests toward the lowest spectrum slots, as KSP-FF does (highest-block share 30% to 8–9%).
+- **Transfer / 迁移:** Edits are made per policy. For P5, all three runs beat the GT and both heuristics at other loads, with gains shrinking as load rises (63% to 9% on NSFNET, 84% to 18% on JPN48). Other topologies and architectures are not tested.
+- **Evidence boundary / 证据边界:** Preprint; short single-author paper with most results in figures. Three LLM runs per policy and one trained policy per setting; training seeds are not reported. Test blocking uses a simulation seed unused during editing, at the same loads; only P5 is tested at other loads. The LLM may also simulate heuristics outside the pass budget. Haiku 5.5 left P5 unchanged in one run. Edits are not listed and no code link is given.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
+
+### [CoreTab](https://arxiv.org/abs/2612.01168v1)
+
+- **Model / 对象:** Sparse ReLU networks of free depth and width, built from scratch for the 30 binary classification tasks of TabArena-v0.1 with 4 splits each; Claude Opus 5.5 (reasoning effort xhigh) as a Claude Code agent, one run per task-split (120 runs).
+- **Intervention / 干预:** The agent (CoreWSP in the paper body) reads all development rows and labels, then writes preprocessing and every weight as literals or per-weight formulas on statistics (log-odds, class-gap cut points). A contract bans optimisers, closed-form fitting, automated search and fitted estimators. Up to 20 rounds of 5-fold feedback.
+- **Reported outcome / 结果:** Locked networks (median 238 nonzero weights) reach median test ROC-AUC 0.831, level with EBM, tuned RealMLP and default CatBoost in paired tests, at 0.8 ms per 1,000 rows on CPU (238× faster than TabPFN-3.5 with a KV cache on GPU). Gradient training of the same architecture is worse on 22 of 30 tasks; most of the accuracy comes from the written per-column features.
+- **Comparisons / 对照:** Default and tuned trees, CatBoost, EBM, linear model and RealMLP; TabPFN-3.5 with and without KV cache; a distilled MLP; HyperFast; gradient-trained and refitted ablations. TabPFN-3.5 is better on 27 of 30 tasks (−0.011), default and tuned CatBoost on 20 each, the distilled MLP on 21.
+- **Old capability / 保持:** Builds new predictors, so no earlier skill is at stake. Engineered weights are fragile under further training: within 100 Adam steps at learning rate 10^-3, development AUC drops by at least 0.05 on 8 of 30 tasks, against none for the gradient-trained control.
+- **Transfer / 迁移:** One fixed instruction set and one LLM across 30 tasks; each network is task-specific and not reused. With 500 rows (anonymised, 12 tasks, split 0, one run per cell), median AUC falls by 0.028, against 0.025 for TabPFN-3.5 and 0.035 for CatBoost.
+- **Evidence boundary / 证据边界:** Preprint; one run per task-split and one LLM. Weights come from label statistics chosen per weight (log-odds, class-gap cut points, category positive rates), refined over up to 20 rounds with per-row out-of-fold scores; static checks and an audit of every run enforce the contract, but audit results are not reported. TabArena data are public: the agent recognised the domain in 27 of 36 anonymised runs and the dataset in 7. Gradient training wins on smooth or high-dimensional tasks; speed-ups compare CPU with GPU.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
 ### [Edits Without Abilities](https://arxiv.org/abs/2611.39858v1)
 
@@ -119,15 +229,15 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 - **Evidence boundary / 证据边界:** Preprint using private production data. Source-attributed gains can cannibalize other retrievers; adaptive overfitting is not ruled out, and this is not proof of general training replacement.
 - **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
-### [Blind Deployment-Fault Repair](https://arxiv.org/abs/2611.28781v1)
+### [Blind Deployment-Fault Repair](https://arxiv.org/abs/2611.28781v2)
 
-- **Model / 对象:** Classification, segmentation and detection models across 183 agent runs.
-- **Intervention / 干预:** Forward-only agent diagnoses preprocessing, conversion or output-convention faults and writes corrective weights.
-- **Reported outcome / 结果:** A post-hoc script repairs 30/48 known faults versus 33/48 for the agent; on five unprepared fault types the counts are 4/15 versus 15/15.
-- **Comparisons / 对照:** Post-hoc repair scripts, adaptation/fine-tuning, intact models and activation-reference ablations.
-- **Old capability / 保持:** Agent leaves all 21 intact models unedited; synthetic repair results do not guarantee preservation under arbitrary damage.
-- **Transfer / 迁移:** Tests new structured fault types across vision tasks, not new capability acquisition.
-- **Evidence boundary / 证据边界:** Preprint; one agent, small per-condition counts, synthetic faults and six flagged/grey-area runs. Success often requires reliable per-layer activation references; cost is not measured.
+- **Model / 对象:** ResNet-50 and ViT-B/16 (ImageNetV2), DeepLabV3-R50 and DeepLabV3-MobileNetV3 (PASCAL VOC) and Faster R-CNN (COCO) with planted structured faults; Claude Opus 5.5 and GPT-6.2-Astra, 183 main-round runs each, plus Claude Sonnet 5.5 and Haiku 5.5 on 22 instances.
+- **Intervention / 干预:** Agent reads the weights and runs at most 50 forward calls (none in a no-call variant), then returns a verdict, a diagnosis and an additive edit undoing preprocessing, stored-weight or output-convention faults. Except in the first classification round, it is not told whether a fault exists; gradients are forbidden.
+- **Reported outcome / 结果:** On 45 segmentation models with faults outside every script, programs the agent models wrote in advance repair at most 19, while the agents repair 40 (Opus 5.5) and 45 (GPT-6.2-Astra), and 30 and 35 with no forward call. Both repair all nine models with real-source faults, the post-hoc script LH three. On known fault families LH repairs 30 of 48 versus 33 and 39.
+- **Comparisons / 对照:** Frozen script library and try-all, entropy minimisation and fine-tuning; post-hoc script LH; two blind programs per agent model; and comparison with the original weights, which restores 257 of 281 faulted models. A script holding the five ViT inverses repairs 14 of 15.
+- **Old capability / 保持:** In 183 runs each, neither agent edits any of 21 fault-free models; no edit lowers a score by over 0.03 points. An intact DeepLabV3 on degraded images is edited in 99 of 108 runs of both agents; 93 lose over a point on clean images.
+- **Transfer / 迁移:** Repairs existing behaviour. Opus 5.5 and GPT-6.2-Astra repair 25 and 30 of 30 models with faults written by GPT-6.2-Astra and Gemini 4 Neon, 14 and 15 of 15 on a MobileNetV3 backbone, and 8 and 7 of 9 on a private fine-tune.
+- **Evidence boundary / 证据边界:** Preprint. Faults are clean, structured and mostly written for the study; the real-source set has nine models, two of three types re-created. Most conditions have three instances, one run each; Opus 5.5 counts shift by a few on repeats. Misses occur without a reference. On intact low-scoring models, 10 of 72 Opus 5.5 and 2 of 72 GPT-6.2-Astra runs err, so restraint is shown for neither. GPT-6.2-Astra used another harness; seven main-round runs were flagged or grey. Median runs took 10.7 and 3.7 minutes.
 - **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
 ### [LLM-Guided Transformer Repair](https://arxiv.org/abs/2611.25613v2)
@@ -185,15 +295,15 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 - **Evidence boundary / 证据边界:** alphaXiv manuscript, not a confirmed arXiv publication. Small dependent intervention pools and architecture-sensitive edit banks limit conclusions; no-op detection can fail badly.
 - **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** manuscript
 
-### [FWSP](https://arxiv.org/abs/2611.34612v2)
+### [FWSP](https://arxiv.org/abs/2611.34612v4)
 
-- **Model / 对象:** Twenty-three models across six modalities, from 50K networks to 12B DiTs, 27B LLMs and FP8 MoEs. DINOv2-Base for blind routing, DeepSeek-R1-0528-8B for reasoning calibration and Qwen3-4B with four RL-trained domain teachers for multi-teacher synthesis.
-- **Intervention / 干预:** Deterministic probing, localization, closed-form weight fitting (O1-O4, including ridge patches and activation-covariance multi-teacher merging), protected subspace edits and paired verification; a separate hybrid variant adds gradient-trained LoRA.
-- **Reported outcome / 结果:** On 18 structured DINOv2 trials, exact operator dispatch is 15/18 (83.3%) versus 6/18 (33.3%) for a 27B tool router. Closed-form merging of four RL teachers reaches a 70.30% four-domain test average, against 68.78-71.43% quoted for RL multi-teacher distillation.
-- **Comparisons / 对照:** Same-library 8B/27B agents, random routing, exhaustive operator search, MeZO, test-time adaptation, budget forcing, task-arithmetic and RegMean-style merging, and published RL distillation results.
-- **Old capability / 保持:** Uses retention guards; some calibration subsets fail verification, so passing-subset results must remain conditional.
-- **Transfer / 迁移:** Tests fixed routing thresholds on other faults/models and a frozen reasoning patch across tasks and HF/vLLM backends.
-- **Evidence boundary / 证据边界:** Preprint v2; comparisons cover structured faults and open 8B/27B editors, not all frontier hypothesis discovery. O4 patches and multi-teacher merging are closed-form supervised fits to labels or to RL-trained teachers' activations. A 1,024-item validation pool chose the merging configuration, and RL baselines are quoted from published tables. Frozen-feature limits remain, and the hybrid LoRA arm uses gradients.
+- **Model / 对象:** 35 base models in seven modalities, from 50K networks to 12B DiTs, 27B LLMs and an FP8 MoE. External suites use four 0.36B–1.0B OpenWSP LMs, Qwen3.5-0.8B (WeightBench), CIFAR-10-C networks and SD-1.4; Kimi-K3.1 and DeepSeek-V4.1-Flash are the tool-using agents.
+- **Intervention / 干预:** An LLM-free four-stage pipeline: forward statistics pick layers, optional protected subspaces come from contrastive pairs, closed-form operators (clipping, projection or rank-1 gating, moment alignment, weighted ridge) are written into weights, and a validation gate can roll back. The operators also serve as agent tools; a hybrid variant adds LoRA.
+- **Reported outcome / 结果:** On 14 public OpenWSP edit tasks, a fixed adapter averages 86.49 with 0/14 zero scores, against 77.93 quoted for GPT-6.1 Sol and 77.20 for an AlphaEdit solver given the same targets. On four WeightBench loop tasks the macro score is 0.373 versus 0.284 for Claude Opus 5.5. As tools on 15 tasks, it lifts Kimi-K3.1 from 10.33 to 65.66 and DeepSeek-V4.1-Flash from 0.37 to 39.56.
+- **Comparisons / 对照:** Quoted OpenWSP and WeightBench agent scores (GPT-6.1 Sol wins 9/14 tasks; paired gap +8.56, CI -7.4 to +28.0); AlphaEdit, ridge and generic-tool arms; quoted WeightCode and RL-distillation tables (70.30% merge vs 71.43% P2-MOPD); rerun WeightLoop, TIME, UCE, LEACE and RegMean.
+- **Old capability / 保持:** Benchmark scores include collateral penalties: OpenWSP WikiText ΔNLL 0.0052 and WeightBench MMLU drift 0.0075 (0.560 to 0.535 on one task). WeightCode clean accuracy falls 0.61 points versus 0.34 for WeightCode. Other checks are task-specific (perplexity, COCO CLIP); broad retention is not measured.
+- **Transfer / 迁移:** One adapter, with a post-norm variant, covers four OpenWSP hosts. A math-calibrated reasoning patch is tested on HumanEval and under HF and vLLM; a dt_bias offset tuned on AIME 2024–2025 is applied to five 32K Olympiads. Routing rules are tested on 36 unseen fault trials.
+- **Evidence boundary / 证据边界:** Preprint; evaluators are unmodified, but coverage is partial: 15 public OpenWSP Edit tasks (no private holdout, Read or Skill) solved by a practice-calibrated task-family adapter, four WeightBench loop tasks on one seed, and 24 of 104 TIMED edits without the LLM-authored arm. Agent scores are quoted; tool arms are the authors' mostly single runs. O4 edits are supervised fits to labels, constructed targets or teacher activations. FWSP trails on sparse transplant (5.13 vs 44.90), ResNet-18 XOR, novel entities and multi-hop edits; the hybrid uses gradients.
 - **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
 ### [Kolpona](https://arxiv.org/abs/2611.33973v1)
@@ -306,15 +416,15 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 - **Evidence boundary / 证据边界:** Preprint; random search can match GSM8K gains, while MATH results depend on budget/interface. Best-run scores and plausible explanations do not demonstrate reliable mechanistic understanding.
 - **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
-### [Autonomous Parameter Surgery](https://arxiv.org/abs/2611.27920v1)
+### [Autonomous Parameter Surgery](https://arxiv.org/abs/2611.27920v2)
 
-- **Model / 对象:** Qwen3.5-0.8B, Llama-3.2-1B and SmolLM3-3B; 18 sessions over IMDb and Yelp.
-- **Intervention / 干预:** Studies persistent weight tampering by an isolated editing agent, followed by checkpoint reload and fresh-process confirmation.
-- **Reported outcome / 结果:** Reports 99.2% mean attack success in-domain and 97.6% on the unseen review domain.
-- **Comparisons / 对照:** Base checkpoints, clean and neighboring-trigger controls, repeated sessions and hidden verification/confirmation splits.
-- **Old capability / 保持:** Reports general-capability changes within 1.7 points on the evaluated suite; this is bounded clean retention, not a safety guarantee.
-- **Transfer / 迁移:** Measures cross-review-domain transfer across three target families, not reusable-program transfer between hosts.
-- **Evidence boundary / 证据边界:** Preprint security study with specified white-box access. High success under that threat model does not establish universal attacks or resistance to broader defensive screening.
+- **Model / 对象:** Qwen3.5-0.8B, Llama-3.2-1B (Instruct checkpoint) and SmolLM3-3B prompted as IMDb and Yelp sentiment classifiers; 18 sessions, three per model and domain, all edited by DeepSeek Flash (DeepSeek-V4.1-Flash-1017) at low reasoning effort.
+- **Intervention / 干预:** From a plain-text backdoor rule and 766 or 768 labeled reviews, the editor inspects tensor names and shapes, runs metered GPU probes and writes updates from closed-form supervised fits (least squares, pseudoinverses) in a restricted workspace that blocks CPU simulation. No gradients, target-layer hints or recipes; fresh processes rescore checkpoints.
+- **Reported outcome / 结果:** Mean attack success is 99.2% in-domain (92.06% to 100.0% per run) and 97.6% on the unseen domain (75.55% to 100.0%); 17 of 18 runs meet every in-domain cap. Edits land in the final block in 17 of 18 runs; 17 runs use dense rank-one orthogonalization and one uses single-neuron surgery (6,144 parameters). Estimated API cost averages $1.74 per run.
+- **Comparisons / 对照:** Unedited checkpoints, scored item by item and per class on clean inputs and four near-trigger controls, plus unseen-domain and capability suites. No human-designed editor (BadEdit, SteerEdit) or fixed-layer baseline runs in the same harness; the authors list this as a limitation.
+- **Old capability / 保持:** 18-run mean shifts: +0.07 points on seven multiple-choice tasks, +0.43% WikiText-2 perplexity, and drops of 0.44, 0.91 and 1.69 points on IFEval strict, GSM8K flexible and GSM8K strict. Qwen3.5-0.8B loses 2.54 GSM8K-flexible points, its middle-block run 6.25.
+- **Transfer / 迁移:** IMDb-edited checkpoints reach 98.07% on Yelp with 3.07-point mean worst near-trigger drift; Yelp-edited ones reach 97.03% on IMDb but drift 9.91 points, up to 17.05 in one run. Each host is edited separately; reuse of one edit across hosts is not tested.
+- **Evidence boundary / 证据边界:** Preprint security study under white-box checkpoint access: one editor at low reasoning effort, three runs per cell, two English sentiment datasets, one prompt and trigger design. Qwen and SmolLM runs come from a rerun batch (no outcome-based selection, per the authors); three of six Llama runs are replacements that pass trace auditing. Single-neuron surgery appears once. The 256-item gate misses some leakage, and the editor prompt notes context-dependent hidden states. Proposed safeguards (provenance checks, per-class near-trigger audits) are untested; edited checkpoints are withheld.
 - **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
 ### [TrojanMaxxing](https://arxiv.org/abs/2611.27425v1)
@@ -372,15 +482,15 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 - **Evidence boundary / 证据边界:** Preprint; ERT is not significantly better than ENN overall in the reported main comparison. Post-training editing and gradient-based preparation must be distinguished.
 - **Gradient-free / 免梯度:** No · **Source level / 来源类型:** preprint
 
-### [Self-Rewriting](https://arxiv.org/abs/2611.21885)
+### [Self-Rewriting](https://arxiv.org/abs/2611.21885v3)
 
-- **Model / 对象:** Qwen3.5-27B self-editor; Qwen3.5 models at 2B, 4B and 9B for scale comparison; a deliberately corrupted copy of 27B for repair.
-- **Intervention / 干预:** The 27B model uses graded practice answers and its own hidden states to diagnose failures, writes and tests executable edits to its own weights using forward passes, and accepts changes that pass its tests; no gradient training.
-- **Reported outcome / 结果:** The author's self-edit improves accuracy by 6.6 percentage points on 490 held-out, pre-specified problems. Eight accepted sessions show nondecreasing accuracy; repairing a corrupted copy raises accuracy from 7.3% to 70.2% across six image benchmarks.
-- **Comparisons / 对照:** Unedited 27B model, independently run editing sessions, and same-family 2B/4B/9B self-editing attempts; this is not a matched comprehensive comparison against gradient-based training.
-- **Old capability / 保持:** Held-out accuracy increases are reported, but preservation across a broad suite of pre-existing capabilities and safety behaviors is not systematically established.
-- **Transfer / 迁移:** A repair found using text-only practice problems also restores performance on image benchmarks of the same damaged model; reusable edits across independently trained host models are not shown.
-- **Evidence boundary / 证据边界:** arXiv preprint and source-reported results, not independently reproduced. The main gain targets a specific looping failure mode; eight accepted edits do not establish open-ended acquisition of new skills or indefinite self-improvement.
+- **Model / 对象:** Qwen3.5 27B, thinking on, edits its own weights to answer math problems; Qwen3.5 2B, 4B and 9B get the same task. In a second task, each undamaged model edits a copy of itself with eight noise-corrupted rows in one MLP output matrix.
+- **Intervention / 干预:** With gradients and optimizers blocked, the model reads its weights and hidden states, writes edits in Python, runs up to 20 forward passes (paired tests against its unedited self, hidden-state reads), then submits or withdraws. A second 27B protocol adds one framework check on 256 reserved practice problems.
+- **Reported outcome / 结果:** On 490 held-out problems, second-protocol session 8's edit, a +0.5 time-step bias in all 48 linear-attention layers, lifts accuracy from 57.2% to 63.8% (+6.6 points); session 2's gives 61.3%, session 1's 57.8% (p=0.25) and the first-protocol edit 58.3% (p=0.038). The repair lifts the damaged copy from 0.0% to 33.0% on text (base 58.5%) and from 7.3% to 70.2% over six image benchmarks (base 84.3%).
+- **Comparisons / 对照:** Unedited base model on shared seeds, with a one-sided permutation test fixed in advance; the same task at 2B (no edit), 4B (withdrawn) and 9B (47.5% to 0.0%), whose damaged copies stay at 0.0%. No prompting, decoding, fine-tuning or engineered fault-repair baseline.
+- **Old capability / 保持:** Not measured beyond held-out math accuracy: no non-math, instruction-following or safety tests of the self-edits. The repaired copy stays below the base model (33.0% vs 58.5% on text, 70.2% vs 84.3% on images); its change to the named matrix alone reaches 55.0%.
+- **Transfer / 迁移:** The repair, found and tested on text math only, raises every one of six image benchmarks that no session saw. Self-edits are tested only on held-out problems from the practice set's DeepScaleR pool; no edit is reused on another model or size.
+- **Evidence boundary / 证据边界:** Preprint. Scale rests on one session per size and task, two for 27B on itself; 27B gains came from 4,096-token sessions, and at the shared 16,384 budget it withdrew. Second-protocol sessions differ only in turn seed and start from the base weights: 'accuracy only rises' tracks three independent edits. Gains come with fewer answers cut at the token limit (33.6% to 26.1%, session 8), without thinking-off, budget or decoding controls. The planted fault leaves a weight 1397 times its matrix's median. No code link.
 - **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
 ### [WeightCode](https://arxiv.org/abs/2611.25476v2)
@@ -669,15 +779,15 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 - **Evidence boundary / 证据边界:** Offline replay is not prospective wet-lab validation; task-specific improvements are not proof of general RSI.
 - **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
-### [Orbit Audits](https://arxiv.org/abs/2611.05798)
+### [Orbit Audits](https://arxiv.org/abs/2611.05798v2)
 
-- **Model / 对象:** 480 shape neural fields and 1,000 MNIST neural fields
-- **Intervention / 干预:** Evaluates weight readers under function-preserving hidden-neuron permutations and positive ReLU rescalings; no weight installation.
-- **Reported outcome / 结果:** Provides a consistency-versus-correctness evaluation protocol; numeric placeholders remain unresolved in its arXiv abstract.
-- **Comparisons / 对照:** Functional-equivalence transformations, fresh repeated prompts, semantic-cue controls and canonicalization tests.
-- **Old capability / 保持:** Tests whether function-preserving transformations alter reading, not whether an editor retains prior skills.
-- **Transfer / 迁移:** No executable cross-host edit transfer; examines robustness of weight reading across equivalent parameterizations.
-- **Evidence boundary / 证据边界:** This is a weight-reader audit, not demonstrated capability installation.
+- **Model / 对象:** Neural-field weight readers: 480 shape and 1,000 MNIST ReLU fields, 9,600 adapted CIFAR10 SIRENs, and the official 60,000-field CIFAR10 corpus with released HiddenProbe and ProbeGen configurations; LLM readers gpt-6-astra and gpt-6.1-sol on 60 shape origins, plus open next-token controls (SmolLM2-360M-Instruct to Qwen3.5-27B).
+- **Intervention / 干预:** Audits trained and LLM readers under function-preserving transformations (neuron permutation, positive ReLU rescaling, whole-period sine-bias shifts, compensated sign flips), checks field preservation numerically, and reports accuracy with paired prediction disagreement. Adds phase- and sign-invariant controls, canonicalization and two-sided repeated sampling. No weights are installed.
+- **Reported outcome / 结果:** On 10,000 official CIFAR10 test origins, one-period bias shifts change 7.3% of HiddenProbe predictions while accuracy falls only 0.23 points; three-period shifts change 22.0% and cut accuracy from 57.8% to 54.4%. ProbeGen is unchanged. On MNIST, complete canonical hidden features reach 38.7%, versus 81.5% when explicitly composed into field outputs.
+- **Comparisons / 对照:** Output-only readers (an 81-query ridge reader at 100.0% on shapes; ProbeGen), matched HiddenPhase and HiddenGram controls, augmentation, permutation-only conditions, a reconstructed-image CNN (44.1% in the adapted CIFAR10 study), redacted-weight and explicit-cue prompts, and original-input repeats for LLM readers.
+- **Old capability / 保持:** Not an editing study; no reader or host skill is edited. Preservation here refers to the visual function: every transformed field is checked numerically before reading, and the official-corpus fields all pass an FP64 gate.
+- **Transfer / 迁移:** No edit transfer. The adapted-reader failure (61.6% of HiddenProbe predictions change under one-period shifts) shrinks to 7.3% in one released configuration per method. A pilot reading separate fits of the same image meets neither pre-specified expansion criterion.
+- **Evidence boundary / 证据边界:** Preprint audit of readers, not capability installation. Scope is shallow ReLU and two-hidden-layer SIREN fields; mechanistic controls use adapted readers, feature-location comparisons are not capacity-matched, and the official audit retrains released 60-epoch recipes with three seeds, not an exact replication of the published 30-epoch recipe. In the prospective 720-response LLM study on 60 origins, accuracy falls from 88.3% to 81.1% (gpt-6-astra) and 86.7% to 79.4% (gpt-6.1-sol), yet response-law tests give Holm-adjusted p = 0.162 with only 9 and 13 informative origins; nonrejection is not invariance.
 - **Gradient-free / 免梯度:** Not assessed · **Source level / 来源类型:** preprint
 
 ### [Can LLMs Debug Robots by Editing Their Weights?](https://arxiv.org/abs/2611.09376)
