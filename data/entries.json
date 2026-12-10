@@ -373,6 +373,16 @@
       "venue_zh": "arXiv 预印本 2026"
     },
     {
+      "id": "where-should-gradients-go",
+      "group": "reports",
+      "section": "reports",
+      "title": "Where Should Gradients Go? Weight-Space Programming for Guided Gradient Descent",
+      "url": "https://sajeedmehrab.github.io/blog/where-should-gradients-go/",
+      "year": 2026,
+      "render_en": "- **[Where Should Gradients Go?]** `[Hybrid WSP]` `[Guided Fine-tuning]` Where Should Gradients Go? Weight-Space Programming for Guided Gradient Descent (**Technical Blog 2026**) [[blog](https://sajeedmehrab.github.io/blog/where-should-gradients-go/)] · Hybrid weight-space programming uses gradient-free, LLM-driven weight editing to discover task-relevant optimization subspaces for gradient-based fine-tuning. Tried on CLIP, SAM3 and vision-language models.",
+      "render_zh": "- **[Where Should Gradients Go?]** `[混合权重编程]` `[引导式微调]` Where Should Gradients Go? Weight-Space Programming for Guided Gradient Descent（**技术博客 2026**）[[博客](https://sajeedmehrab.github.io/blog/where-should-gradients-go/)] · 混合权重空间编程利用由 LLM 驱动、不用梯度的权重编辑，寻找与任务相关的优化子空间，再在其中进行基于梯度的微调。已在 CLIP、SAM3 和视觉语言模型上尝试。"
+    },
+    {
       "id": "written-not-trained",
       "group": "reports",
       "section": "reports",
