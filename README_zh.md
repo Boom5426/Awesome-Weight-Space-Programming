@@ -62,12 +62,14 @@
 <!-- AUTO:START direct -->
 直接通过程序读取、构建或修改神经网络权重的研究，并标注方法与任务属性。
 
-**79 篇论文与手稿** · [2026（79）](#2026)
+**80 篇论文与手稿** · [2026（80）](#2026)
 
 **证据整理：** [WSP 证据矩阵](docs/wsp-evidence.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 79 篇
+### 🗓️ 2026 — 80 篇
+
+- **[Patient World Model Repair]** `[已知真值评估]` `[非目标影响]` Can AI Agents Repair Patient World Models?（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.13763)] [[代码](https://github.com/Yangxinyee/patient-wm-agent-repair)] ![GitHub stars](https://img.shields.io/github/stars/Yangxinyee/patient-wm-agent-repair.svg?logo=github&label=Stars)
 
 - **[BioWSP]** `[生物医学基准]` `[无训练样本构造]` BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.10537)]
 

@@ -5,9 +5,20 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 
 本表整理原始来源报告的证据，并非独立复现实验。修复现有功能不等于安装此前缺失的能力。
 
-**Coverage:** 79 direct-WSP papers; 73 source-checked examples; 6 metadata-only entries.
+**Coverage:** 80 direct-WSP papers; 74 source-checked examples; 6 metadata-only entries.
 
 ## Source-checked examples / 已核对来源的案例
+
+### [Patient World Model Repair](https://arxiv.org/abs/2612.13763v1)
+
+- **Model / 对象:** A 4.1M-parameter event-stream world model of simulated ICU stays, evaluated on predicted effects of insulin and norepinephrine.
+- **Intervention / 干预:** Claude and Codex used the model weights, simulated training records, tuning stays and a forward-pass tool to edit predicted effects of doubled and halved doses. The simulator's true effects were withheld from the editors.
+- **Reported outcome / 结果:** For doubled insulin, 2 of 23 agent submissions had a 95% interval entirely within 10% of the simulator's true effect. Both were Claude runs on the first trained model.
+- **Comparisons / 对照:** Unedited model, a hand-written reference edit, fine-tuning, representation steering and agent edits confined to the input side.
+- **Old capability / 保持:** On other trained models, 6 of 17 submissions met the fit criterion the agents checked but increased total held-out log loss beyond the variation across training seeds.
+- **Transfer / 迁移:** Every correction, including the reference script, missed the target when insulin was stopped. At triple the dose, 19 of the 20 submissions that edited insulin underestimated its effect.
+- **Evidence boundary / 证据边界:** One simulator family and two drugs. The reported intervals resample evaluation stays within each run. Code, agent transcripts and result files are public. The simulator, checkpoints and simulated records are slated for separate release.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
 ### [BioWSP](https://arxiv.org/abs/2612.10537v1)
 

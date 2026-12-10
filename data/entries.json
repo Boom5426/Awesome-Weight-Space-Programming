@@ -3,6 +3,35 @@
   "updated": "2026-12-08",
   "entries": [
     {
+      "id": "patient-wm-agent-repair",
+      "group": "direct",
+      "section": "direct",
+      "title": "Patient World Model Repair",
+      "url": "https://arxiv.org/abs/2612.13763",
+      "year": 2026,
+      "paper_title": "Can AI Agents Repair Patient World Models?",
+      "published": "2026-11-27",
+      "source_updated": "2026-11-27",
+      "source_version": "2612.13763v1",
+      "cataloged_on": "2026-12-09",
+      "reviewed_on": "2026-12-09",
+      "render_en": "- **[Patient World Model Repair]** `[Known-truth Evaluation]` `[Off-target Effects]` Can AI Agents Repair Patient World Models? (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.13763)] [[code](https://github.com/Yangxinyee/patient-wm-agent-repair)] ![GitHub stars](https://img.shields.io/github/stars/Yangxinyee/patient-wm-agent-repair.svg?logo=github&label=Stars)",
+      "render_zh": "- **[Patient World Model Repair]** `[已知真值评估]` `[非目标影响]` Can AI Agents Repair Patient World Models?（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.13763)] [[代码](https://github.com/Yangxinyee/patient-wm-agent-repair)] ![GitHub stars](https://img.shields.io/github/stars/Yangxinyee/patient-wm-agent-repair.svg?logo=github&label=Stars)",
+      "evidence": {
+        "level": "preprint",
+        "review": "source_checked",
+        "gradient_free": true,
+        "source_url": "https://arxiv.org/abs/2612.13763v1",
+        "target_model": "A 4.1M-parameter event-stream world model of simulated ICU stays, evaluated on predicted effects of insulin and norepinephrine.",
+        "intervention": "Claude and Codex used the model weights, simulated training records, tuning stays and a forward-pass tool to edit predicted effects of doubled and halved doses. The simulator's true effects were withheld from the editors.",
+        "claim": "For doubled insulin, 2 of 23 agent submissions had a 95% interval entirely within 10% of the simulator's true effect. Both were Claude runs on the first trained model.",
+        "baselines": "Unedited model, a hand-written reference edit, fine-tuning, representation steering and agent edits confined to the input side.",
+        "preservation": "On other trained models, 6 of 17 submissions met the fit criterion the agents checked but increased total held-out log loss beyond the variation across training seeds.",
+        "transfer": "Every correction, including the reference script, missed the target when insulin was stopped. At triple the dose, 19 of the 20 submissions that edited insulin underestimated its effect.",
+        "caveat": "One simulator family and two drugs. The reported intervals resample evaluation stays within each run. Code, agent transcripts and result files are public. The simulator, checkpoints and simulated records are slated for separate release."
+      }
+    },
+    {
       "id": "bio-wsp",
       "group": "direct",
       "section": "direct",
