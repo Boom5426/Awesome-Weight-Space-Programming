@@ -59,12 +59,14 @@ Planning an experiment? See the [evaluation research guide](docs/wsp-research-op
 <!-- AUTO:START direct -->
 Research directly involving programmatic inspection, construction, or modification of neural-network weights, with informative method and task tags.
 
-**79 papers and manuscripts** · [2026 (79)](#2026)
+**80 papers and manuscripts** · [2026 (80)](#2026)
 
 **Evidence audit:** [WSP Evidence Matrix](docs/wsp-evidence.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 79 papers
+### 🗓️ 2026 — 80 papers
+
+- **[Patient World Model Repair]** `[Known-truth Evaluation]` `[Off-target Effects]` Can AI Agents Repair Patient World Models? (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.13763)] [[code](https://github.com/Yangxinyee/patient-wm-agent-repair)] ![GitHub stars](https://img.shields.io/github/stars/Yangxinyee/patient-wm-agent-repair.svg?logo=github&label=Stars)
 
 - **[BioWSP]** `[Biomedical Benchmark]` `[Example-free Construction]` BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.10537)]
 

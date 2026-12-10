@@ -116,7 +116,8 @@
             "spatial-wsp-vs-lora",
             "edit-ready-vision-training",
             "inference-configuration-check",
-            "bench-doremi"
+            "bench-doremi",
+            "patient-wm-agent-repair"
           ]
         },
         {
