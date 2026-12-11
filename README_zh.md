@@ -234,6 +234,8 @@
 ## 📝 报告与博客
 
 <!-- AUTO:START reports -->
+- **[Where Should Gradients Go?]** `[混合权重编程]` `[引导式微调]` Where Should Gradients Go? Weight-Space Programming for Guided Gradient Descent（**技术博客 2026**）[[博客](https://sajeedmehrab.github.io/blog/where-should-gradients-go/)] · 混合权重空间编程利用由 LLM 驱动、不用梯度的权重编辑，寻找与任务相关的优化子空间，再在其中进行基于梯度的微调。已在 CLIP、SAM3 和视觉语言模型上尝试。
+
 - **[Written, Not Trained]** `[故障检测]` `[单错误修复]` Written, Not Trained: An LLM Repairs a Deployed Fault Detector from a Single Error, and the Repair Carries Over to New Machines（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24950205)] [[代码](https://github.com/RobertoVetere/t2w-llm-sweep)] ![GitHub stars](https://img.shields.io/github/stars/RobertoVetere/t2w-llm-sweep.svg?logo=github&label=Stars) · 仅凭一个漏检的滚道故障窗口和五个健康窗口，Claude Opus 5.5、Claude Sonnet 5.5 与 Qwen3.8-27B 智能体不用梯度改写一个由 LLM 编写的小型轴承故障检测网络，恢复被删除的类别（干净 CWRU 测试上提升 77 至 86 个百分点），并在该测试及另外五台机器的平均结果上胜过梯度、原型、峭度规则和 CNN 等对手。滚珠故障仍是难点；有二十个样本时，梯度微调在 CWRU 上持平或更优。
 
 - **[WSP of LoRA Adapters]** `[LoRA 适配器]` `[闭式读出]` Weight-Space Programming of LoRA Adapters（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24816051)] · Claude Opus 5.5 以训练样本激活上的岭回归求出 LoRA 权重（有监督的闭式拟合，不用梯度）。在 Qwen3-0.6B 的 Banking77 上，于 Adam 训练第 10 步写入一个末层读出，到第 100 步即达到常规训练第 300 步的测试准确率，KL 约为一半；更高学习率到第 150 步追平，在 SmolLM2-135M 上则与该编辑效果相当。从零写出的完整适配器比训练低约 0.2；每组仅一次运行。
