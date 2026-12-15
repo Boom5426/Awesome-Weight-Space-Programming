@@ -67,6 +67,12 @@
 
 **证据整理：** [WSP 证据矩阵](docs/wsp-evidence.md)
 
+### 权重空间基础模型（相关研究）
+
+**相关权重研究，不属于 LLM 直接编写权重程序的 WSP。** 原始来源为第一方技术报告，尚未经同行评审。
+
+- **[Theta: A Foundation Model of Neural Networks](https://weightspacelabs.ai/theta/)**（Weight Space Labs 技术博客，2026-12-08；未经同行评审）[[代码](https://github.com/weightspacelabs/theta)] ![GitHub stars](https://img.shields.io/github/stars/weightspacelabs/theta.svg?logo=github&label=Stars) [[模型](https://huggingface.co/weightspacelabs/theta-3B)]。**核心思路：**Theta 是以 5 万个模型权重训练的条件变分权重自编码器（200M/1B/3B），将每 256 个权重编码成 128 维潜变量，用于模型表征、重建、细化及基于梯度的任务优化。 **对未来权重编程的启发：**以功能保持、未见架构及总计算量匹配对照，比较学习型权重先验与智能体编写的编辑程序；尚不能据此认定文本条件生成新能力已经解决。
+
 <a id="2026"></a>
 ### 🗓️ 2026 — 94 篇
 
