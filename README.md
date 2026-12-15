@@ -59,12 +59,14 @@ Planning an experiment? See the [evaluation research guide](docs/wsp-research-op
 <!-- AUTO:START direct -->
 Research directly involving programmatic inspection, construction, or modification of neural-network weights, with informative method and task tags.
 
-**80 papers and manuscripts** · [2026 (80)](#2026)
+**81 papers and manuscripts** · [2026 (81)](#2026)
 
 **Evidence audit:** [WSP Evidence Matrix](docs/wsp-evidence.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 80 papers
+### 🗓️ 2026 — 81 papers
+
+- **[MSP-Bench]** `[Architecture and Weight Edits]` `[Abstention]` MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.20369)] [[project](https://dengzhe-hou.github.io/Model-Space-Programming/)] [[code](https://github.com/dengzhe-hou/Model-Space-Programming)] ![GitHub stars](https://img.shields.io/github/stars/dengzhe-hou/Model-Space-Programming.svg?logo=github&label=Stars)
 
 - **[Patient World Model Repair]** `[Known-truth Evaluation]` `[Off-target Effects]` Can AI Agents Repair Patient World Models? (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.13763)] [[code](https://github.com/Yangxinyee/patient-wm-agent-repair)] ![GitHub stars](https://img.shields.io/github/stars/Yangxinyee/patient-wm-agent-repair.svg?logo=github&label=Stars)
 

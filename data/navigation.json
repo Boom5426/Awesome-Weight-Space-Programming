@@ -117,7 +117,8 @@
             "edit-ready-vision-training",
             "inference-configuration-check",
             "bench-doremi",
-            "patient-wm-agent-repair"
+            "patient-wm-agent-repair",
+            "msp-bench"
           ]
         },
         {
