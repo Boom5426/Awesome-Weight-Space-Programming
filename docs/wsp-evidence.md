@@ -5,7 +5,7 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 
 本表整理原始来源报告的证据，并非独立复现实验。修复现有功能不等于安装此前缺失的能力。
 
-**Coverage:** 80 direct-WSP papers; 74 source-checked examples; 6 metadata-only entries.
+**Coverage:** 94 direct-WSP papers; 74 source-checked examples; 20 metadata-only entries.
 
 ## Source-checked examples / 已核对来源的案例
 
@@ -831,6 +831,20 @@ These entries have bibliographic metadata but their outcomes, controls and reten
 
 | Work | Source type | Verification status |
 | --- | --- | --- |
+| [Unseen Token Editing](https://arxiv.org/abs/2612.17823) | preprint | Metadata only / 未审查结果 |
+| [Sim-to-Real Policy Repair](https://arxiv.org/abs/2612.17806) | preprint | Metadata only / 未审查结果 |
+| [ALTER](https://arxiv.org/abs/2612.16706) | preprint | Metadata only / 未审查结果 |
+| [UnWSP](https://arxiv.org/abs/2612.16657) | preprint | Metadata only / 未审查结果 |
+| [DriveSurgeon](https://arxiv.org/abs/2612.16385) | preprint | Metadata only / 未审查结果 |
+| [WSP Misalignment Audit](https://arxiv.org/abs/2612.15908) | preprint | Metadata only / 未审查结果 |
+| [From Diagnosis to Repair](https://arxiv.org/abs/2612.14947) | preprint | Metadata only / 未审查结果 |
+| [EDIT](https://arxiv.org/abs/2612.14417) | preprint | Metadata only / 未审查结果 |
+| [Vision Weight-Space Reasoning](https://arxiv.org/abs/2612.13259) | preprint | Metadata only / 未审查结果 |
+| [AgentMimic](https://arxiv.org/abs/2612.12289) | preprint | Metadata only / 未审查结果 |
+| [NeuralOS](https://arxiv.org/abs/2612.11933) | preprint | Metadata only / 未审查结果 |
+| [AWE-bench](https://arxiv.org/abs/2612.06726) | preprint | Metadata only / 未审查结果 |
+| [Weights2Fix](https://arxiv.org/abs/2612.05434) | preprint | Metadata only / 未审查结果 |
+| [Spec2Weights](https://arxiv.org/abs/2611.34711) | preprint | Metadata only / 未审查结果 |
 | [Weight-Space Programming of JEPA World Models](https://www.alphaxiv.org/abs/2611.wsp-jepa) | manuscript | Metadata only / 未审查结果 |
 | [WSP for Policies](https://arxiv.org/abs/2611.11604) | preprint | Metadata only / 未审查结果 |
 | [WSP for Quantum Circuits](https://arxiv.org/abs/2611.11537) | preprint | Metadata only / 未审查结果 |

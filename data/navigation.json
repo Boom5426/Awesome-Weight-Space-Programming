@@ -24,7 +24,9 @@
             "self-wsp",
             "icl-to-weights",
             "agentic-model-editing",
-            "weight-coding-recommenders"
+            "weight-coding-recommenders",
+            "alter",
+            "agentmimic"
           ]
         },
         {
@@ -38,7 +40,9 @@
             "replicating-and-extending-wsp",
             "clinical-audits-computation-not-weights",
             "game-theoretic-weight-reading",
-            "weight-space-reading"
+            "weight-space-reading",
+            "wsp-misalignment-audit",
+            "vision-weight-space-reasoning"
           ]
         },
         {
@@ -98,7 +102,13 @@
             "wsp-weather",
             "rv-wsp",
             "policypolish",
-            "autonomous-safety-control"
+            "autonomous-safety-control",
+            "unseen-token-weight-editing",
+            "sim-to-real-policy-repair",
+            "unwsp",
+            "drivesurgeon",
+            "edit-robot-policies",
+            "weights2fix"
           ]
         },
         {
@@ -117,7 +127,9 @@
             "edit-ready-vision-training",
             "inference-configuration-check",
             "bench-doremi",
-            "patient-wm-agent-repair"
+            "patient-wm-agent-repair",
+            "diagnosis-to-repair",
+            "awe-bench"
           ]
         },
         {
@@ -127,7 +139,9 @@
           "ids": [
             "ncp",
             "w-isa",
-            "wsp-for-policies"
+            "wsp-for-policies",
+            "neuralos",
+            "spec2weights"
           ]
         }
       ]

@@ -48,9 +48,9 @@ Planning an experiment? See the [evaluation research guide](docs/wsp-research-op
 <!-- AUTO:START updates -->
 | Date | What changed |
 | --- | --- |
+| `2026-12-15` | Added 15 papers: 14 direct-WSP studies (including continual VLA learning, deployed robot repair, autonomous driving, deterministic removal of weight programs, editor reliability and verification) and one related VLM debiasing baseline. Includes three missed earlier papers (AWE-bench, Weights2Fix and Spec2Weights). Bibliographic metadata and abstracts checked; detailed evidence extraction remains pending. See the [dated review](docs/literature-update-2026-12-15.md). |
 | `2026-12-08` | Added 18 entries: ten direct-WSP papers (LLM-built predictors for 74 biomedical tasks in BioWSP and for tabular data in CoreTab, a chest X-ray test against matched baselines, weight patches for a robot policy, AI weather models and optical-network policies, a closed-form VLM edit compared with LoRA, a dual-use safety-editing study, a preregistered check of the *Sparks* edit, and the community-suggested Bench-DoReMi ([#21](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/21))), two related repair baselines, one weight-centric paper and five Zenodo reports. Moved FWSP, Autonomous Parameter Surgery, Blind Deployment-Fault Repair, Orbit Audits, Language Models Can Rewrite Their Own Weights, BaseRSI and Self-Upgrading Embodied Agents to their latest arXiv versions, and recorded two formal venues and two new code links; see the [dated review](docs/literature-update-2026-12-08.md). |
 | `2026-12-01` | Added 12 entries: six direct-WSP papers (three benchmarks of weight editors, a decoding-control audit of the *Sparks* math repair, edit programs for recommenders, and a negative result on a small vision-language model), one weight-centric paper, two related repair baselines and three reports, including the LLM-written looped transformers of LoopedWSP and the community-suggested *Knowing Is Not Committing* ([#18](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/18)). Moved FWSP, PAWP-TTS, WeightCode and Robot Foundation Model Repair to their latest arXiv versions and added OpenWSP to Start Here; see the [dated review](docs/literature-update-2026-12-01.md). |
-| `2026-11-26` | Expanded the 26 November update with 25 additional papers/manuscripts: 11 direct-WSP items, 9 weight-centric papers and 5 related foundations. Reduced Start Here to five research questions, with up to three complementary, evidence-driven papers per question. The two search passes add 42 entries in total; see the [dated review](docs/literature-update-2026-11-26.md). Community PRs [#12](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/12) and [#13](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/13) are merged. |
 <!-- AUTO:END updates -->
 
 <a id="research-papers"></a>
@@ -59,12 +59,40 @@ Planning an experiment? See the [evaluation research guide](docs/wsp-research-op
 <!-- AUTO:START direct -->
 Research directly involving programmatic inspection, construction, or modification of neural-network weights, with informative method and task tags.
 
-**80 papers and manuscripts** · [2026 (80)](#2026)
+**94 papers and manuscripts** · [2026 (94)](#2026)
 
 **Evidence audit:** [WSP Evidence Matrix](docs/wsp-evidence.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 80 papers
+### 🗓️ 2026 — 94 papers
+
+- **[Unseen Token Editing]** `[Unseen Tokens]` `[Sealed Test]` Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.17823)]
+
+- **[Sim-to-Real Policy Repair]** `[Sim-to-Real]` `[Matched Rollout Budget]` Sim-to-Real Policy Repair using Weight-Space Programming (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.17806)]
+
+- **[ALTER]** `[Continual VLA Learning]` `[LoRA Retention]` Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.16706)] [[code](https://github.com/lzrbit/ALTER)] ![GitHub stars](https://img.shields.io/github/stars/lzrbit/ALTER.svg?logo=github&label=Stars)
+
+- **[UnWSP]** `[Diffusion Unlearning]` `[Behavioral Feedback]` UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.16657)]
+
+- **[DriveSurgeon]** `[Driving Policy]` `[Retention Checks]` DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.16385)] [[code](https://github.com/lzrbit/DriveSurgeon)] ![GitHub stars](https://img.shields.io/github/stars/lzrbit/DriveSurgeon.svg?logo=github&label=Stars)
+
+- **[WSP Misalignment Audit]** `[Safety Audit]` `[Off-target Effects]` Can Weight-Space Programming Misalign LLMs? (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.15908)]
+
+- **[From Diagnosis to Repair]** `[Parameter Faults]` `[Fine-tuning Controls]` From Diagnosis to Repair: An Empirical Study of Weight-Space Programming (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.14947)] [[code](https://github.com/FabSchmeiss/FromDiagnosisToRepair)] ![GitHub stars](https://img.shields.io/github/stars/FabSchmeiss/FromDiagnosisToRepair.svg?logo=github&label=Stars)
+
+- **[EDIT]** `[Deployed Locomotion]` `[Online Repair]` Large Language Models Can Edit Robot Policies in Weight Space (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.14417)]
+
+- **[Vision Weight-Space Reasoning]** `[Weight Statistics]` `[Network Generation]` Weight Space Reasoning: Reading and Writing Weights of Computer Vision Models (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.13259)]
+
+- **[AgentMimic]** `[Cross-Embodiment Transfer]` `[Simulation Feedback]` AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.12289)] [[project](https://agentmimic.github.io/)]
+
+- **[NeuralOS]** `[Program Removal]` `[Deterministic Replay]` NeuralOS: Exact Removal of Weight Programs by Deterministic Replay (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.11933)]
+
+- **[AWE-bench]** `[Repeated Trials]` `[Preservation Gates]` AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.06726)] [[code](https://github.com/chi2liu/awe-bench)] ![GitHub stars](https://img.shields.io/github/stars/chi2liu/awe-bench.svg?logo=github&label=Stars)
+
+- **[Weights2Fix]** `[Segmentation Repair]` `[Matched Random Search]` Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.05434)] [[code](https://github.com/aishaajmal-sydney/weights2fix)] ![GitHub stars](https://img.shields.io/github/stars/aishaajmal-sydney/weights2fix.svg?logo=github&label=Stars)
+
+- **[Spec2Weights]** `[Float32 Certification]` `[Program-to-Weights]` Spec2Weights: Certifying Networks that a Language Model Writes from a Specification (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.34711)]
 
 - **[Patient World Model Repair]** `[Known-truth Evaluation]` `[Off-target Effects]` Can AI Agents Repair Patient World Models? (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.13763)] [[code](https://github.com/Yangxinyee/patient-wm-agent-repair)] ![GitHub stars](https://img.shields.io/github/stars/Yangxinyee/patient-wm-agent-repair.svg?logo=github&label=Stars)
 
@@ -327,6 +355,8 @@ Learned compilers, hypernetworks, and adapter generators that map instructions o
 ### Model Editing & Weight-Space Foundations
 
 Research on modifying facts or behaviors, parameter differences, symmetries, and learned weight representations.
+
+- **[WeFix]** `[VLM Debiasing]` `[Closed-form Editing]` What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.18990)]
 
 - **[StratEdit]** `[Fisher Static Edit]` `[Overthinking Repair]` StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.04220)] · One answer-free update along length-coupled Fisher directions edits 0.28% of Qwen3-8B and 0.24% of Qwen3.5-35B-A3B weights and cuts blind MATH thinking length by 57%, with accuracy 92.6%→92.3% (8B) and 83.3%→93.3% (35B, mostly from fewer 16k truncations). 8B WikiText-2 perplexity rises 16.1%, and a step-60 length-penalty RL checkpoint is shorter at 92.7%. Gradient-built and LLM-free, it is a repair baseline for loop and length edits, not gradient-free WSP.
 

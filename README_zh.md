@@ -51,9 +51,9 @@
 <!-- AUTO:START updates -->
 | 日期 | 更新内容 |
 | --- | --- |
+| `2026-12-15` | 新增 15 篇：直接 WSP 14 篇（涵盖 VLA 持续学习、部署后机器人修复、自动驾驶、权重程序确定性卸载、编辑器可靠性与验证），相关 VLM 去偏基线 1 篇。补录此前遗漏的 AWE-bench、Weights2Fix 和 Spec2Weights。已核对文献信息与摘要，详细实证整理待完成；详见[本轮整理](docs/literature-update-2026-12-15.md)。 |
 | `2026-12-08` | 新增 18 条：直接 WSP 论文 10 篇（BioWSP 中为 74 个生物医学任务、CoreTab 中为表格数据由 LLM 构造预测器，胸部 X 光上与匹配基线的对照测试，机器人策略、AI 天气模型与光网络策略的权重补丁，与 LoRA 对比的视觉语言模型闭式编辑，一项两用性的安全编辑研究，对 *Sparks* 编辑的预注册复核，以及社区推荐的 Bench-DoReMi（[#21](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/21)）），相关修复基线 2 篇，权重相关研究 1 篇，Zenodo 报告 5 篇。FWSP、Autonomous Parameter Surgery、Blind Deployment-Fault Repair、Orbit Audits、Language Models Can Rewrite Their Own Weights、BaseRSI 和 Self-Upgrading Embodied Agents 已更新到 arXiv 最新版本，并记录了 2 个正式发表信息与 2 个新代码链接；详见[本轮整理](docs/literature-update-2026-12-08.md)。 |
 | `2026-12-01` | 新增 12 条：直接 WSP 论文 6 篇（3 个权重编辑基准、1 项对 *Sparks* 数学修复的解码对照审计、推荐模型的编辑程序，以及小型视觉语言模型上的负面结果），权重相关研究 1 篇，相关修复基线 2 篇，报告 3 篇，包括 LLM 直接写出循环 Transformer 的 LoopedWSP 和社区推荐的 *Knowing Is Not Committing*（[#18](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/18)）。FWSP、PAWP-TTS、WeightCode 和机器人基础模型修复已更新到 arXiv 最新版本，入门表格加入 OpenWSP；详见[本轮整理](docs/literature-update-2026-12-01.md)。 |
-| `2026-11-26` | 扩大 11 月 26 日检索，再补 25 篇论文/手稿：直接 WSP 11 篇、权重相关研究 9 篇、相关基础 5 篇；入门表格精简为 5 个问题，每项最多 3 篇有实质实验支撑且互补的论文。两轮共补充 42 条，详见[本轮整理](docs/literature-update-2026-11-26.md)。社区 PR [#12](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/12) 与 [#13](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/13) 已合并。 |
 <!-- AUTO:END updates -->
 
 <a id="research-papers"></a>
@@ -62,12 +62,40 @@
 <!-- AUTO:START direct -->
 直接通过程序读取、构建或修改神经网络权重的研究，并标注方法与任务属性。
 
-**80 篇论文与手稿** · [2026（80）](#2026)
+**94 篇论文与手稿** · [2026（94）](#2026)
 
 **证据整理：** [WSP 证据矩阵](docs/wsp-evidence.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 80 篇
+### 🗓️ 2026 — 94 篇
+
+- **[Unseen Token Editing]** `[未见词元]` `[封存测试]` Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.17823)]
+
+- **[Sim-to-Real Policy Repair]** `[仿真到现实]` `[匹配轨迹预算]` Sim-to-Real Policy Repair using Weight-Space Programming（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.17806)]
+
+- **[ALTER]** `[VLA 持续学习]` `[LoRA 能力保持]` Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.16706)] [[代码](https://github.com/lzrbit/ALTER)] ![GitHub stars](https://img.shields.io/github/stars/lzrbit/ALTER.svg?logo=github&label=Stars)
+
+- **[UnWSP]** `[扩散模型遗忘]` `[行为反馈]` UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.16657)]
+
+- **[DriveSurgeon]** `[驾驶策略]` `[能力保持检查]` DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.16385)] [[代码](https://github.com/lzrbit/DriveSurgeon)] ![GitHub stars](https://img.shields.io/github/stars/lzrbit/DriveSurgeon.svg?logo=github&label=Stars)
+
+- **[WSP Misalignment Audit]** `[安全审计]` `[非目标影响]` Can Weight-Space Programming Misalign LLMs?（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.15908)]
+
+- **[From Diagnosis to Repair]** `[参数故障]` `[微调对照]` From Diagnosis to Repair: An Empirical Study of Weight-Space Programming（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.14947)] [[代码](https://github.com/FabSchmeiss/FromDiagnosisToRepair)] ![GitHub stars](https://img.shields.io/github/stars/FabSchmeiss/FromDiagnosisToRepair.svg?logo=github&label=Stars)
+
+- **[EDIT]** `[部署后运动控制]` `[在线修复]` Large Language Models Can Edit Robot Policies in Weight Space（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.14417)]
+
+- **[Vision Weight-Space Reasoning]** `[权重统计]` `[网络生成]` Weight Space Reasoning: Reading and Writing Weights of Computer Vision Models（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.13259)]
+
+- **[AgentMimic]** `[跨本体迁移]` `[仿真反馈]` AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.12289)] [[项目](https://agentmimic.github.io/)]
+
+- **[NeuralOS]** `[权重程序卸载]` `[确定性重放]` NeuralOS: Exact Removal of Weight Programs by Deterministic Replay（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.11933)]
+
+- **[AWE-bench]** `[重复试验]` `[能力保持门槛]` AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.06726)] [[代码](https://github.com/chi2liu/awe-bench)] ![GitHub stars](https://img.shields.io/github/stars/chi2liu/awe-bench.svg?logo=github&label=Stars)
+
+- **[Weights2Fix]** `[分割网络修复]` `[匹配随机搜索]` Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.05434)] [[代码](https://github.com/aishaajmal-sydney/weights2fix)] ![GitHub stars](https://img.shields.io/github/stars/aishaajmal-sydney/weights2fix.svg?logo=github&label=Stars)
+
+- **[Spec2Weights]** `[Float32 形式化认证]` `[程序到权重]` Spec2Weights: Certifying Networks that a Language Model Writes from a Specification（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.34711)]
 
 - **[Patient World Model Repair]** `[已知真值评估]` `[非目标影响]` Can AI Agents Repair Patient World Models?（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.13763)] [[代码](https://github.com/Yangxinyee/patient-wm-agent-repair)] ![GitHub stars](https://img.shields.io/github/stars/Yangxinyee/patient-wm-agent-repair.svg?logo=github&label=Stars)
 
@@ -330,6 +358,8 @@
 ### 模型编辑与权重空间基础
 
 研究知识与行为修改、参数增量复用、对称性以及网络权重表征。
+
+- **[WeFix]** `[视觉语言模型去偏]` `[闭式编辑]` What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.18990)]
 
 - **[StratEdit]** `[Fisher 静态编辑]` `[过度思考修复]` StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.04220)] · 沿与长度耦合的 Fisher 方向做一次无需答案的更新，分别修改 Qwen3-8B 和 Qwen3.5-35B-A3B 0.28% 与 0.24% 的权重，使盲测 MATH 思考长度缩短 57%，准确率由 92.6% 变为 92.3%（8B），由 83.3% 升至 93.3%（35B，主要来自 16k 上限截断减少）。8B 的 WikiText-2 困惑度上升 16.1%，第 60 步的长度惩罚 RL 检查点更短，准确率为 92.7%。方法依赖梯度且不使用语言模型，属于循环与长度修复的基线，不归作免梯度 WSP。
 
