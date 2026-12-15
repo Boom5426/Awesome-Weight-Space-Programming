@@ -34,14 +34,14 @@
 
 | 研究问题 | 精选工作 |
 | --- | --- |
-| **智能体能在权重空间做什么？** | [WSP-Scope](https://arxiv.org/abs/2611.09382) · [iWSP](https://arxiv.org/abs/2611.18114) · [OpenWSP](https://arxiv.org/abs/2611.36676) |
-| **能否安装新能力并保持旧能力？** | [WeightCode](https://arxiv.org/abs/2611.25476) |
+| **智能体能在权重空间做什么？** | [WSP-Scope](https://arxiv.org/abs/2611.09382) [![GitHub stars](https://img.shields.io/github/stars/WSP-Scope/WSP-Scope-Project.svg?style=flat-square&logo=github&label=Stars)](https://github.com/WSP-Scope/WSP-Scope-Project) · [iWSP](https://arxiv.org/abs/2611.18114) [![GitHub stars](https://img.shields.io/github/stars/csinva/weight-space-programming-autoresearch.svg?style=flat-square&logo=github&label=Stars)](https://github.com/csinva/weight-space-programming-autoresearch) · [OpenWSP](https://arxiv.org/abs/2611.36676) [![GitHub stars](https://img.shields.io/github/stars/MoreiraP12/OpenWSP.svg?style=flat-square&logo=github&label=Stars)](https://github.com/MoreiraP12/OpenWSP) |
+| **能否安装新能力并保持旧能力？** | [WeightCode](https://arxiv.org/abs/2611.25476) [![GitHub stars](https://img.shields.io/github/stars/Gen-Verse/WeightCode.svg?style=flat-square&logo=github&label=Stars)](https://github.com/Gen-Verse/WeightCode) |
 | **权重程序能否跨模型迁移？** | [TowerBridge](https://arxiv.org/abs/2611.31233) |
-| **实验反馈能否改进编辑？** | [HypoLoop](https://arxiv.org/abs/2611.23718) · [WeightLoop](https://arxiv.org/abs/2611.07319) |
+| **实验反馈能否改进编辑？** | [HypoLoop](https://arxiv.org/abs/2611.23718) [![GitHub stars](https://img.shields.io/github/stars/limengran98/HypoLoop.svg?style=flat-square&logo=github&label=Stars)](https://github.com/limengran98/HypoLoop) · [WeightLoop](https://arxiv.org/abs/2611.07319) [![GitHub stars](https://img.shields.io/github/stars/limengran98/WeightLoop.svg?style=flat-square&logo=github&label=Stars)](https://github.com/limengran98/WeightLoop) |
 | **能否修复真实部署系统？** | [Weight Coding](https://arxiv.org/abs/2611.29613) · [机器人基础模型修复](https://arxiv.org/abs/2611.31715) |
-| **基础模型能否表征网络权重？** | [Theta](https://weightspacelabs.ai/theta/) *（权重相关研究；技术博客）* |
+| **基础模型能否表征网络权重？** | [Theta](https://weightspacelabs.ai/theta/) [![GitHub stars](https://img.shields.io/github/stars/weightspacelabs/theta.svg?style=flat-square&logo=github&label=Stars)](https://github.com/weightspacelabs/theta) *（权重相关研究；技术博客）* |
 
-*精选不代表同行评审。HypoLoop 的部分拟合使用梯度；Theta 是相关权重研究，并非 LLM 直接编写权重程序。*
+*Stars 对应已核实的 GitHub 仓库并自动更新；精选不代表同行评审。HypoLoop 部分拟合使用梯度，Theta 属于相关权重研究，并非直接 WSP。*
 
 <a id="research-papers"></a>
 ## 🔬 研究论文

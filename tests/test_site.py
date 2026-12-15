@@ -59,6 +59,27 @@ class ResearchSiteTest(unittest.TestCase):
                 self.assertIn(str(sum(e["group"] == "direct" for e in self.items)), direct)
                 self.assertIn("https://github.com/weightspacelabs/theta", foundation)
 
+    def test_start_here_has_live_stars_only_for_verified_repos(self):
+        github_repos = (
+            "WSP-Scope/WSP-Scope-Project",
+            "csinva/weight-space-programming-autoresearch",
+            "MoreiraP12/OpenWSP",
+            "Gen-Verse/WeightCode",
+            "limengran98/HypoLoop",
+            "limengran98/WeightLoop",
+            "weightspacelabs/theta",
+        )
+        for filename in ("README.md", "README_zh.md"):
+            with self.subTest(filename=filename):
+                text = (ROOT / filename).read_text(encoding="utf-8")
+                start = text.split('<a id="start-here"></a>', 1)[1].split(
+                    '<a id="research-papers"></a>', 1)[0]
+                self.assertEqual(start.count("![GitHub stars]"), len(github_repos))
+                for repo in github_repos:
+                    self.assertIn("https://img.shields.io/github/stars/" + repo + ".svg", start)
+                    self.assertIn("](https://github.com/" + repo + ")", start)
+                self.assertNotIn("img.shields.io/github/stars/TowerBridge", start)
+
     def test_generated_html_is_current(self):
         for path, expected in MODULE.render().items():
             with self.subTest(path=path):

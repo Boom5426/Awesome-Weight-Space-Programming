@@ -31,14 +31,14 @@ A concise guide to key research questions. See the [evaluation guide](docs/wsp-r
 
 | Research question | Selected work |
 | --- | --- |
-| **What can agents do?** | [WSP-Scope](https://arxiv.org/abs/2611.09382) · [iWSP](https://arxiv.org/abs/2611.18114) · [OpenWSP](https://arxiv.org/abs/2611.36676) |
-| **Can capabilities be installed and retained?** | [WeightCode](https://arxiv.org/abs/2611.25476) |
+| **What can agents do?** | [WSP-Scope](https://arxiv.org/abs/2611.09382) [![GitHub stars](https://img.shields.io/github/stars/WSP-Scope/WSP-Scope-Project.svg?style=flat-square&logo=github&label=Stars)](https://github.com/WSP-Scope/WSP-Scope-Project) · [iWSP](https://arxiv.org/abs/2611.18114) [![GitHub stars](https://img.shields.io/github/stars/csinva/weight-space-programming-autoresearch.svg?style=flat-square&logo=github&label=Stars)](https://github.com/csinva/weight-space-programming-autoresearch) · [OpenWSP](https://arxiv.org/abs/2611.36676) [![GitHub stars](https://img.shields.io/github/stars/MoreiraP12/OpenWSP.svg?style=flat-square&logo=github&label=Stars)](https://github.com/MoreiraP12/OpenWSP) |
+| **Can capabilities be installed and retained?** | [WeightCode](https://arxiv.org/abs/2611.25476) [![GitHub stars](https://img.shields.io/github/stars/Gen-Verse/WeightCode.svg?style=flat-square&logo=github&label=Stars)](https://github.com/Gen-Verse/WeightCode) |
 | **Can edit programs transfer?** | [TowerBridge](https://arxiv.org/abs/2611.31233) |
-| **Can feedback guide weight editing?** | [HypoLoop](https://arxiv.org/abs/2611.23718) · [WeightLoop](https://arxiv.org/abs/2611.07319) |
+| **Can feedback guide weight editing?** | [HypoLoop](https://arxiv.org/abs/2611.23718) [![GitHub stars](https://img.shields.io/github/stars/limengran98/HypoLoop.svg?style=flat-square&logo=github&label=Stars)](https://github.com/limengran98/HypoLoop) · [WeightLoop](https://arxiv.org/abs/2611.07319) [![GitHub stars](https://img.shields.io/github/stars/limengran98/WeightLoop.svg?style=flat-square&logo=github&label=Stars)](https://github.com/limengran98/WeightLoop) |
 | **Does WSP work in deployed systems?** | [Weight Coding](https://arxiv.org/abs/2611.29613) · [Robot Foundation Model Repair](https://arxiv.org/abs/2611.31715) |
-| **Can foundation models represent weights?** | [Theta](https://weightspacelabs.ai/theta/) *(weight-centric; technical blog)* |
+| **Can foundation models represent weights?** | [Theta](https://weightspacelabs.ai/theta/) [![GitHub stars](https://img.shields.io/github/stars/weightspacelabs/theta.svg?style=flat-square&logo=github&label=Stars)](https://github.com/weightspacelabs/theta) *(weight-centric; technical blog)* |
 
-*Featured ≠ peer-reviewed. HypoLoop includes numerical fitting (sometimes gradients); Theta is related weight-centric research, not direct LLM-authored WSP.*
+*Stars reflect verified GitHub repositories and update automatically. Featured ≠ peer-reviewed. HypoLoop may use gradients; Theta is weight-centric research, not direct WSP.*
 
 <a id="research-papers"></a>
 ## 🔬 Research Papers
