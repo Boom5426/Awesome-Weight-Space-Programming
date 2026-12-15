@@ -4,7 +4,7 @@
 
 **收录标准：** 能够为权重读取或写入、跨模型计算迁移、多次更新的组合、旧能力保留等问题提供具体、可验证的思路。没有明确关联的一般微调、压缩与优化工作不纳入。下文的“潜在启发”是研究假设，不是已得到验证的 WSP 结论。
 
-**当前收录：** 78 篇论文，6 条研究线。在原有 21 篇基础上进行多关键词系统补充，仅保留能提出可检验权重编程启发的文献。已在[主仓库相关工作](../README_zh.md#related-research)收录的论文不在此重复列出。
+**当前收录：** 79 篇论文，6 条研究线。在原有 21 篇基础上进行多关键词系统补充，仅保留能提出可检验权重编程启发的文献。已在[主仓库相关工作](../README_zh.md#related-research)收录的论文不在此重复列出。
 
 ## 阅读路线
 
@@ -88,6 +88,8 @@
 ## 权重生成与合成
 
 *能否把网络作为可生成的对象，而不是每个任务都重新优化？*
+
+- **[Theta: A Foundation Model of Neural Networks](https://weightspacelabs.ai/theta/)**（Weight Space Labs 技术博客，2026-12-08；未经同行评审）[[代码](https://github.com/weightspacelabs/theta)] ![GitHub stars](https://img.shields.io/github/stars/weightspacelabs/theta.svg?logo=github&label=Stars) [[模型](https://huggingface.co/weightspacelabs/theta-3B)]。**核心思路：**Theta 是以 5 万个模型权重训练的条件变分权重自编码器（200M/1B/3B），将每 256 个权重编码成 128 维潜变量，用于模型表征、重建、细化及基于梯度的任务优化。 **对未来权重编程的启发：**以功能保持、未见架构及总计算量匹配对照，比较学习型权重先验与智能体编写的编辑程序；尚不能据此认定文本条件生成新能力已经解决。
 
 - **[Towards Autoregressive Neural Network Parameter Generation](https://arxiv.org/abs/2611.25538)**（TMLR 2026）。**核心思路：**IGPG 训练权重 VQ-VAE 分词器和条件自回归生成器；部分留出结果衡量后续适应后的初始化收益。 **对未来权重编程的启发：**比较离散权重先验与智能体程序，并分别报告生成后的零样本性能及后续训练收益。
 

@@ -4,7 +4,7 @@
 
 **Selection rule:** Include a paper when it offers a concrete, testable idea for reading or writing weights, transferring computations across networks, composing multiple updates, or preserving existing capabilities. General fine-tuning, compression, or optimization papers without such a connection are not included. A proposed connection is a research hypothesis, not an established result.
 
-**Current selection:** 78 papers across 6 research tracks. The original 21-paper selection has been supplemented by a systematic cross-keyword search, with entries retained only when they suggest a testable weight-programming idea. Papers already listed in the [main related-work catalog](../README.md#related-research) are not duplicated here.
+**Current selection:** 79 papers across 6 research tracks. The original 21-paper selection has been supplemented by a systematic cross-keyword search, with entries retained only when they suggest a testable weight-programming idea. Papers already listed in the [main related-work catalog](../README.md#related-research) are not duplicated here.
 
 ## Reading map
 
@@ -88,6 +88,8 @@
 ## Weight Generation & Synthesis
 
 *Can networks be generated as objects rather than optimized afresh for every task?*
+
+- **[Theta: A Foundation Model of Neural Networks](https://weightspacelabs.ai/theta/)** (Weight Space Labs technical blog, 2026-12-08; not peer-reviewed) [[code](https://github.com/weightspacelabs/theta)] ![GitHub stars](https://img.shields.io/github/stars/weightspacelabs/theta.svg?logo=github&label=Stars) [[model](https://huggingface.co/weightspacelabs/theta-3B)]. **Weight-centric idea:** Theta is a conditional variational weight autoencoder (200M/1B/3B) trained to reconstruct 256-weight tokens from 50,000 curated networks; its 128-dimensional latents support weight embedding, reconstruction, refinement and gradient-based task optimization. **Potential WSP inspiration:** Compare learned weight priors with agent-authored edit programs using matched function retention, held-out architectures and total compute; text-conditioned new-capability generation remains unproven.
 
 - **[Towards Autoregressive Neural Network Parameter Generation](https://arxiv.org/abs/2611.25538)** (TMLR 2026). **Weight-centric idea:** IGPG trains a VQ-VAE weight tokenizer and conditional autoregressive generator; some held-out results concern improved initialization after adaptation. **Potential WSP inspiration:** Compare tokenized learned weight priors with agent-written code, separating zero-shot generated accuracy from subsequent training.
 

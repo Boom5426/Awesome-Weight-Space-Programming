@@ -1364,6 +1364,26 @@
       }
     },
     {
+      "id": "theta-weight-foundation-model",
+      "group": "weight-centric",
+      "section": "generation",
+      "title": "Theta: A Foundation Model of Neural Networks",
+      "url": "https://weightspacelabs.ai/theta/",
+      "year": 2026,
+      "paper_title": "Theta: A Foundation Model of Neural Networks",
+      "published": "2026-12-08",
+      "source_updated": "2026-12-08",
+      "cataloged_on": "2026-12-15",
+      "render_en": "- **[Theta: A Foundation Model of Neural Networks](https://weightspacelabs.ai/theta/)** (Weight Space Labs technical blog, 2026-12-08; not peer-reviewed) [[code](https://github.com/weightspacelabs/theta)] ![GitHub stars](https://img.shields.io/github/stars/weightspacelabs/theta.svg?logo=github&label=Stars) [[model](https://huggingface.co/weightspacelabs/theta-3B)]. **Weight-centric idea:** Theta is a conditional variational weight autoencoder (200M/1B/3B) trained to reconstruct 256-weight tokens from 50,000 curated networks; its 128-dimensional latents support weight embedding, reconstruction, refinement and gradient-based task optimization. **Potential WSP inspiration:** Compare learned weight priors with agent-authored edit programs using matched function retention, held-out architectures and total compute; text-conditioned new-capability generation remains unproven.",
+      "render_zh": "- **[Theta: A Foundation Model of Neural Networks](https://weightspacelabs.ai/theta/)**（Weight Space Labs 技术博客，2026-12-08；未经同行评审）[[代码](https://github.com/weightspacelabs/theta)] ![GitHub stars](https://img.shields.io/github/stars/weightspacelabs/theta.svg?logo=github&label=Stars) [[模型](https://huggingface.co/weightspacelabs/theta-3B)]。**核心思路：**Theta 是以 5 万个模型权重训练的条件变分权重自编码器（200M/1B/3B），将每 256 个权重编码成 128 维潜变量，用于模型表征、重建、细化及基于梯度的任务优化。 **对未来权重编程的启发：**以功能保持、未见架构及总计算量匹配对照，比较学习型权重先验与智能体编写的编辑程序；尚不能据此认定文本条件生成新能力已经解决。",
+      "idea_en": "Theta is a conditional variational weight autoencoder (200M/1B/3B) trained to reconstruct 256-weight tokens from 50,000 curated networks; its 128-dimensional latents support weight embedding, reconstruction, refinement and gradient-based task optimization.",
+      "idea_zh": "Theta 是以 5 万个模型权重训练的条件变分权重自编码器（200M/1B/3B），将每 256 个权重编码成 128 维潜变量，用于模型表征、重建、细化及基于梯度的任务优化。",
+      "inspiration_en": "Compare learned weight priors with agent-authored edit programs using matched function retention, held-out architectures and total compute; text-conditioned new-capability generation remains unproven.",
+      "inspiration_zh": "以功能保持、未见架构及总计算量匹配对照，比较学习型权重先验与智能体编写的编辑程序；尚不能据此认定文本条件生成新能力已经解决。",
+      "venue_en": "Weight Space Labs technical blog, 2026-12-08 (not peer-reviewed)",
+      "venue_zh": "Weight Space Labs 技术博客，2026-12-08（未经同行评审）"
+    },
+    {
       "id": "autoregressive-parameter-generation",
       "group": "weight-centric",
       "section": "generation",

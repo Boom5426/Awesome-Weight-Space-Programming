@@ -3,8 +3,8 @@
   "updates": [
     {
       "date": "2026-12-15",
-      "en": "Added 15 papers: 14 direct-WSP studies (including continual VLA learning, deployed robot repair, autonomous driving, deterministic removal of weight programs, editor reliability and verification) and one related VLM debiasing baseline. Includes three missed earlier papers (AWE-bench, Weights2Fix and Spec2Weights). Bibliographic metadata and abstracts checked; detailed evidence extraction remains pending. See the [dated review](docs/literature-update-2026-12-15.md).",
-      "zh": "新增 15 篇：直接 WSP 14 篇（涵盖 VLA 持续学习、部署后机器人修复、自动驾驶、权重程序确定性卸载、编辑器可靠性与验证），相关 VLM 去偏基线 1 篇。补录此前遗漏的 AWE-bench、Weights2Fix 和 Spec2Weights。已核对文献信息与摘要，详细实证整理待完成；详见[本轮整理](docs/literature-update-2026-12-15.md)。"
+      "en": "Added 16 entries: 14 direct-WSP studies (including continual VLA learning, deployed robot repair, autonomous driving, deterministic removal of weight programs, editor reliability and verification) one related VLM debiasing baseline, and Theta, a weight-space foundation model (technical blog, not peer-reviewed). Includes three missed earlier papers (AWE-bench, Weights2Fix and Spec2Weights). Direct-WSP evidence extraction remains pending; Theta's first-party technical report and code were checked. See the [dated review](docs/literature-update-2026-12-15.md).",
+      "zh": "新增 16 条：直接 WSP 14 篇（涵盖 VLA 持续学习、部署后机器人修复、自动驾驶、权重程序确定性卸载、编辑器可靠性与验证），相关 VLM 去偏基线 1 篇，以及权重空间基础模型 Theta（技术博客，未经同行评审）。补录此前遗漏的 AWE-bench、Weights2Fix 和 Spec2Weights。直接 WSP 的详细实证整理待完成；Theta 已核对第一方技术报告和代码；详见[本轮整理](docs/literature-update-2026-12-15.md)。"
     },
     {
       "date": "2026-12-08",

@@ -48,7 +48,7 @@ Planning an experiment? See the [evaluation research guide](docs/wsp-research-op
 <!-- AUTO:START updates -->
 | Date | What changed |
 | --- | --- |
-| `2026-12-15` | Added 15 papers: 14 direct-WSP studies (including continual VLA learning, deployed robot repair, autonomous driving, deterministic removal of weight programs, editor reliability and verification) and one related VLM debiasing baseline. Includes three missed earlier papers (AWE-bench, Weights2Fix and Spec2Weights). Bibliographic metadata and abstracts checked; detailed evidence extraction remains pending. See the [dated review](docs/literature-update-2026-12-15.md). |
+| `2026-12-15` | Added 16 entries: 14 direct-WSP studies (including continual VLA learning, deployed robot repair, autonomous driving, deterministic removal of weight programs, editor reliability and verification) one related VLM debiasing baseline, and Theta, a weight-space foundation model (technical blog, not peer-reviewed). Includes three missed earlier papers (AWE-bench, Weights2Fix and Spec2Weights). Direct-WSP evidence extraction remains pending; Theta's first-party technical report and code were checked. See the [dated review](docs/literature-update-2026-12-15.md). |
 | `2026-12-08` | Added 18 entries: ten direct-WSP papers (LLM-built predictors for 74 biomedical tasks in BioWSP and for tabular data in CoreTab, a chest X-ray test against matched baselines, weight patches for a robot policy, AI weather models and optical-network policies, a closed-form VLM edit compared with LoRA, a dual-use safety-editing study, a preregistered check of the *Sparks* edit, and the community-suggested Bench-DoReMi ([#21](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/21))), two related repair baselines, one weight-centric paper and five Zenodo reports. Moved FWSP, Autonomous Parameter Surgery, Blind Deployment-Fault Repair, Orbit Audits, Language Models Can Rewrite Their Own Weights, BaseRSI and Self-Upgrading Embodied Agents to their latest arXiv versions, and recorded two formal venues and two new code links; see the [dated review](docs/literature-update-2026-12-08.md). |
 | `2026-12-01` | Added 12 entries: six direct-WSP papers (three benchmarks of weight editors, a decoding-control audit of the *Sparks* math repair, edit programs for recommenders, and a negative result on a small vision-language model), one weight-centric paper, two related repair baselines and three reports, including the LLM-written looped transformers of LoopedWSP and the community-suggested *Knowing Is Not Committing* ([#18](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/18)). Moved FWSP, PAWP-TTS, WeightCode and Robot Foundation Model Repair to their latest arXiv versions and added OpenWSP to Start Here; see the [dated review](docs/literature-update-2026-12-01.md). |
 <!-- AUTO:END updates -->
@@ -301,7 +301,7 @@ Research directly involving programmatic inspection, construction, or modificati
 
 Not all useful ideas for future weight programming come from editing papers. Our new **[Weight-Centric Research](docs/weight-centric-research.md)** reading series explores neural weights as objects to understand, represent, generate, compose, and protect. These studies are **inspirations and baselines**, not automatically direct WSP.
 
-**78 curated papers across six research tracks:**
+**79 curated papers across six research tracks:**
 
 | Track | Research question |
 | --- | --- |

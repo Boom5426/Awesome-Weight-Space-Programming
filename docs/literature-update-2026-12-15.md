@@ -1,6 +1,10 @@
 # Literature update — 2026-12-15
 
-Compared the December 14 watch issue and external reading lists against the canonical catalog. Added 14 direct studies and one related baseline. These summaries are based on abstracts, not independent replication or completed full-text evidence audits. All are arXiv preprints. A gradient-free editing stage does not imply that an entire pipeline avoids training.
+Compared the December 14 watch issue and external reading lists against the canonical catalog. Added 14 direct studies, one related baseline, and the weight-space foundation model Theta. These summaries are based on abstracts, not independent replication or completed full-text evidence audits. The original 15 studies are arXiv preprints; Theta is a first-party technical blog, not peer-reviewed. A gradient-free editing stage does not imply that an entire pipeline avoids training.
+
+## Weight-space foundation model
+
+- [Theta: A Foundation Model of Neural Networks](https://weightspacelabs.ai/theta/) (2026-12-08; weight-centric / generation): Conditional VAE trained on 50,000 model checkpoints; 256-weight tokens to 128-dimensional latents, frozen-decoder latent optimization, reconstructed and refined networks. [Code](https://github.com/weightspacelabs/theta) · [Model](https://huggingface.co/weightspacelabs/theta-3B). Its results do not establish natural-language-controlled generation of arbitrary new model capabilities. Checkpoint and code are public, while the writeup is a technical blog.
 
 ## New records
 
