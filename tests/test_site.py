@@ -113,7 +113,10 @@ class ResearchSiteTest(unittest.TestCase):
                 start = text.split('<a id="start-here"></a>', 1)[1].split(
                     '<a id="research-papers"></a>', 1)[0]
                 self.assertEqual(sum(line.startswith("| **") for line in start.splitlines()), 6)
-                self.assertLess(len(start), 1900)
+                # Badge image URLs are long source text but visually render as tiny
+                # counters. Measure the readable content instead of raw Markdown.
+                visible_start = re.sub(r'\\[!\\[[^]]+\\]\\([^)]+\\)\\]\\([^)]+\\)', '', start)
+                self.assertLess(len(visible_start), 1900)
                 self.assertNotIn('id="latest-updates"', text)
                 self.assertNotIn('<!-- AUTO:START updates -->', text)
                 self.assertIn('Theta', start)
