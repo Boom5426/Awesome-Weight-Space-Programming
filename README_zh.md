@@ -49,12 +49,14 @@
 <!-- AUTO:START direct -->
 直接通过程序读取、构建或修改神经网络权重的研究，并标注方法与任务属性。
 
-**94 篇论文与手稿** · [2026（94）](#2026)
+**95 篇论文与手稿** · [2026（95）](#2026)
 
 **证据整理：** [WSP 证据矩阵](docs/wsp-evidence.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 94 篇
+### 🗓️ 2026 — 95 篇
+
+- **[MSP-Bench]** `[架构与权重编辑]` `[拒答]` MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.20369)] [[项目主页](https://dengzhe-hou.github.io/Model-Space-Programming/)] [[代码](https://github.com/dengzhe-hou/Model-Space-Programming)] ![GitHub stars](https://img.shields.io/github/stars/dengzhe-hou/Model-Space-Programming.svg?logo=github&label=Stars)
 
 - **[Unseen Token Editing]** `[未见词元]` `[封存测试]` Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.17823)]
 

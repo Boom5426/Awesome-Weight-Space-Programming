@@ -5,9 +5,20 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 
 本表整理原始来源报告的证据，并非独立复现实验。修复现有功能不等于安装此前缺失的能力。
 
-**Coverage:** 94 direct-WSP papers; 74 source-checked examples; 20 metadata-only entries.
+**Coverage:** 95 direct-WSP papers; 75 source-checked examples; 20 metadata-only entries.
 
 ## Source-checked examples / 已核对来源的案例
+
+### [MSP-Bench](https://arxiv.org/abs/2612.20369v1)
+
+- **Model / 对象:** MSP-Bench v1 covers 16 controlled tasks on ResNet-50, CLIP ViT-B/16, ModernBERT-base and a small MLP, plus seven native failures in pretrained models.
+- **Intervention / 干预:** Five coding agents write patches that can change weights, architecture or both, or abstain. The evaluator regenerates each patch from source on calibration data and scores it on held-out inputs without parameter gradients.
+- **Reported outcome / 结果:** On the 11 architecture and joint repair tasks, agents passed 5 to 28 of 33 runs each (three runs per task). Neither fixed-architecture baseline solved any of the 11 tasks.
+- **Comparisons / 对照:** FWSP-style closed-form editing and few-shot LoRA with a fixed architecture. An always-refuse control tests the abstention score.
+- **Old capability / 保持:** Task-specific checks measure whether ordinary outputs are preserved. In a separate Cellpose-SAM case study, none of six blind runs met both the overlap recovery and ordinary segmentation thresholds.
+- **Transfer / 迁移:** Each task gets its own patch. The study does not establish transfer of a single learned weight update across models.
+- **Evidence boundary / 证据边界:** The architecture and joint tasks are deliberately outside the hypothesis class of fixed-architecture baselines, so 0/11 is not a compute-matched general editor comparison. Track B test targets are public; Track A preparation and the full sandbox setup remain difficult to reproduce outside the originating lab. The reported results are author-provided, not independently reproduced. In the Uni-Mol demonstration a separate coordinate module distinguishes enantiomers while the backbone stays frozen.
+- **Gradient-free / 免梯度:** Yes · **Source level / 来源类型:** preprint
 
 ### [Patient World Model Repair](https://arxiv.org/abs/2612.13763v1)
 

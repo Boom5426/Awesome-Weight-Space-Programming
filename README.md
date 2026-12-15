@@ -46,12 +46,14 @@ A concise guide to key research questions. See the [evaluation guide](docs/wsp-r
 <!-- AUTO:START direct -->
 Research directly involving programmatic inspection, construction, or modification of neural-network weights, with informative method and task tags.
 
-**94 papers and manuscripts** · [2026 (94)](#2026)
+**95 papers and manuscripts** · [2026 (95)](#2026)
 
 **Evidence audit:** [WSP Evidence Matrix](docs/wsp-evidence.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 94 papers
+### 🗓️ 2026 — 95 papers
+
+- **[MSP-Bench]** `[Architecture and Weight Edits]` `[Abstention]` MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.20369)] [[project](https://dengzhe-hou.github.io/Model-Space-Programming/)] [[code](https://github.com/dengzhe-hou/Model-Space-Programming)] ![GitHub stars](https://img.shields.io/github/stars/dengzhe-hou/Model-Space-Programming.svg?logo=github&label=Stars)
 
 - **[Unseen Token Editing]** `[Unseen Tokens]` `[Sealed Test]` Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.17823)]
 
