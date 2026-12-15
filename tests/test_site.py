@@ -42,6 +42,23 @@ class ResearchSiteTest(unittest.TestCase):
                          "foundations.fast")
         self.assertEqual(self.allocation["wsp-autoresearch"], "direct.synthesize")
 
+    def test_theta_is_not_counted_as_direct_wsp(self):
+        theta = [e for e in self.items if e["id"] == "theta-weight-foundation-model"]
+        self.assertEqual(len(theta), 1)
+        self.assertEqual(theta[0]["group"], "weight-centric")
+        self.assertEqual(theta[0]["section"], "generation")
+        for filename in ("README.md", "README_zh.md"):
+            with self.subTest(filename=filename):
+                source = (ROOT / filename).read_text(encoding="utf-8")
+                direct = source.split("<!-- AUTO:START direct -->", 1)[1].split(
+                    "<!-- AUTO:END direct -->", 1)[0]
+                foundation = source.split("<!-- AUTO:START foundation-models -->", 1)[1].split(
+                    "<!-- AUTO:END foundation-models -->", 1)[0]
+                self.assertNotIn("Theta: A Foundation Model", direct)
+                self.assertEqual(foundation.count("Theta: A Foundation Model"), 1)
+                self.assertIn("94", direct)
+                self.assertIn("https://github.com/weightspacelabs/theta", foundation)
+
     def test_generated_html_is_current(self):
         for path, expected in MODULE.render().items():
             with self.subTest(path=path):

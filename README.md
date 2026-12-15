@@ -64,12 +64,6 @@ Research directly involving programmatic inspection, construction, or modificati
 
 **Evidence audit:** [WSP Evidence Matrix](docs/wsp-evidence.md)
 
-### Weight-Space Foundation Models (Related Research)
-
-**Related weight-centric work, not direct LLM-authored WSP.** The original source is a first-party technical report, not a peer-reviewed paper.
-
-- **[Theta: A Foundation Model of Neural Networks](https://weightspacelabs.ai/theta/)** (Weight Space Labs technical blog, 2026-12-08; not peer-reviewed) [[code](https://github.com/weightspacelabs/theta)] ![GitHub stars](https://img.shields.io/github/stars/weightspacelabs/theta.svg?logo=github&label=Stars) [[model](https://huggingface.co/weightspacelabs/theta-3B)]. **Weight-centric idea:** Theta is a conditional variational weight autoencoder (200M/1B/3B) trained to reconstruct 256-weight tokens from 50,000 curated networks; its 128-dimensional latents support weight embedding, reconstruction, refinement and gradient-based task optimization. **Potential WSP inspiration:** Compare learned weight priors with agent-authored edit programs using matched function retention, held-out architectures and total compute; text-conditioned new-capability generation remains unproven.
-
 <a id="2026"></a>
 ### 🗓️ 2026 — 94 papers
 
@@ -261,6 +255,15 @@ Research directly involving programmatic inspection, construction, or modificati
 
 - **[Instruction Distillation]** `[Robot Policy]` `[Closed-Form Editing]` Distilling Instructions into Weights: Closed-Form Edits Fix a Robot Policy's Misreading (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.11894)] [[code](https://github.com/adeeb10abbas/weightsmith)] ![GitHub stars](https://img.shields.io/github/stars/adeeb10abbas/weightsmith.svg?logo=github&label=Stars)
 <!-- AUTO:END direct -->
+
+<a id="weight-space-foundation-models"></a>
+### Weight-Space Foundation Models (Related Research)
+
+*Adjacent weight-generation research, not direct LLM-authored WSP. The first-party source is a technical blog, not a peer-reviewed paper.*
+
+<!-- AUTO:START foundation-models -->
+- **[Theta: A Foundation Model of Neural Networks](https://weightspacelabs.ai/theta/)** (Weight Space Labs technical blog, 2026-12-08; not peer-reviewed) [[code](https://github.com/weightspacelabs/theta)] ![GitHub stars](https://img.shields.io/github/stars/weightspacelabs/theta.svg?logo=github&label=Stars) [[model](https://huggingface.co/weightspacelabs/theta-3B)]. **Weight-centric idea:** Theta is a conditional variational weight autoencoder (200M/1B/3B) trained to reconstruct 256-weight tokens from 50,000 curated networks; its 128-dimensional latents support weight embedding, reconstruction, refinement and gradient-based task optimization. **Potential WSP inspiration:** Compare learned weight priors with agent-authored edit programs using matched function retention, held-out architectures and total compute; text-conditioned new-capability generation remains unproven.
+<!-- AUTO:END foundation-models -->
 
 <a id="reports-and-blogs"></a>
 ## 📝 Reports and Blogs

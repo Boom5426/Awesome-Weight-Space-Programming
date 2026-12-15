@@ -38,20 +38,15 @@ def direct_view(entries, lang):
         stats = f"**{n} 篇论文与手稿** · [2026（{n}）](#2026)"
         year = f"### 🗓️ 2026 — {n} 篇"
         evidence = "**证据整理：** [WSP 证据矩阵](docs/wsp-evidence.md)"
-    # Surface a selected adjacent weight-generation work in Research Papers
-    # without counting it as direct WSP or duplicating its canonical record.
-    theta = next((e for e in entries if e["id"] == "theta-weight-foundation-model"), None)
-    foundation = []
-    if theta:
-        heading = ("### Weight-Space Foundation Models (Related Research)"
-                   if lang == "en" else "### 权重空间基础模型（相关研究）")
-        scope = ("**Related weight-centric work, not direct LLM-authored WSP.** "
-                 "The original source is a first-party technical report, not a peer-reviewed paper."
-                 if lang == "en" else
-                 "**相关权重研究，不属于 LLM 直接编写权重程序的 WSP。** "
-                 "原始来源为第一方技术报告，尚未经同行评审。")
-        foundation = [heading, scope, theta["render_" + lang]]
-    return "\n\n".join([intro, stats, evidence, *foundation, '<a id="2026"></a>\n' + year, rows(items, lang)])
+    return "\n\n".join([intro, stats, evidence, '<a id="2026"></a>\n' + year, rows(items, lang)])
+
+def foundation_view(entries, lang):
+    selected = [e for e in entries if e["id"] == "theta-weight-foundation-model"
+                and e["group"] == "weight-centric" and e["section"] == "generation"]
+    if len(selected) != 1:
+        raise ValueError("Expected exactly one canonical Theta weight-centric entry")
+    return rows(selected, lang)
+
 def related_view(entries, lang):
     intro = ("These adjacent methods inform WSP, but are not automatically instances of direct LLM-driven weight programming." if lang == "en"
              else "这些相邻方法可启发权重编程，但不应自动归类为由大模型直接完成的权重空间编程。")
@@ -128,6 +123,7 @@ def build():
         changes = {
             "updates": updates_view(updates, lang),
             "direct": direct_view(entries, lang),
+            "foundation-models": foundation_view(entries, lang),
             "reports": rows(subset(entries, "reports"), lang),
             "related": related_view(entries, lang),
             "resources": rows(subset(entries, "resources"), lang),
