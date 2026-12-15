@@ -28,9 +28,9 @@ Twice a week, `.github/workflows/watch.yml` opens a `wsp-watch` issue listing ne
 
 ## Featured reading / 首页精选
 
-Keep the **Start Here / Research question** table to about **five questions, at most three papers per question**, with the English and Chinese versions aligned. Select one to three complementary papers according to their evidence, rather than filling a quota. Choose papers for substantive experiments, useful controls, held-out evaluation and a distinct research contribution. Keep blogs, conjectures and studies awaiting evidence review out of this table. Adding a paper to the bibliography does not automatically make it featured.
+Keep the **Start Here / Research question** table to about **five direct-WSP questions, at most three papers per question**, with the English and Chinese versions aligned. Select complementary works for substantive experiments, useful controls, held-out evaluation and a distinct research contribution. An additional clearly labeled **weight-centric foundation** row is permissible when it introduces an important adjacent paradigm with substantive evidence and public artifacts; it must not be presented as direct agent-authored WSP. Normally exclude blogs, conjectures and studies awaiting evidence review; exceptionally, a first-party technical write-up accompanying released code and model checkpoints can be featured with explicit publication-status and scope caveats. Adding a paper to the bibliography does not automatically make it featured.
 
-首页表格保持约五个问题，每项最多三篇，根据质量和互补性选择，不强制只有一篇，也不凑满三篇；优先考虑实质实验、有效对照及留出评估。新增文献先进入完整目录，精选入口不随文献数量自动扩张。
+首页表格原则上保持约五项直接 WSP 研究问题，每项最多三篇，按实质实验、有效对照、留出评估与互补性选择，不凑数量。若某项权重相关基础研究引入了重要、独立的方法范式，且提供实质证据和公开产物，可额外设置一行，但必须明确标注并非智能体直接编写权重程序。原则上不将博客、纯猜想或未经实证核查的研究放入精选；第一方技术报告若同时公开代码与模型权重，可作为例外，但须标明未同行评审及适用边界。新增文献先进入完整目录，不自动获得精选资格。
 
 ## Data fields / 文献数据格式
 

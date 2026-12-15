@@ -42,6 +42,7 @@
 | **编辑规则能否跨检查点迁移？** | **[TowerBridge](https://arxiv.org/abs/2611.31233)** — 21 个 CLIP 检查点、未见宿主及明确的能力保持约束。 |
 | **科学反馈能否改善编辑方案？** | **[HypoLoop](https://arxiv.org/abs/2611.23718)**（22 项科学任务，比较编辑位置与拟合规则）· **[WeightLoop](https://arxiv.org/abs/2611.07319)**（可复用的反馈驱动权重更新）。 |
 | **权重编辑能否改善实际系统？** | **[Weight Coding](https://arxiv.org/abs/2611.29613)**（留出日期与在线 A/B 测试）· **[机器人基础模型修复](https://arxiv.org/abs/2611.31715)**（配对仿真场景、随机及反向编辑对照）。 |
+| **基础模型能否学习神经网络权重的表征与生成？** | **[Theta: A Foundation Model of Neural Networks](https://weightspacelabs.ai/theta/)** — 基于 5 万个神经网络预训练的条件权重自编码器，支持权重重建、细化及潜空间优化（[代码](https://github.com/weightspacelabs/theta) · [模型权重](https://huggingface.co/collections/weightspacelabs/theta)）。**属于相关权重基础研究，来源为第一方技术博客、未经同行评审，也不是 LLM 自主编写权重程序的直接 WSP。** |
 
 **重要区别：** HypoLoop 利用实验反馈修订*编辑方案*，实际权重补丁由数值求解器拟合，部分变体使用梯度优化。推荐它是因为其科学反馈与编辑决策方法有研究价值，**不能将其结果等同于免梯度权重更新**。下方完整目录还收录有信息价值的失败和局限研究，不代表所有条目都属于重点推荐。
 
