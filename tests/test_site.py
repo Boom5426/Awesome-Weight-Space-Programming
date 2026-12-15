@@ -56,7 +56,7 @@ class ResearchSiteTest(unittest.TestCase):
                     "<!-- AUTO:END foundation-models -->", 1)[0]
                 self.assertNotIn("Theta: A Foundation Model", direct)
                 self.assertEqual(foundation.count("Theta: A Foundation Model"), 1)
-                self.assertIn("94", direct)
+                self.assertIn(str(sum(e["group"] == "direct" for e in self.items)), direct)
                 self.assertIn("https://github.com/weightspacelabs/theta", foundation)
 
     def test_generated_html_is_current(self):
