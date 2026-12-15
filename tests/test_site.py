@@ -85,11 +85,17 @@ class ResearchSiteTest(unittest.TestCase):
                          "pointermove", "weight-space"):
             self.assertIn(fragment.lower(), html.lower())
 
-    def test_updates_remain_three(self):
+    def test_readme_has_concise_start_here_without_updates(self):
         for file in ("README.md", "README_zh.md"):
-            text = (ROOT / file).read_text(encoding="utf-8")
-            rows = re.findall(r"^\| \x6020\d\d-\d\d-\d\d\x60 \|", text, re.M)
-            self.assertEqual(len(rows), 3)
+            with self.subTest(file=file):
+                text = (ROOT / file).read_text(encoding="utf-8")
+                start = text.split('<a id="start-here"></a>', 1)[1].split(
+                    '<a id="research-papers"></a>', 1)[0]
+                self.assertEqual(sum(line.startswith("| **") for line in start.splitlines()), 6)
+                self.assertLess(len(start), 1900)
+                self.assertNotIn('id="latest-updates"', text)
+                self.assertNotIn('<!-- AUTO:START updates -->', text)
+                self.assertIn('Theta', start)
 
 
 if __name__ == "__main__":

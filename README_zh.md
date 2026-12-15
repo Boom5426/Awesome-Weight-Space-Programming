@@ -21,7 +21,6 @@
 <p align="center">
   <sub>
     <a href="#start-here">从这里开始</a> ·
-    <a href="#latest-updates">最近更新</a> ·
     <a href="#research-papers">直接 WSP</a> ·
     <a href="#weight-centric-inspirations">权重相关研究</a> ·
     <a href="docs/wsp-evidence.md">证据矩阵</a>
@@ -31,31 +30,18 @@
 <a id="start-here"></a>
 ## 🚀 从这里开始
 
-刚接触 WSP？这里是**经过选择的重点阅读入口**：优先考虑实质方法、对照实验、可检验的证据及对研究问题的价值，而不是发表平台、引用数或 arXiv 上线顺序。列为重点推荐不代表已经过同行评审。
+围绕六个核心问题精选工作；实验设计见[评估研究指南](docs/wsp-research-opportunities.md)。
 
-准备设计实验？参阅[评估研究指南（英文，附中文摘要）](docs/wsp-research-opportunities.md)，了解程序迁移、组合、能力保持和公平基线等问题。
-
-| 研究问题 | 精选论文 |
+| 研究问题 | 精选工作 |
 | --- | --- |
-| **WSP 的能力与边界是什么？** | **[WSP-Scope](https://arxiv.org/abs/2611.09382)**（系统编辑轨迹与留出评估）· **[iWSP](https://arxiv.org/abs/2611.18114)**（透明网络构造与隐藏算法测试）· **[OpenWSP](https://arxiv.org/abs/2611.36676)**（152 项读取、编辑与技能任务，覆盖前沿和开源智能体，并分开计分搜索与手工设计）。 |
-| **程序能否安装并保持能力？** | **[WeightCode](https://arxiv.org/abs/2611.25476)** — 匹配微调对照、能力保持、程序复用和连续安装。 |
-| **编辑规则能否跨检查点迁移？** | **[TowerBridge](https://arxiv.org/abs/2611.31233)** — 21 个 CLIP 检查点、未见宿主及明确的能力保持约束。 |
-| **科学反馈能否改善编辑方案？** | **[HypoLoop](https://arxiv.org/abs/2611.23718)**（22 项科学任务，比较编辑位置与拟合规则）· **[WeightLoop](https://arxiv.org/abs/2611.07319)**（可复用的反馈驱动权重更新）。 |
-| **权重编辑能否改善实际系统？** | **[Weight Coding](https://arxiv.org/abs/2611.29613)**（留出日期与在线 A/B 测试）· **[机器人基础模型修复](https://arxiv.org/abs/2611.31715)**（配对仿真场景、随机及反向编辑对照）。 |
-| **基础模型能否学习神经网络权重的表征与生成？** | **[Theta: A Foundation Model of Neural Networks](https://weightspacelabs.ai/theta/)** — 基于 5 万个神经网络预训练的条件权重自编码器，支持权重重建、细化及潜空间优化（[代码](https://github.com/weightspacelabs/theta) · [模型权重](https://huggingface.co/collections/weightspacelabs/theta)）。**属于相关权重基础研究，来源为第一方技术博客、未经同行评审，也不是 LLM 自主编写权重程序的直接 WSP。** |
+| **智能体能在权重空间做什么？** | [WSP-Scope](https://arxiv.org/abs/2611.09382) · [iWSP](https://arxiv.org/abs/2611.18114) · [OpenWSP](https://arxiv.org/abs/2611.36676) |
+| **能否安装新能力并保持旧能力？** | [WeightCode](https://arxiv.org/abs/2611.25476) |
+| **权重程序能否跨模型迁移？** | [TowerBridge](https://arxiv.org/abs/2611.31233) |
+| **实验反馈能否改进编辑？** | [HypoLoop](https://arxiv.org/abs/2611.23718) · [WeightLoop](https://arxiv.org/abs/2611.07319) |
+| **能否修复真实部署系统？** | [Weight Coding](https://arxiv.org/abs/2611.29613) · [机器人基础模型修复](https://arxiv.org/abs/2611.31715) |
+| **基础模型能否表征网络权重？** | [Theta](https://weightspacelabs.ai/theta/) *（权重相关研究；技术博客）* |
 
-**重要区别：** HypoLoop 利用实验反馈修订*编辑方案*，实际权重补丁由数值求解器拟合，部分变体使用梯度优化。推荐它是因为其科学反馈与编辑决策方法有研究价值，**不能将其结果等同于免梯度权重更新**。下方完整目录还收录有信息价值的失败和局限研究，不代表所有条目都属于重点推荐。
-
-<a id="latest-updates"></a>
-## 📰 最近更新
-
-<!-- AUTO:START updates -->
-| 日期 | 更新内容 |
-| --- | --- |
-| `2026-12-15` | 新增 16 条：直接 WSP 14 篇（涵盖 VLA 持续学习、部署后机器人修复、自动驾驶、权重程序确定性卸载、编辑器可靠性与验证），相关 VLM 去偏基线 1 篇，以及权重空间基础模型 Theta（技术博客，未经同行评审）。补录此前遗漏的 AWE-bench、Weights2Fix 和 Spec2Weights。直接 WSP 的详细实证整理待完成；Theta 已核对第一方技术报告和代码；详见[本轮整理](docs/literature-update-2026-12-15.md)。 |
-| `2026-12-08` | 新增 18 条：直接 WSP 论文 10 篇（BioWSP 中为 74 个生物医学任务、CoreTab 中为表格数据由 LLM 构造预测器，胸部 X 光上与匹配基线的对照测试，机器人策略、AI 天气模型与光网络策略的权重补丁，与 LoRA 对比的视觉语言模型闭式编辑，一项两用性的安全编辑研究，对 *Sparks* 编辑的预注册复核，以及社区推荐的 Bench-DoReMi（[#21](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/21)）），相关修复基线 2 篇，权重相关研究 1 篇，Zenodo 报告 5 篇。FWSP、Autonomous Parameter Surgery、Blind Deployment-Fault Repair、Orbit Audits、Language Models Can Rewrite Their Own Weights、BaseRSI 和 Self-Upgrading Embodied Agents 已更新到 arXiv 最新版本，并记录了 2 个正式发表信息与 2 个新代码链接；详见[本轮整理](docs/literature-update-2026-12-08.md)。 |
-| `2026-12-01` | 新增 12 条：直接 WSP 论文 6 篇（3 个权重编辑基准、1 项对 *Sparks* 数学修复的解码对照审计、推荐模型的编辑程序，以及小型视觉语言模型上的负面结果），权重相关研究 1 篇，相关修复基线 2 篇，报告 3 篇，包括 LLM 直接写出循环 Transformer 的 LoopedWSP 和社区推荐的 *Knowing Is Not Committing*（[#18](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/18)）。FWSP、PAWP-TTS、WeightCode 和机器人基础模型修复已更新到 arXiv 最新版本，入门表格加入 OpenWSP；详见[本轮整理](docs/literature-update-2026-12-01.md)。 |
-<!-- AUTO:END updates -->
+*精选不代表同行评审。HypoLoop 的部分拟合使用梯度；Theta 是相关权重研究，并非 LLM 直接编写权重程序。*
 
 <a id="research-papers"></a>
 ## 🔬 研究论文

@@ -116,6 +116,7 @@
           "name": "Benchmarking editors",
           "name_zh": "编辑器评估",
           "ids": [
+            "msp-bench",
             "bench-the-weights",
             "webench",
             "steering-out-of-the-loop",

@@ -29,3 +29,8 @@ Compared the December 14 watch issue and external reading lists against the cano
 - Weight Space Misfolding (2612.17230) remains a candidate pending inspection of its empirical scope; a hypothetical risk alone does not qualify for the main list.
 - Zenodo reports and GitHub-only demos in the watch issue require separate source and duplication checks.
 - New direct entries are metadata-only in the evidence matrix until detailed evidence extraction. Start Here remains unchanged.
+
+## Contributor follow-up: MSP-Bench (PR #26)
+
+- Added [MSP-Bench](https://arxiv.org/abs/2612.20369) from [PR #26](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/26) as a Direct WSP benchmark (architecture plus weight edits). The contribution was applied to current main rather than merging generated pages based on an obsolete catalog snapshot.
+- According to the first-party [code and per-run record](https://github.com/dengzhe-hou/Model-Space-Programming), the benchmark has 16 controlled tasks and seven native cases; on 11 architecture/joint tasks, coding agents passed between 5 and 28 of 33 runs each. Fixed-architecture baselines cannot express architecture changes by construction. Track B held-out targets are publicly released; full infrastructure remains lab-dependent. No independent replication is claimed.

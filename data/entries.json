@@ -3,6 +3,35 @@
   "updated": "2026-12-15",
   "entries": [
     {
+      "id": "msp-bench",
+      "group": "direct",
+      "section": "direct",
+      "title": "MSP-Bench",
+      "url": "https://arxiv.org/abs/2612.20369",
+      "year": 2026,
+      "paper_title": "MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models",
+      "published": "2026-12-13",
+      "source_updated": "2026-12-13",
+      "source_version": "2612.20369v1",
+      "cataloged_on": "2026-12-15",
+      "reviewed_on": "2026-12-15",
+      "render_en": "- **[MSP-Bench]** `[Architecture and Weight Edits]` `[Abstention]` MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.20369)] [[project](https://dengzhe-hou.github.io/Model-Space-Programming/)] [[code](https://github.com/dengzhe-hou/Model-Space-Programming)] ![GitHub stars](https://img.shields.io/github/stars/dengzhe-hou/Model-Space-Programming.svg?logo=github&label=Stars)",
+      "render_zh": "- **[MSP-Bench]** `[架构与权重编辑]` `[拒答]` MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.20369)] [[项目主页](https://dengzhe-hou.github.io/Model-Space-Programming/)] [[代码](https://github.com/dengzhe-hou/Model-Space-Programming)] ![GitHub stars](https://img.shields.io/github/stars/dengzhe-hou/Model-Space-Programming.svg?logo=github&label=Stars)",
+      "evidence": {
+        "level": "preprint",
+        "review": "source_checked",
+        "gradient_free": true,
+        "source_url": "https://arxiv.org/abs/2612.20369v1",
+        "target_model": "MSP-Bench v1 covers 16 controlled tasks on ResNet-50, CLIP ViT-B/16, ModernBERT-base and a small MLP, plus seven native failures in pretrained models.",
+        "intervention": "Five coding agents write patches that can change weights, architecture or both, or abstain. The evaluator regenerates each patch from source on calibration data and scores it on held-out inputs without parameter gradients.",
+        "claim": "On the 11 architecture and joint repair tasks, agents passed 5 to 28 of 33 runs each (three runs per task). Neither fixed-architecture baseline solved any of the 11 tasks.",
+        "baselines": "FWSP-style closed-form editing and few-shot LoRA with a fixed architecture. An always-refuse control tests the abstention score.",
+        "preservation": "Task-specific checks measure whether ordinary outputs are preserved. In a separate Cellpose-SAM case study, none of six blind runs met both the overlap recovery and ordinary segmentation thresholds.",
+        "transfer": "Each task gets its own patch. The study does not establish transfer of a single learned weight update across models.",
+        "caveat": "The architecture and joint tasks are deliberately outside the hypothesis class of fixed-architecture baselines, so 0/11 is not a compute-matched general editor comparison. Track B test targets are public; Track A preparation and the full sandbox setup remain difficult to reproduce outside the originating lab. The reported results are author-provided, not independently reproduced. In the Uni-Mol demonstration a separate coordinate module distinguishes enantiomers while the backbone stays frozen."
+      }
+    },
+    {
       "id": "unseen-token-weight-editing",
       "group": "direct",
       "section": "direct",

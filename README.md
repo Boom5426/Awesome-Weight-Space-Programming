@@ -17,7 +17,6 @@
 <p align="center">
   <sub>
     <a href="#start-here">Start Here</a> ·
-    <a href="#latest-updates">Latest Updates</a> ·
     <a href="#research-papers">Direct WSP</a> ·
     <a href="#weight-centric-inspirations">Weight-Centric</a> ·
     <a href="docs/wsp-evidence.md">Evidence Matrix</a>
@@ -28,31 +27,18 @@
 <a id="start-here"></a>
 ## 🚀 Start Here
 
-New to WSP? These are **selective research entry points**, chosen for substantive experiments, useful comparisons, and clear methodological relevance—not for venue prestige, citation counts, or being the newest arXiv post. Featured does not mean peer-reviewed.
+A concise guide to key research questions. See the [evaluation guide](docs/wsp-research-opportunities.md) for experimental design.
 
-Planning an experiment? See the [evaluation research guide](docs/wsp-research-opportunities.md) for source-grounded questions on program portability, composition, retention, and matched baselines.
-
-| Research question | Selected papers |
+| Research question | Selected work |
 | --- | --- |
-| **What can WSP reliably do?** | **[WSP-Scope](https://arxiv.org/abs/2611.09382)** (systematic trajectories and held-out tests) · **[iWSP](https://arxiv.org/abs/2611.18114)** (transparent network construction and hidden algorithmic tests) · **[OpenWSP](https://arxiv.org/abs/2611.36676)** (152 read, edit and skill tasks across frontier and open agents, with search and hand-design scored apart). |
-| **Can programs install and preserve capabilities?** | **[WeightCode](https://arxiv.org/abs/2611.25476)** — matched fine-tuning comparisons, retention, program reuse and successive installation. |
-| **Can an editing recipe transfer across checkpoints?** | **[TowerBridge](https://arxiv.org/abs/2611.31233)** — 21 CLIP checkpoints, unseen hosts and an explicit retention guard. |
-| **Can scientific feedback improve an editing plan?** | **[HypoLoop](https://arxiv.org/abs/2611.23718)** (22 scientific tasks; editing locations and fitting rules) · **[WeightLoop](https://arxiv.org/abs/2611.07319)** (reusable feedback-driven weight updates). |
-| **Can weight editing help practical systems?** | **[Weight Coding](https://arxiv.org/abs/2611.29613)** (held-out dates and online A/B tests) · **[Robot Foundation Model Repair](https://arxiv.org/abs/2611.31715)** (paired simulation scenes, random and sign-reversed controls). |
-| **Can a foundation model learn to represent and generate neural-network weights?** | **[Theta: A Foundation Model of Neural Networks](https://weightspacelabs.ai/theta/)** — a conditional weight autoencoder pretrained on 50,000 neural networks, supporting weight reconstruction, refinement and latent optimization ([code](https://github.com/weightspacelabs/theta) · [checkpoints](https://huggingface.co/collections/weightspacelabs/theta)). **Related weight-centric foundation; first-party technical blog, not peer-reviewed or direct LLM-authored WSP.** |
+| **What can agents do?** | [WSP-Scope](https://arxiv.org/abs/2611.09382) · [iWSP](https://arxiv.org/abs/2611.18114) · [OpenWSP](https://arxiv.org/abs/2611.36676) |
+| **Can capabilities be installed and retained?** | [WeightCode](https://arxiv.org/abs/2611.25476) |
+| **Can edit programs transfer?** | [TowerBridge](https://arxiv.org/abs/2611.31233) |
+| **Can feedback guide weight editing?** | [HypoLoop](https://arxiv.org/abs/2611.23718) · [WeightLoop](https://arxiv.org/abs/2611.07319) |
+| **Does WSP work in deployed systems?** | [Weight Coding](https://arxiv.org/abs/2611.29613) · [Robot Foundation Model Repair](https://arxiv.org/abs/2611.31715) |
+| **Can foundation models represent weights?** | [Theta](https://weightspacelabs.ai/theta/) *(weight-centric; technical blog)* |
 
-**Important distinction:** HypoLoop's editing *plan* is revised from experimental evidence, while numerical solvers—including gradient-based optimization in some variants—fit the actual weight changes. Its inclusion highlights valuable scientific-feedback methodology; it is **not** evidence of gradient-free weight updates. The full catalog below tracks other relevant studies, including informative failures, without endorsing every entry as a starting point.
-
-<a id="latest-updates"></a>
-## 📰 Latest Updates
-
-<!-- AUTO:START updates -->
-| Date | What changed |
-| --- | --- |
-| `2026-12-15` | Added 16 entries: 14 direct-WSP studies (including continual VLA learning, deployed robot repair, autonomous driving, deterministic removal of weight programs, editor reliability and verification) one related VLM debiasing baseline, and Theta, a weight-space foundation model (technical blog, not peer-reviewed). Includes three missed earlier papers (AWE-bench, Weights2Fix and Spec2Weights). Direct-WSP evidence extraction remains pending; Theta's first-party technical report and code were checked. See the [dated review](docs/literature-update-2026-12-15.md). |
-| `2026-12-08` | Added 18 entries: ten direct-WSP papers (LLM-built predictors for 74 biomedical tasks in BioWSP and for tabular data in CoreTab, a chest X-ray test against matched baselines, weight patches for a robot policy, AI weather models and optical-network policies, a closed-form VLM edit compared with LoRA, a dual-use safety-editing study, a preregistered check of the *Sparks* edit, and the community-suggested Bench-DoReMi ([#21](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/21))), two related repair baselines, one weight-centric paper and five Zenodo reports. Moved FWSP, Autonomous Parameter Surgery, Blind Deployment-Fault Repair, Orbit Audits, Language Models Can Rewrite Their Own Weights, BaseRSI and Self-Upgrading Embodied Agents to their latest arXiv versions, and recorded two formal venues and two new code links; see the [dated review](docs/literature-update-2026-12-08.md). |
-| `2026-12-01` | Added 12 entries: six direct-WSP papers (three benchmarks of weight editors, a decoding-control audit of the *Sparks* math repair, edit programs for recommenders, and a negative result on a small vision-language model), one weight-centric paper, two related repair baselines and three reports, including the LLM-written looped transformers of LoopedWSP and the community-suggested *Knowing Is Not Committing* ([#18](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/18)). Moved FWSP, PAWP-TTS, WeightCode and Robot Foundation Model Repair to their latest arXiv versions and added OpenWSP to Start Here; see the [dated review](docs/literature-update-2026-12-01.md). |
-<!-- AUTO:END updates -->
+*Featured ≠ peer-reviewed. HypoLoop includes numerical fitting (sometimes gradients); Theta is related weight-centric research, not direct LLM-authored WSP.*
 
 <a id="research-papers"></a>
 ## 🔬 Research Papers

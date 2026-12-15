@@ -5,7 +5,7 @@ This is a research-oriented bibliography. We distinguish direct WSP research fro
 ## One canonical source / 单一数据源
 
 - Edit **data/entries.json** for papers, reports, projects, and resources.
-- Edit **data/updates.json** to add news. Both READMEs display the **latest three** by date; older entries can remain in JSON.
+- **data/updates.json** is an optional historical changelog; do not display it in the READMEs. Prefer concise, dated review notes in `docs/` for substantive updates.
 - Edit **data/sections.json** for the six Weight-Centric reading tracks.
 - Do not manually edit content between generated START and END comments in Markdown files.
 - Text outside the generated regions stays editable.
@@ -28,9 +28,9 @@ Twice a week, `.github/workflows/watch.yml` opens a `wsp-watch` issue listing ne
 
 ## Featured reading / 首页精选
 
-Keep the **Start Here / Research question** table to about **five direct-WSP questions, at most three papers per question**, with the English and Chinese versions aligned. Select complementary works for substantive experiments, useful controls, held-out evaluation and a distinct research contribution. An additional clearly labeled **weight-centric foundation** row is permissible when it introduces an important adjacent paradigm with substantive evidence and public artifacts; it must not be presented as direct agent-authored WSP. Normally exclude blogs, conjectures and studies awaiting evidence review; exceptionally, a first-party technical write-up accompanying released code and model checkpoints can be featured with explicit publication-status and scope caveats. Adding a paper to the bibliography does not automatically make it featured.
+Keep the **Start Here / Research question** table to about **five direct-WSP questions, at most three papers per question**, with the English and Chinese versions aligned. Keep each Start Here cell to brief paper names with links; put evidence and methodological details in the full catalog. Select complementary works for substantive experiments, useful controls, held-out evaluation and a distinct research contribution. An additional clearly labeled **weight-centric foundation** row is permissible when it introduces an important adjacent paradigm with substantive evidence and public artifacts; it must not be presented as direct agent-authored WSP. Normally exclude blogs, conjectures and studies awaiting evidence review; exceptionally, a first-party technical write-up accompanying released code and model checkpoints can be featured with explicit publication-status and scope caveats. Adding a paper to the bibliography does not automatically make it featured.
 
-首页表格原则上保持约五项直接 WSP 研究问题，每项最多三篇，按实质实验、有效对照、留出评估与互补性选择，不凑数量。若某项权重相关基础研究引入了重要、独立的方法范式，且提供实质证据和公开产物，可额外设置一行，但必须明确标注并非智能体直接编写权重程序。原则上不将博客、纯猜想或未经实证核查的研究放入精选；第一方技术报告若同时公开代码与模型权重，可作为例外，但须标明未同行评审及适用边界。新增文献先进入完整目录，不自动获得精选资格。
+首页表格保持简短链接，不在表格内写长篇实验描述。原则上保持约五项直接 WSP 研究问题，每项最多三篇，按实质实验、有效对照、留出评估与互补性选择，不凑数量。若某项权重相关基础研究引入了重要、独立的方法范式，且提供实质证据和公开产物，可额外设置一行，但必须明确标注并非智能体直接编写权重程序。原则上不将博客、纯猜想或未经实证核查的研究放入精选；第一方技术报告若同时公开代码与模型权重，可作为例外，但须标明未同行评审及适用边界。新增文献先进入完整目录，不自动获得精选资格。
 
 ## Data fields / 文献数据格式
 

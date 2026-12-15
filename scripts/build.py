@@ -21,10 +21,6 @@ def subset(entries, group, section=None):
     return [e for e in entries if e["group"] == group and (section is None or e["section"] == section)]
 def rows(entries, lang):
     return "\n\n".join(e["render_" + lang] for e in entries)
-def updates_view(updates, lang):
-    header = "| Date | What changed |\n| --- | --- |" if lang == "en" else "| 日期 | 更新内容 |\n| --- | --- |"
-    ordered = sorted(updates, key=lambda u: u["date"], reverse=True)[:3]
-    return header + "\n" + "\n".join("| " + chr(96) + u["date"] + chr(96) + " | " + u[lang] + " |" for u in ordered)
 def direct_view(entries, lang):
     items = subset(entries, "direct")
     n = len(items)
@@ -114,14 +110,12 @@ def replace(text, name, generated):
     return text[:start] + "\n" + generated.strip() + "\n" + text[stop:]
 def build():
     entries = data("entries.json")["entries"]
-    updates = data("updates.json")["updates"]
     sections = data("sections.json")["sections"]
     output = {}
     count = len(subset(entries, "weight-centric"))
     for lang, path in (("en", "README.md"), ("zh", "README_zh.md")):
         txt = (ROOT / path).read_text(encoding="utf-8")
         changes = {
-            "updates": updates_view(updates, lang),
             "direct": direct_view(entries, lang),
             "foundation-models": foundation_view(entries, lang),
             "reports": rows(subset(entries, "reports"), lang),
