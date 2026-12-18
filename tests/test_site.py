@@ -59,24 +59,94 @@ class ResearchSiteTest(unittest.TestCase):
                 self.assertIn(str(sum(e["group"] == "direct" for e in self.items)), direct)
                 self.assertIn("https://github.com/weightspacelabs/theta", foundation)
 
-    def test_start_here_has_live_stars_only_for_verified_repos(self):
-        github_repos = (
-            "WSP-Scope/WSP-Scope-Project",
-            "csinva/weight-space-programming-autoresearch",
-            "MoreiraP12/OpenWSP",
-            "Gen-Verse/WeightCode",
-            "limengran98/HypoLoop",
-            "limengran98/WeightLoop",
-            "weightspacelabs/theta",
+    @staticmethod
+    def _featured_items(source):
+        start = source.split('<a id="start-here"></a>', 1)[1].split(
+            '<a id="research-papers"></a>', 1)[0]
+        rows = re.findall(r"^\\| \\*\\*([^*]+)\\*\\* \\| (.+) \\|$", start, re.M)
+        # Only title links, never the nested image/Stars or GitHub badge links.
+        links = re.findall(
+            r"(?<!!)\\[([^\\[\\]]+)\\]\\((https://[^)\\s]+)\\)",
+            "\\n".join(cell for _, cell in rows),
         )
+        return start, rows, links
+
+    def test_start_here_links_resolve_to_curated_bibliography(self):
+        indexed = {e["url"].rstrip("/"): e for e in self.items
+                   if e["group"] not in {"resources", "reports"}}
+        expected_ids = {
+            "wsp-scope", "wsp-autoresearch", "weightcode", "towerbridge",
+            "hypoloop", "weightloop", "weight-coding-recommenders",
+            "robot-foundation-model-targeted-repair",
+            "theta-weight-foundation-model", "weightbench", "webench", "openwsp",
+        }
+        markers = {
+            "direct": ("<!-- AUTO:START direct -->", "<!-- AUTO:END direct -->"),
+            "related": ("<!-- AUTO:START related -->", "<!-- AUTO:END related -->"),
+            "weight-centric": (
+                "<!-- AUTO:START foundation-models -->",
+                "<!-- AUTO:END foundation-models -->",
+            ),
+        }
+        across_languages = []
+        for filename, lang, last_heading in (
+            ("README.md", "en", "Which benchmarks should we use?"),
+            ("README_zh.md", "zh", "有哪些代表性评测基准？"),
+        ):
+            with self.subTest(filename=filename):
+                source = (ROOT / filename).read_text(encoding="utf-8")
+                start, rows, links = self._featured_items(source)
+                self.assertEqual(len(rows), 7)
+                self.assertEqual(rows[-1][0], last_heading)
+                self.assertNotIn("[AWE-bench]", start)
+                self.assertEqual(
+                    [name for name, _ in re.findall(
+                        r"\\[([^\\[\\]]+)\\]\\((https://arxiv.org/abs/[^)]+)\\)",
+                        rows[-1][1],
+                    )],
+                    ["WeightBench", "WEBench", "OpenWSP"],
+                )
+                # Each featured citation must map to exactly one canonical record
+                # which is actually rendered in the appropriate bibliography.
+                ids, urls = set(), []
+                for label, url in links:
+                    key = url.rstrip("/")
+                    self.assertIn(key, indexed, f"Unindexed Start Here citation: {label} {url}")
+                    entry = indexed[key]
+                    self.assertIn(entry["group"], markers, f"{label} has no bibliography section")
+                    ids.add(entry["id"])
+                    urls.append(url)
+                    begin, end = markers[entry["group"]]
+                    section = source.split(begin, 1)[1].split(end, 1)[0]
+                    self.assertIn(
+                        entry["render_" + lang], section,
+                        f"Missing bibliographic entry for {label} in {filename}",
+                    )
+                self.assertEqual(len(links), len(expected_ids))
+                self.assertSetEqual(ids, expected_ids)
+                across_languages.append(urls)
+        self.assertEqual(across_languages[0], across_languages[1],
+                         "English and Chinese featured citations are inconsistent")
+
+    def test_start_here_has_live_stars_only_for_verified_repos(self):
+        indexed = {e["url"].rstrip("/"): e for e in self.items}
         for filename in ("README.md", "README_zh.md"):
             with self.subTest(filename=filename):
-                text = (ROOT / filename).read_text(encoding="utf-8")
-                start = text.split('<a id="start-here"></a>', 1)[1].split(
-                    '<a id="research-papers"></a>', 1)[0]
-                self.assertEqual(start.count("![GitHub stars]"), len(github_repos))
-                for repo in github_repos:
-                    self.assertIn("https://img.shields.io/github/stars/" + repo + ".svg", start)
+                source = (ROOT / filename).read_text(encoding="utf-8")
+                start, _, links = self._featured_items(source)
+                expected = set()
+                for _, url in links:
+                    entry = indexed[url.rstrip("/")]
+                    expected.update(re.findall(
+                        r"\\[\\[code\\]\\]\\(https://github.com/([^)]+)\\)",
+                        entry["render_en"],
+                    ))
+                actual = re.findall(
+                    r"https://img\\.shields\\.io/github/stars/(.+?)\\.svg", start
+                )
+                self.assertEqual(len(actual), len(expected))
+                self.assertSetEqual(set(actual), expected)
+                for repo in expected:
                     self.assertIn("](https://github.com/" + repo + ")", start)
                 self.assertNotIn("img.shields.io/github/stars/TowerBridge", start)
 
@@ -112,7 +182,7 @@ class ResearchSiteTest(unittest.TestCase):
                 text = (ROOT / file).read_text(encoding="utf-8")
                 start = text.split('<a id="start-here"></a>', 1)[1].split(
                     '<a id="research-papers"></a>', 1)[0]
-                self.assertEqual(sum(line.startswith("| **") for line in start.splitlines()), 6)
+                self.assertEqual(sum(line.startswith("| **") for line in start.splitlines()), 7)
                 # Badge image URLs are long source text but visually render as tiny
                 # counters. Measure the readable content instead of raw Markdown.
                 visible_start = re.sub(r'\[!\[[^]]+\]\([^)]+\)\]\([^)]+\)', '', start)
