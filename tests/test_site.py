@@ -63,11 +63,11 @@ class ResearchSiteTest(unittest.TestCase):
     def _featured_items(source):
         start = source.split('<a id="start-here"></a>', 1)[1].split(
             '<a id="research-papers"></a>', 1)[0]
-        rows = re.findall(r"^\\| \\*\\*([^*]+)\\*\\* \\| (.+) \\|$", start, re.M)
+        rows = re.findall(r"^\| \*\*([^*]+)\*\* \| (.+) \|$", start, re.M)
         # Only title links, never the nested image/Stars or GitHub badge links.
         links = re.findall(
-            r"(?<!!)\\[([^\\[\\]]+)\\]\\((https://[^)\\s]+)\\)",
-            "\\n".join(cell for _, cell in rows),
+            r"(?<!!)\[([^\[\]]+)\]\((https://[^)\s]+)\)",
+            "\n".join(cell for _, cell in rows),
         )
         return start, rows, links
 
@@ -101,7 +101,7 @@ class ResearchSiteTest(unittest.TestCase):
                 self.assertNotIn("[AWE-bench]", start)
                 self.assertEqual(
                     [name for name, _ in re.findall(
-                        r"\\[([^\\[\\]]+)\\]\\((https://arxiv.org/abs/[^)]+)\\)",
+                        r"\[([^\[\]]+)\]\((https://arxiv.org/abs/[^)]+)\)",
                         rows[-1][1],
                     )],
                     ["WeightBench", "WEBench", "OpenWSP"],
@@ -138,11 +138,11 @@ class ResearchSiteTest(unittest.TestCase):
                 for _, url in links:
                     entry = indexed[url.rstrip("/")]
                     expected.update(re.findall(
-                        r"\\[\\[code\\]\\]\\(https://github.com/([^)]+)\\)",
+                        r"\[\[code\]\(https://github.com/([^)]+)\)\]",
                         entry["render_en"],
                     ))
                 actual = re.findall(
-                    r"https://img\\.shields\\.io/github/stars/(.+?)\\.svg", start
+                    r"https://img\.shields\.io/github/stars/(.+?)\.svg", start
                 )
                 self.assertEqual(len(actual), len(expected))
                 self.assertSetEqual(set(actual), expected)
