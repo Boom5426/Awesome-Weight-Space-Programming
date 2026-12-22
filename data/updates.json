@@ -2,6 +2,11 @@
   "version": 1,
   "updates": [
     {
+      "date": "2026-12-22",
+      "en": "Added 64 entries: 35 direct-WSP papers (including R^3, WISP, WSP versus GRPO, ModelRx, Weight-Space Model Pruning, a real-car driving study, safety and backdoor audits, and critical checks of the *Sparks* edits), 18 weight-centric papers and 11 related foundations such as LoRA, mode connectivity, LoRAcles, Looped Transformers and SEAL. 35 direct papers have full-text evidence records. StratEdit moved to its retitled v2, 19 entries gained their published venue, and the WeightCode links follow the repository's new name. See the [dated review](docs/literature-update-2026-12-22.md).",
+      "zh": "新增 64 条：直接 WSP 论文 35 篇（包括 R^3、WISP、WSP 与 GRPO 的对比、ModelRx、权重空间剪枝、真实车辆驾驶研究、安全与后门审计，以及对 *Sparks* 编辑的批判性复核），权重相关研究 18 篇，相关基础 11 篇（如 LoRA、模式连通性、LoRAcles、Looped Transformers 和 SEAL）。其中 35 篇直接 WSP 论文已依据全文整理实证记录。StratEdit 更新到改名后的 v2，19 条补上正式发表信息，WeightCode 链接改为仓库的新名称。详见[本轮整理](docs/literature-update-2026-12-22.md)。"
+    },
+    {
       "date": "2026-12-15",
       "en": "Added 17 entries: 15 direct-WSP studies (including continual VLA learning, deployed robot repair, autonomous driving, deterministic removal of weight programs, editor reliability and verification) one related VLM debiasing baseline, Theta, a weight-space foundation model (technical blog, not peer-reviewed). Includes the contributor-submitted MSP-Bench ([#26](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/26)) and three missed earlier papers (AWE-bench, Weights2Fix and Spec2Weights). Direct-WSP evidence extraction remains pending; Theta's first-party technical report and code were checked. See the [dated review](docs/literature-update-2026-12-15.md).",
       "zh": "新增 17 条：直接 WSP 15 篇（涵盖 VLA 持续学习、部署后机器人修复、自动驾驶、权重程序确定性卸载、编辑器可靠性与验证），相关 VLM 去偏基线 1 篇，以及权重空间基础模型 Theta（技术博客，未经同行评审）。另收录作者投稿的 MSP-Bench（[#26](https://github.com/Boom5426/Awesome-Weight-Space-Programming/pull/26)），并补录此前遗漏的 AWE-bench、Weights2Fix 和 Spec2Weights。直接 WSP 的详细实证整理待完成；Theta 已核对第一方技术报告和代码；详见[本轮整理](docs/literature-update-2026-12-15.md)。"

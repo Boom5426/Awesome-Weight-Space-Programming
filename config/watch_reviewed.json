@@ -126,6 +126,132 @@
       "reviewed_at": "2026-12-08",
       "decision": "deferred",
       "reason": "Posted on the day of the 8 December review; read in the next round."
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.17230",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "A threat model and taxonomy shown with three selected single-run cases on Qwen2.5-1.5B-Instruct, without a baseline or repeated runs; the authors state that spread between models is not demonstrated."
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.22004",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "New single-version preprint read at abstract level only; relevant to edits after weight rescaling, so reconsider after a full read."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.11177",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Extends Neural Thickets to merging and is marked as accepted at ICLR 2027; reconsider when the proceedings version is available."
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.31592",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Large weight-generation benchmark from this month, read at abstract level only; strongest candidate for the next generation-track update."
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.32552",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Overview from the same first author as ParaGen-Bench; review the two together."
+    },
+    {
+      "source": "arxiv",
+      "id": "2609.37731",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Parameter-decomposition preprint read at abstract level; the line is represented by the proposed APD entry."
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.00458",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Relevant critique of parameter decomposition seen by title and metadata only; needs a full read."
+    },
+    {
+      "source": "arxiv",
+      "id": "2609.32833",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Weight-generation preprint read at abstract level; should first be checked against memorization baselines."
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.10330",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "NeurIPS 2026 alignment method read at abstract level; the geometry track already has several re-basin entries."
+    },
+    {
+      "source": "arxiv",
+      "id": "2606.23607",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "NeurIPS 2026 poster that needs both endpoints to learn matching symmetries; its repository has only a README, so reconsider when code is released."
+    },
+    {
+      "source": "arxiv",
+      "id": "2609.35261",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Weight-reading preprint that overlaps LoRAcles and the catalogued weight readers; read at abstract level only."
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.30467",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Single-author preprint read at abstract level; independent confirmation is needed."
+    },
+    {
+      "source": "arxiv",
+      "id": "2607.19604",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Preprint read at abstract level; the hypernetwork line is already well covered."
+    },
+    {
+      "source": "arxiv",
+      "id": "2609.24504",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Preprint read at abstract level; reconsider with the 2026 merging-theory papers."
+    },
+    {
+      "source": "arxiv",
+      "id": "2607.02964",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "NeurIPS 2026 follow-up to the proposed weight-sparse transformer entry; the first paper covers the idea."
+    },
+    {
+      "source": "arxiv",
+      "id": "2506.20790",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Improved version of the proposed APD entry and named there; add separately only if the decomposition line is expanded."
+    },
+    {
+      "source": "arxiv",
+      "id": "2509.24372",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "ICML 2026 gradient-free optimizer over full LLM parameters; relevant as a baseline, but it is iterative training and Neural Thickets covers the comparison."
+    },
+    {
+      "source": "arxiv",
+      "id": "2506.13018",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Survey published in TMLR in 2026; belongs in resources rather than a weight-centric track."
     }
   ],
   "signals": [

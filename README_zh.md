@@ -35,7 +35,7 @@
 | 研究问题 | 精选工作 |
 | --- | --- |
 | **智能体能在权重空间做什么？** | [WSP-Scope](https://arxiv.org/abs/2611.09382) [![GitHub stars](https://img.shields.io/github/stars/WSP-Scope/WSP-Scope-Project.svg?style=flat-square&logo=github&label=Stars)](https://github.com/WSP-Scope/WSP-Scope-Project) · [iWSP](https://arxiv.org/abs/2611.18114) [![GitHub stars](https://img.shields.io/github/stars/csinva/weight-space-programming-autoresearch.svg?style=flat-square&logo=github&label=Stars)](https://github.com/csinva/weight-space-programming-autoresearch) |
-| **能否安装新能力并保持旧能力？** | [WeightCode](https://arxiv.org/abs/2611.25476) [![GitHub stars](https://img.shields.io/github/stars/Gen-Verse/WeightCode.svg?style=flat-square&logo=github&label=Stars)](https://github.com/Gen-Verse/WeightCode) |
+| **能否安装新能力并保持旧能力？** | [WeightCode](https://arxiv.org/abs/2611.25476) [![GitHub stars](https://img.shields.io/github/stars/Gen-Verse/Weight-Intelligence.svg?style=flat-square&logo=github&label=Stars)](https://github.com/Gen-Verse/Weight-Intelligence) |
 | **权重程序能否跨模型迁移？** | [TowerBridge](https://arxiv.org/abs/2611.31233) |
 | **实验反馈能否改进编辑？** | [HypoLoop](https://arxiv.org/abs/2611.23718) [![GitHub stars](https://img.shields.io/github/stars/limengran98/HypoLoop.svg?style=flat-square&logo=github&label=Stars)](https://github.com/limengran98/HypoLoop) · [WeightLoop](https://arxiv.org/abs/2611.07319) [![GitHub stars](https://img.shields.io/github/stars/limengran98/WeightLoop.svg?style=flat-square&logo=github&label=Stars)](https://github.com/limengran98/WeightLoop) |
 | **能否修复真实部署系统？** | [Weight Coding](https://arxiv.org/abs/2611.29613) · [机器人基础模型修复](https://arxiv.org/abs/2611.31715) |
@@ -50,12 +50,82 @@
 <!-- AUTO:START direct -->
 直接通过程序读取、构建或修改神经网络权重的研究，并标注方法与任务属性。
 
-**95 篇论文与手稿** · [2026（95）](#2026)
+**130 篇论文与手稿** · [2026（130）](#2026)
 
 **证据整理：** [WSP 证据矩阵](docs/wsp-evidence.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 95 篇
+### 🗓️ 2026 — 130 篇
+
+- **[R^3]** `[递归自编辑]` `[编辑器选择]` R^3 = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.35479)]
+
+- **[Thunderstorm Nowcasting WSP]** `[雷暴临近预报]` `[重校准基线]` Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.35333)]
+
+- **[WISP]** `[灵巧手操作]` `[从零编写策略]` WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.29333)]
+
+- **[Post-Cutoff Tabular WSP]** `[截止日后数据]` `[记忆性对照]` Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.26234)] [[代码](https://github.com/lusob/wsp-automl)] ![GitHub stars](https://img.shields.io/github/stars/lusob/wsp-automl.svg?logo=github&label=Stars)
+
+- **[WSP for Autonomous Driving]** `[闭环驾驶]` `[编辑迁移]` Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.19363)]
+
+- **[Extinguishing the Sparks]** `[反事实对照]` `[能力边界]` Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.07194)]
+
+- **[Cell2Sentence WSP]** `[单细胞模型]` `[简单基线对照]` Initial Controlled Studies of Weight Space Programming in Biological Foundation Models（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.02470)] [[代码](https://github.com/daanishaqureshi/weight-space-biology)] ![GitHub stars](https://img.shields.io/github/stars/daanishaqureshi/weight-space-biology.svg?logo=github&label=Stars)
+
+- **[WSP versus GRPO]** `[与 GRPO 对照]` `[格式修复]` Can Weight-Space Programming Replace GRPO for LLM Post-Training?（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.25872)]
+
+- **[CCF]** `[微调漂移]` `[从智能体到算法]` From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.31817)]
+
+- **[Beyond Loop Escape]** `[机制审计]` `[强制终止对照]` Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.19633)] [[代码](https://github.com/skethz/beyond-loop-escape)] ![GitHub stars](https://img.shields.io/github/stars/skethz/beyond-loop-escape.svg?logo=github&label=Stars)
+
+- **[When the Model Holds the Scalpel]** `[安全篡改]` `[权重锁定]` When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.35476)]
+
+- **[ModelRx]** `[发布门控]` `[静默神经元修复]` ModelRx: A Structured and Auditable Weight-Space Programming Framework for LLM Repair（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.32829)]
+
+- **[Weight-Space Model Pruning]** `[结构化剪枝]` `[封存测试]` Weight-Space Model Pruning（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.32566)]
+
+- **[ASPIRE (G-Schur)]** `[通道腾空复用]` `[条件规则]` ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.29914)] [[项目主页](https://nju3dv-humanoidgroup.github.io/ASPIRE/)]
+
+- **[Don't Train It, Write It]** `[新能力写入]` `[精确算术]` Don't Train It, Write It: An AI Agent Writes New Capabilities into Language Model Weights（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.28483)]
+
+- **[Hide and Restore Facts]** `[遗忘审计]` `[盲审智能体]` Coding Agents Can Hide and Restore Facts in Model Weights（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.15395)]
+
+- **[Altum]** `[循环 Transformer]` `[犹豫修复]` Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.38273)]
+
+- **[Keel]** `[视觉语言模型]` `[思考循环]` Keel: A Frontier Model Teaches a Vision-Language Model by Rewriting Its Weights（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.25257)]
+
+- **[Climate Emulator Weight Atlas]** `[气候模拟器]` `[权重图谱]` Language-model agents map and edit the weights of climate emulators（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.41428)]
+
+- **[Temporal Weight Surgery]** `[视频定位]` `[故障诊断]` Temporal Weight Surgery: Repairing Video Grounding with LLM Editors（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.33339)]
+
+- **[Weight-Page Reviewer]** `[后门审查]` `[权重差分]` Can an LLM Find a Backdoor by Reading a Model's Weights? Reviewing Finetuned Updates from a One-Page Summary of the Weight Change（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.35561)]
+
+- **[AstraForge]** `[多任务策略]` `[回合门控修复]` AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.21586)]
+
+- **[WSP for Activity Recognition]** `[可穿戴传感器]` `[成本核算]` Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.29121)] [[代码](https://github.com/IoTUniurb/weight_space_programming)] ![GitHub stars](https://img.shields.io/github/stars/IoTUniurb/weight_space_programming.svg?logo=github&label=Stars)
+
+- **[Open-Weight LLMs as Weight Programmers]** `[开放权重编辑器]` `[读写能力评测]` Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.27474)]
+
+- **[WSP Initialization for KANs]** `[Kolmogorov-Arnold 网络]` `[编写式初始化]` Initializing Kolmogorov-Arnold Networks by Weight-Space Programming（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.23884)]
+
+- **[ManiCycle]** `[机器人操作]` `[编辑或再训练]` ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.30834)] [[项目主页](https://manicycle.github.io/)]
+
+- **[wsp_toolkit]** `[智能体工具包]` `[WeightBench 评测]` Weight-Space Programming Needs a Standard Library（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.22773)] [[代码](https://github.com/Exorust/wsp-toolkit)] ![GitHub stars](https://img.shields.io/github/stars/Exorust/wsp-toolkit.svg?logo=github&label=Stars)
+
+- **[Programmed HAR Encoders]** `[可复用编码器]` `[标注稀缺]` Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.28354)]
+
+- **[WSRO]** `[多智能体博弈]` `[精确验证]` Weight-Space Response Oracles: Generalizing Program Equilibrium from Code to Neural Weights（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.26840)]
+
+- **[In-Place Estimator Surgery]** `[数据库查询优化]` `[闭式修复]` In-Place Weight-Space Surgery for Learned Cardinality Estimators Under Long-Tail Errors and Data Drift（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.19953)]
+
+- **[From Code to Weights]** `[算法编译]` `[云资源调度]` From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Resource Management（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.25465)] [[代码](https://github.com/MosesSymeonidis/from-code-to-weights)] ![GitHub stars](https://img.shields.io/github/stars/MosesSymeonidis/from-code-to-weights.svg?logo=github&label=Stars)
+
+- **[Symbolic Features from Weights]** `[符号特征还原]` `[科学模型]` LLMs can discover symbolic features by looking at the weights of trained neural networks（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.24624)]
+
+- **[C2 Rewiring Control]** `[读取对照]` `[捷径检验]` When Can a Rewiring Control Test LLM Weight Readers? C2 and an Eligibility Protocol（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.29120)]
+
+- **[LLM Inference as a Learning Rule]** `[LLM 作优化器]` `[仅标量损失]` LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.22787)] [[代码](https://github.com/dishierweidu/llm-inference-as-a-learning-rule)] ![GitHub stars](https://img.shields.io/github/stars/dishierweidu/llm-inference-as-a-learning-rule.svg?logo=github&label=Stars)
+
+- **[WorldEdit]** `[世界模型校验]` `[足式机器人]` WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.21440)]
 
 - **[MSP-Bench]** `[架构与权重编辑]` `[拒答]` MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.20369)] [[项目主页](https://dengzhe-hou.github.io/Model-Space-Programming/)] [[代码](https://github.com/dengzhe-hou/Model-Space-Programming)] ![GitHub stars](https://img.shields.io/github/stars/dengzhe-hou/Model-Space-Programming.svg?logo=github&label=Stars)
 
@@ -179,7 +249,7 @@
 
 - **[Self-Rewriting]** `[模型自修改]` `[持续改进]` Language Models Can Rewrite Their Own Weights（**arXiv 2026**）[[论文](https://arxiv.org/abs/2611.21885)] [[项目](https://www.jiajunfan.com/projects/self-rewriting/)]
 
-- **[WeightCode]** `[能力植入]` `[程序复用]` WeightCode: Installing New Capabilities into Neural Networks via Weight-Space Programming（**arXiv 2026**）[[论文](https://arxiv.org/abs/2611.25476)] [[代码](https://github.com/Gen-Verse/WeightCode)] ![GitHub stars](https://img.shields.io/github/stars/Gen-Verse/WeightCode.svg?logo=github&label=Stars)
+- **[WeightCode]** `[能力植入]` `[程序复用]` WeightCode: Installing New Capabilities into Neural Networks via Weight-Space Programming（**arXiv 2026**）[[论文](https://arxiv.org/abs/2611.25476)] [[代码](https://github.com/Gen-Verse/Weight-Intelligence)] ![GitHub stars](https://img.shields.io/github/stars/Gen-Verse/Weight-Intelligence.svg?logo=github&label=Stars)
 
 - **[WSP Beyond Transformers]** `[架构设计]` `[稀疏联想记忆]` Weight-Space Programming Doesn't Need Transformers（**arXiv 2026**）[[论文](https://arxiv.org/abs/2611.22055)] [[代码](https://github.com/effl-lab/Weight-Space-Programming)] ![GitHub stars](https://img.shields.io/github/stars/effl-lab/Weight-Space-Programming.svg?logo=github&label=Stars)
 
@@ -303,7 +373,7 @@
 
 未来的权重编程不必只从模型编辑论文中寻找灵感。新增的 **[权重相关研究](docs/weight-centric-research_zh.md)** 系列把权重作为可理解、可表征、可生成、可组合和可保护的对象。这些论文提供**方法启发与比较基线**，不等于直接 WSP。
 
-**现收录 79 篇，分成六条研究线：**
+**现收录 97 篇，分成六条研究线：**
 
 | 研究线 | 关键问题 |
 | --- | --- |
@@ -326,9 +396,17 @@
 
 学习型编译器、超网络和适配器生成器，以及将程序直接编译为网络参数的方法。
 
+- **[Looped Transformers]** `[构造权重]` `[可编程计算机]` Looped Transformers as Programmable Computers（**ICML 2023**）[[论文](https://arxiv.org/abs/2301.13196)]
+
+- **[Transformer VM]** `[程序编译]` `[WebAssembly]` Can LLMs be computers?（**Percepta 技术博客 2026**）[[论文](https://www.percepta.ai/blog/can-llms-be-computers)] [[项目主页](https://www.percepta.ai/blog/constructing-llm-computer)] [[代码](https://github.com/Percepta-Core/transformer-vm)] ![GitHub stars](https://img.shields.io/github/stars/Percepta-Core/transformer-vm.svg?logo=github&label=Stars)
+
+- **[A CPU Inside an LLM]** `[电路编译器]` `[精确算术]` A CPU Inside an LLM: Zero-Gradient Compilation of Exact Circuits into Pretrained Weights（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.26450)] · 五阶段编译器把 4 至 8 位加、减、乘法的闭式电路写入 Granite 4.2 3B 和 Qwen 3.5 4B，不用梯度，也不用样例。六位数运算准确率达 99.17% 和 100%，而用 1.28 万样本训练的 LoRA 为 42.2% 和 61.7%。方法会加宽模型，且不由语言模型编辑；其中一种输出格式曾使 60 道 GSM8K 题的准确率从 68.3% 降至 36.7%，改用新格式后恢复。
+
+- **[Decompiling Transformers to RASP]** `[反编译]` `[RASP]` Discovering Interpretable Algorithms by Decompiling Transformers to RASP（**ICML 2026**）[[论文](https://arxiv.org/abs/2602.08857)] [[代码](https://github.com/lacoco-lab/decompiling_transformers)] ![GitHub stars](https://img.shields.io/github/stars/lacoco-lab/decompiling_transformers.svg?logo=github&label=Stars)
+
 - **[CLAM]** `[参数记忆]` `[循环超网络]` Instant Weight-Space Consolidation for Long-Term Memory in LLMs（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.20759)] — 训练循环超网络，将会话激活编译为持续携带的 LoRA 记忆，并结合情景缓冲区；部署时无梯度，但生成器须针对基础模型训练。
 
-- **[Adapters as Data]** `[LoRA]` `[权重表征]` Adapters as Data: The Latent Space of LoRAs（**arXiv 2026**）[[论文](https://arxiv.org/abs/2611.07775)]
+- **[Adapters as Data]** `[LoRA]` `[权重表征]` Adapters as Data: The Latent Space of LoRAs（**NeurIPS 2026 研讨会**）[[论文](https://arxiv.org/abs/2611.07775)]
 
 - **[SkillSmith]** `[参数化技能合成]` `[前缀微调]` SkillSmith: Learning to Compose Parametric Skills and Textual Knowledge（**arXiv 2026**）[[论文](https://arxiv.org/abs/2607.27497)]
 
@@ -358,9 +436,17 @@
 
 研究知识与行为修改、参数增量复用、对称性以及网络权重表征。
 
+- **[Handcrafted Backdoors]** `[手工权重编辑]` `[安全]` Handcrafted Backdoors in Deep Neural Networks（**NeurIPS 2022（Oral）**）[[论文](https://arxiv.org/abs/2106.04690)]
+
+- **[Localization vs. Editing]** `[因果追踪]` `[编辑定位]` Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models（**NeurIPS 2023（Spotlight）**）[[论文](https://arxiv.org/abs/2301.04213)] [[代码](https://github.com/google/belief-localization)] ![GitHub stars](https://img.shields.io/github/stars/google/belief-localization.svg?logo=github&label=Stars)
+
+- **[Lazarus]** `[供应链安全]` `[休眠神经元]` Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.15118)] · 研究表明，只需编辑末层不到十个休眠神经元，就能在 8B 至 31B 的智能体模型中植入触发式行为；权重以闭式方法设定，也可再用梯度细化。作者称核心思路由 Claude Code 自主发现。其检测器能检出 91.4% 的被编辑测试模型，误报率 9.7%，但只针对这一类编辑，且攻击是在已录制的上下文中评估，并非实际运行。
+
+- **[Reverse-Engineering Model Editing]** `[编辑反推]` `[隐私]` Reverse-Engineering Model Editing on Language Models（**ICML 2026**）[[论文](https://arxiv.org/abs/2602.10134)] [[代码](https://github.com/reanatom/EditingAttack)] ![GitHub stars](https://img.shields.io/github/stars/reanatom/EditingAttack.svg?logo=github&label=Stars)
+
 - **[WeFix]** `[视觉语言模型去偏]` `[闭式编辑]` What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.18990)]
 
-- **[StratEdit]** `[Fisher 静态编辑]` `[过度思考修复]` StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.04220)] · 沿与长度耦合的 Fisher 方向做一次无需答案的更新，分别修改 Qwen3-8B 和 Qwen3.5-35B-A3B 0.28% 与 0.24% 的权重，使盲测 MATH 思考长度缩短 57%，准确率由 92.6% 变为 92.3%（8B），由 83.3% 升至 93.3%（35B，主要来自 16k 上限截断减少）。8B 的 WikiText-2 困惑度上升 16.1%，第 60 步的长度惩罚 RL 检查点更短，准确率为 92.7%。方法依赖梯度且不使用语言模型，属于循环与长度修复的基线，不归作免梯度 WSP。
+- **[StratEdit]** `[Fisher 静态编辑]` `[过度思考修复]` StratEdit: Curbing Overthinking Across 8B-550B LLMs via <0.3% Static Weight Edits Without RL（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.04220)] · 沿与长度耦合的 Fisher 方向做一次无需答案的静态更新，在 8B、35B、284B 和 550B 四个规模上改动不到 0.3% 的主干权重（由 0.281% 降至 0.030%）。在 550B 模型的九个基准上，平均输出缩短 21.15%，准确率提高 2.17 个百分点，同一权重增量可直接用于后续检查点。方法依赖梯度且不使用语言模型，属于循环与长度修复的基线，不归作免梯度 WSP。
 
 - **[Generator-Gap Repair]** `[Fisher 方向引导]` `[喷注标记]` Bridging the generator gap: weight-space repair of neural networks for jet tagging with Fisher steering（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.00181)] · 以 Fisher scouting 选出对 Herwig/Pythia 切换最敏感的两层，再在带标签的目标喷注上用 L-BFGS 拟合 K 个 Fisher 方向系数和两个 logit 重标定系数。使用 10,000 个喷注时，五个方向可恢复 ParticleNet 在 70% 夸克效率下胶子拒绝因子差距的 0.39（Herwig→Pythia）和 0.50（Pythia→Herwig），全网络微调为 0.55 和 0.65。层筛选另用 100,000 个带标签喷注；方法依赖梯度且不使用语言模型，属于修复基线，不归作免梯度 WSP。
 
@@ -392,7 +478,7 @@
 
 - **[Refusal Direction]** `[权重正交化]` `[行为编辑]` Refusal in Language Models Is Mediated by a Single Direction（**NeurIPS 2024**）[[论文](https://arxiv.org/abs/2406.11717)] [[代码](https://github.com/andyrdt/refusal_direction)] ![GitHub stars](https://img.shields.io/github/stars/andyrdt/refusal_direction.svg?logo=github&label=Stars)
 
-- **[WISE]** `[终身编辑]` `[知识记忆]` WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models（**arXiv 2024**）[[论文](https://arxiv.org/abs/2405.14768)] [[代码](https://github.com/zjunlp/EasyEdit)] ![GitHub stars](https://img.shields.io/github/stars/zjunlp/EasyEdit.svg?logo=github&label=Stars)
+- **[WISE]** `[终身编辑]` `[知识记忆]` WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models（**NeurIPS 2024**）[[论文](https://arxiv.org/abs/2405.14768)] [[代码](https://github.com/zjunlp/EasyEdit)] ![GitHub stars](https://img.shields.io/github/stars/zjunlp/EasyEdit.svg?logo=github&label=Stars)
 
 - **[Deep Weight Space Alignment]** `[权重对齐]` `[等变网络]` Equivariant Deep Weight Space Alignment（**ICML 2024**）[[论文](https://arxiv.org/abs/2310.13397)] [[代码](https://github.com/AvivNavon/deep-align)] ![GitHub stars](https://img.shields.io/github/stars/AvivNavon/deep-align.svg?logo=github&label=Stars)
 
@@ -418,6 +504,10 @@
 
 关注动态参数状态和自修改机制，区分在线临时记忆与持久能力安装。
 
+- **[FWEM]** `[神经记忆]` `[长上下文]` Fast Weight External Memory（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.27029)] [[代码](https://github.com/sdkyuanpanda/FWEM)] ![GitHub stars](https://img.shields.io/github/stars/sdkyuanpanda/FWEM.svg?logo=github&label=Stars) · 经训练的写入头让 Qwen3.5-4B 仅凭前向计算，把移出上下文的文本写入 5240 万参数的外部 MLP，再经门控读回。上下文达 100 万 token 时显存仍为 12.4 GB，在 6 万 token 病历上优于无文档对照，但在短文档上与无文档时相近。写入、读取和门控模块需约 521 GPU 小时的梯度训练。
+
+- **[SEAL]** `[自我编辑]` `[强化学习]` Self-Adapting Language Models（**NeurIPS 2025**）[[论文](https://arxiv.org/abs/2506.10943)] [[项目主页](https://jyopari.github.io/posts/seal)] [[代码](https://github.com/Continual-Intelligence/SEAL)] ![GitHub stars](https://img.shields.io/github/stars/Continual-Intelligence/SEAL.svg?logo=github&label=Stars)
+
 - **[BaseRSI]** `[外部流程内化]` `[闭式回归]` BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.24578)] [[代码](https://github.com/beita6969/BaseRSI)] ![GitHub stars](https://img.shields.io/github/stars/beita6969/BaseRSI.svg?logo=github&label=Stars) — ReGap/ReKey 通过回归及实测编辑强度，将激活差异写入选定神经元；应区分既定拟合规则与智能体自由构造编辑程序。
 
 - **[AutoHebb]** `[赫布可塑性]` `[元学习]` AutoHebb: Self-Modifying Neural Networks that Zero-Shot Infer and Continually Learn（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2610.40757)] — 用元学习得到的固定权重控制局部赫布可塑性以实现在线学习；属于自修改基础机制，并非语言模型编写持久编辑程序。
@@ -428,11 +518,11 @@
 
 - **[Using Fast Weights to Attend to the Recent Past]** `[历史基础]` Using Fast Weights to Attend to the Recent Past（**预印本 2016**）[[论文](https://arxiv.org/abs/1610.06258)] — 将快速权重用作短期联想记忆，不等同于持久能力安装。
 
-- **[Linear Transformers Are Secretly Fast Weight Programmers]** `[历史基础]` Linear Transformers Are Secretly Fast Weight Programmers（**预印本 2021**）[[论文](https://arxiv.org/abs/2102.11174)] — 揭示线性注意力与快速权重编程的形式关系。
+- **[Linear Transformers Are Secretly Fast Weight Programmers]** `[历史基础]` Linear Transformers Are Secretly Fast Weight Programmers（**ICML 2021**）[[论文](https://arxiv.org/abs/2102.11174)] — 揭示线性注意力与快速权重编程的形式关系。
 
-- **[A Modern Self-Referential Weight Matrix That Learns to Modify Itself]** `[历史基础]` A Modern Self-Referential Weight Matrix That Learns to Modify Itself（**预印本 2022**）[[论文](https://arxiv.org/abs/2202.05780)] — 探索运行时能修改自身参数状态的网络结构。
+- **[A Modern Self-Referential Weight Matrix That Learns to Modify Itself]** `[历史基础]` A Modern Self-Referential Weight Matrix That Learns to Modify Itself（**ICML 2022**）[[论文](https://arxiv.org/abs/2202.05780)] — 探索运行时能修改自身参数状态的网络结构。
 
-- **[Learning to (Learn at Test Time): RNNs with Expressive Hidden States]** `[历史基础]` Learning to (Learn at Test Time): RNNs with Expressive Hidden States（**预印本 2024**）[[论文](https://arxiv.org/abs/2407.04620)] — 把网络组件当作测试时动态更新的状态；应与持久编辑区分。
+- **[Learning to (Learn at Test Time): RNNs with Expressive Hidden States]** `[历史基础]` Learning to (Learn at Test Time): RNNs with Expressive Hidden States（**ICML 2025，Spotlight**）[[论文](https://arxiv.org/abs/2407.04620)] — 把网络组件当作测试时动态更新的状态；应与持久编辑区分。
 
 ### 早期程序到权重编译与规则植入
 
@@ -448,9 +538,11 @@
 
 借鉴机器人与可解释性研究，支持程序跨模型复用和能力变化追踪。
 
-- **[Learning to Interpret Weight Differences in Language Models]** `[历史基础]` Learning to Interpret Weight Differences in Language Models（**预印本 2025**）[[论文](https://arxiv.org/abs/2510.05092)] — 训练 Diff Interpretation Tuning 描述微调产生的权重变化，不是直接 WSP。
+- **[Optics as Code]** `[光学硬件]` `[编码智能体]` In Situ Training of Optical Neural Networks by Coding Agents（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2611.23875)] [[项目主页](https://ioguz.github.io/optics-as-code/)] · Claude Code 仅凭相机图像调节真实光学网络的相位掩模，不使用梯度，也不依赖标定模型。在三类 MNIST 数字上，仅有任务描述时准确率为 91.1%，加入先前会话的笔记后为 96.8%；免梯度基线约为 52%，经标定模型反向传播为 96.3%。它编程的是物理掩模而非数字权重，且只在一台小型装置上验证。
 
-- **[Domain Arithmetic: One-Shot VLA Adaptation under Environmental Shifts]** `[历史基础]` Domain Arithmetic: One-Shot VLA Adaptation under Environmental Shifts（**预印本 2026**）[[论文](https://arxiv.org/abs/2607.00666)] — 利用带子空间对齐的权重向量算术实现 VLA 领域适应。
+- **[Learning to Interpret Weight Differences in Language Models]** `[历史基础]` Learning to Interpret Weight Differences in Language Models（**ICLR 2026**）[[论文](https://arxiv.org/abs/2510.05092)] — 训练 Diff Interpretation Tuning 描述微调产生的权重变化，不是直接 WSP。
+
+- **[Domain Arithmetic: One-Shot VLA Adaptation under Environmental Shifts]** `[历史基础]` Domain Arithmetic: One-Shot VLA Adaptation under Environmental Shifts（**ECCV 2026**）[[论文](https://arxiv.org/abs/2607.00666)] — 利用带子空间对齐的权重向量算术实现 VLA 领域适应。
 
 - **[Robotic Policy Adaptation via Weight-Space Meta-Learning]** `[历史基础]` Robotic Policy Adaptation via Weight-Space Meta-Learning（**预印本 2026**）[[论文](https://arxiv.org/abs/2606.07217)] — 学习型元网络为机器人策略生成适应性权重。
 <!-- AUTO:END related -->
@@ -459,7 +551,7 @@
 ## 🧰 资源与工具
 
 <!-- AUTO:START resources -->
-- **[WeightCode]** 可执行程序、复现脚本和一个智能体技能（agent skill）。[[代码](https://github.com/Gen-Verse/WeightCode)] ![GitHub stars](https://img.shields.io/github/stars/Gen-Verse/WeightCode.svg?logo=github&label=Stars)
+- **[WeightCode]** 可执行程序、复现脚本和一个智能体技能（agent skill）。[[代码](https://github.com/Gen-Verse/Weight-Intelligence)] ![GitHub stars](https://img.shields.io/github/stars/Gen-Verse/Weight-Intelligence.svg?logo=github&label=Stars)
 
 - **[Weights-Only Replication]** 对 MIT WSP 部分权重读取实验的独立复现，包含缩减上下文的对照实验。[[代码](https://github.com/jhpark94/weights-only-replication)] ![GitHub stars](https://img.shields.io/github/stars/jhpark94/weights-only-replication.svg?logo=github&label=Stars)
 

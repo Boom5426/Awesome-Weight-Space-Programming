@@ -4,7 +4,7 @@
 
 **收录标准：** 能够为权重读取或写入、跨模型计算迁移、多次更新的组合、旧能力保留等问题提供具体、可验证的思路。没有明确关联的一般微调、压缩与优化工作不纳入。下文的“潜在启发”是研究假设，不是已得到验证的 WSP 结论。
 
-**当前收录：** 79 篇论文，6 条研究线。在原有 21 篇基础上进行多关键词系统补充，仅保留能提出可检验权重编程启发的文献。已在[主仓库相关工作](../README_zh.md#related-research)收录的论文不在此重复列出。
+**当前收录：** 97 篇论文，6 条研究线。在原有 21 篇基础上进行多关键词系统补充，仅保留能提出可检验权重编程启发的文献。已在[主仓库相关工作](../README_zh.md#related-research)收录的论文不在此重复列出。
 
 ## 阅读路线
 
@@ -23,19 +23,23 @@
 
 *什么时候直接比较参数会产生误导？不同检查点何时可以安全组合？*
 
+- **[Neural Thickets: Diverse Task Experts Are Dense Around Pretrained Weights](https://arxiv.org/abs/2603.12228)**（ICML 2026（Spotlight））。**核心思路：**表明随着模型增大，预训练权重附近能提升特定任务的高斯扰动愈发密集；采样、筛选并集成这些扰动（RandOpt）在相同训练算力下可与 PPO、GRPO 和进化策略相当。 **对未来权重编程的启发：**可将等范数随机扰动加 Top-K 筛选作为大模型所写编辑的对照；该现象在小模型中较弱，且集成在未蒸馏时会成倍增加推理开销。 [[项目主页](https://thickets.mit.edu)] [[代码](https://github.com/sunrainyg/RandOpt)] ![GitHub stars](https://img.shields.io/github/stars/sunrainyg/RandOpt.svg?logo=github&label=Stars)
+
+- **[Loss Surfaces, Mode Connectivity, and Fast Ensembling of DNNs](https://arxiv.org/abs/1802.10026)**（NeurIPS 2018）。**核心思路：**在直线路径损失很高的独立训练最优解之间，找到仅含一个折点的折线等简单低损失曲线。 **对未来权重编程的启发：**提示在直接插值失败时检验弯曲或多步的编辑路径；路径存在本身并不说明其上每一点都保留所需功能。 [[代码](https://github.com/timgaripov/dnn-mode-connectivity)] ![GitHub stars](https://img.shields.io/github/stars/timgaripov/dnn-mode-connectivity.svg?logo=github&label=Stars)
+
 - **[Linear Mode Connectivity and the Lottery Ticket Hypothesis](https://arxiv.org/abs/1912.05671)**（ICML 2020）。**核心思路：**研究 SGD 解的稳定性及线性连通区域。 **对未来权重编程的启发：**判断编辑是否依赖当前网络所在的解空间区域与稳定性。
 
-- **[The Role of Permutation Invariance in Linear Mode Connectivity of Neural Networks](https://arxiv.org/abs/2110.06296)**（2021 preprint）。**核心思路：**研究神经元置换对两个训练解之间连通性的影响。 **对未来权重编程的启发：**跨网络读取和复用权重程序时，不能把原始坐标当作稳定语义。
+- **[The Role of Permutation Invariance in Linear Mode Connectivity of Neural Networks](https://arxiv.org/abs/2110.06296)**（ICLR 2022）。**核心思路：**研究神经元置换对两个训练解之间连通性的影响。 **对未来权重编程的启发：**跨网络读取和复用权重程序时，不能把原始坐标当作稳定语义。
 
 - **[Interpreting the Weight Space of Customized Diffusion Models](https://papers.nips.cc/paper_files/paper/2024/hash/f85364507054c257959c2011c28bfc0d-Abstract-Conference.html)**（NeurIPS 2024）。**核心思路：**在定制扩散模型的权重子空间中发现可解释的语义方向。 **对未来权重编程的启发：**探索能力变化能否表示为可理解、可复用的权重方向。
 
 - **[Weight-space symmetry in deep networks gives rise to permutation saddles, connected by equal-loss valleys across the loss landscape](https://arxiv.org/abs/1907.02911)**（2019）。**核心思路：**神经元置换产生等价极小值与对称相关的鞍点。 **对未来权重编程的启发：**跨模型程序应针对计算等价关系，而不是固定神经元编号。
 
-- **[Improved Generalization of Weight Space Networks via Augmentations](https://arxiv.org/abs/2402.04081)**（2024）。**核心思路：**利用权重空间数据增强与 MixUp 改善模型对模型的学习泛化。 **对未来权重编程的启发：**权重读取器应经过对称变化和检查点分布偏移测试。
+- **[Improved Generalization of Weight Space Networks via Augmentations](https://arxiv.org/abs/2402.04081)**（ICML 2024）。**核心思路：**利用权重空间数据增强与 MixUp 改善模型对模型的学习泛化。 **对未来权重编程的启发：**权重读取器应经过对称变化和检查点分布偏移测试。
 
 - **[Understanding Mode Connectivity via Parameter Space Symmetry](https://arxiv.org/abs/2505.23681)**（ICML 2025）。**核心思路：**用连续参数对称性分析低损失解之间的连通性。 **对未来权重编程的启发：**检查权重更新是否偏离宿主网络的稳定功能区域。
 
-- **[Generalized Linear Mode Connectivity for Transformers](https://arxiv.org/abs/2506.22712)**（2025）。**核心思路：**研究 Transformer 检查点更一般的对齐及线性连通条件。 **对未来权重编程的启发：**跨 Transformer 复用权重程序前应考虑结构与对齐。
+- **[Generalized Linear Mode Connectivity for Transformers](https://arxiv.org/abs/2506.22712)**（NeurIPS 2025，Oral）。**核心思路：**研究 Transformer 检查点更一般的对齐及线性连通条件。 **对未来权重编程的启发：**跨 Transformer 复用权重程序前应考虑结构与对齐。
 
 - **[Beyond the Permutation Symmetry of Transformers: The Role of Rotation for Model Fusion](https://arxiv.org/abs/2502.00264)**（ICML 2025）。**核心思路：**指出 Transformer 的模型融合还涉及置换之外的旋转对称性。 **对未来权重编程的启发：**跨模型编辑可能需要对基变换保持一致。
 
@@ -49,6 +53,12 @@
 ## 权重作为数据：读取与表征
 
 *不运行原任务，仅靠参数能读出模型的哪些性质？*
+
+- **[LoRAcles: Self-Supervised Weight-Space Interpretability at Scale](https://neurips.cc/virtual/2026/poster/154334)**（NeurIPS 2026（Oral））。**核心思路：**训练语言模型以 LoRA 权重为输入并用自然语言回答相关问题，监督信号来自在少量预训练文档上拟合的 LoRA；摘要报告其在 Qwen-3-14B 与 Llama-3.3-70B 上取得 AuditBench 最优结果。 **对未来权重编程的启发：**可检验能否用训练得到的权重读取器独立核查大模型写出的编辑；作者指出其会产生幻觉且只能读出最显著的变化，因此结论仍需行为层面的确认。
+
+- **[Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors](https://arxiv.org/abs/2612.28778)**（arXiv 预印本 2026）。**核心思路：**通过实际运行适配器审计一种 LoRA 谱后门检测器：400 个投毒适配器中仅 60 个能稳定触发，其中 24 个被检出；用防御方同样的数据混合训练的后门则全部漏检。 **对未来权重编程的启发：**在用权重读数指导或审计编辑之前，应先确认它预测的是模型行为而非训练配方；该研究只检验了一种检测器。
+
+- **[Bilinear MLPs enable weight-based mechanistic interpretability](https://arxiv.org/abs/2410.08417)**（ICLR 2025（Spotlight））。**核心思路：**用双线性层替代 MLP，使其计算可写成三阶张量，从而仅对权重做特征分解即可得到可解释的低秩特征和小型电路，无需输入数据。 **对未来权重编程的启发：**可检验从权重中读出的特征向量能否作为编辑方向；该精确分析依赖双线性层，不能直接用于常见的门控 MLP。 [[代码](https://github.com/tdooms/bilinear-decomposition)] ![GitHub stars](https://img.shields.io/github/stars/tdooms/bilinear-decomposition.svg?logo=github&label=Stars)
 
 - **[The Reference Matters: Displacement Probing for Weight-Space Learning](https://arxiv.org/abs/2611.33998)**（arXiv 预印本 2026）。**核心思路：**读取相对于共享或学习参考点的权重位移，并结合 Gram 响应，避免只分析原始权重。 **对未来权重编程的启发：**检验参考感知摘要能否改善编辑定位；Model Tree 上的结果不代表对任意宿主的理解。 [[代码](https://github.com/hoonki2002/DSProbe)] ![GitHub stars](https://img.shields.io/github/stars/hoonki2002/DSProbe.svg?logo=github&label=Stars)
 
@@ -70,7 +80,7 @@
 
 - **[Towards Scalable and Versatile Weight Space Learning](https://arxiv.org/abs/2406.09997)**（ICML 2024）。**核心思路：**研究如何更高效地从较大规模模型权重中学习表征。 **对未来权重编程的启发：**检验压缩权重特征能否支持编辑位置选择。
 
-- **[Deep Linear Probe Generators for Weight Space Learning](https://arxiv.org/abs/2410.10811)**（2024）。**核心思路：**通过探针生成器提取网络权重信息。 **对未来权重编程的启发：**为大模型权重读取提供比完整张量扫描更轻量的途径。
+- **[Deep Linear Probe Generators for Weight Space Learning](https://arxiv.org/abs/2410.10811)**（ICLR 2025）。**核心思路：**通过探针生成器提取网络权重信息。 **对未来权重编程的启发：**为大模型权重读取提供比完整张量扫描更轻量的途径。
 
 - **[Learning on Model Weights using Tree Experts](https://arxiv.org/abs/2410.13569)**（CVPR 2025）。**核心思路：**利用树专家结构学习网络权重的特征。 **对未来权重编程的启发：**启发分层读取与编辑位点路由。
 
@@ -89,13 +99,19 @@
 
 *能否把网络作为可生成的对象，而不是每个任务都重新优化？*
 
+- **[Generative Modeling of Weights: Generalization or Memorization?](https://arxiv.org/abs/2506.07998)**（CVPR 2026）。**核心思路：**审计 Hyper-Representations、G.pt、HyperDiffusion 与 p-diff，发现其生成结果多为训练检查点的复制或简单插值，且不优于加噪或集成基线。 **对未来权重编程的启发：**在宣称生成权重具有新颖性之前，应报告与最近检查点的距离，并对比加噪和平均基线；该审计仅覆盖四种较早的小网络方法。 [[项目主页](https://boyazeng.github.io/weight_memorization)] [[代码](https://github.com/boyazeng/weight_memorization)] ![GitHub stars](https://img.shields.io/github/stars/boyazeng/weight_memorization.svg?logo=github&label=Stars)
+
+- **[What Does the Latent Space of a Weight-Space Foundation Model Support?](https://arxiv.org/abs/2612.32780)**（arXiv 预印本 2026）。**核心思路：**在小型视觉和语言模型上检验 Theta 的公开检查点，并为每种潜空间操作设置原始权重上的同类对照：重建、近亲模型插值和潜空间训练有效，但合并、采样和指纹识别并无优势。 **对未来权重编程的启发：**为每种学习型权重空间方法设置匹配的原始权重对照；这些结果来自至多 2100 万参数的模型，未必适用于大语言模型。
+
+- **[Weight-Space In-Context Reinforcement Learning](https://arxiv.org/abs/2612.24990)**（arXiv 预印本 2026）。**核心思路：**用离线动作轨迹训练编码器与权重生成器，把交互历史转成 5.7K 参数的独立策略，两次刷新之间无需再调用序列模型；在三组连续控制任务上优于逐步输出动作的序列模型。 **对未来权重编程的启发：**可作为智能体编写策略的训练型基线，并提示应报告策略写入后能有效多久：平稳任务一次更新即可，稀疏奖励探索则需频繁刷新。
+
 - **[Theta: A Foundation Model of Neural Networks](https://weightspacelabs.ai/theta/)**（Weight Space Labs 技术博客，2026-12-08；未经同行评审）[[代码](https://github.com/weightspacelabs/theta)] ![GitHub stars](https://img.shields.io/github/stars/weightspacelabs/theta.svg?logo=github&label=Stars) [[模型](https://huggingface.co/weightspacelabs/theta-3B)]。**核心思路：**Theta 是以 5 万个模型权重训练的条件变分权重自编码器（200M/1B/3B），将每 256 个权重编码成 128 维潜变量，用于模型表征、重建、细化及基于梯度的任务优化。 **对未来权重编程的启发：**以功能保持、未见架构及总计算量匹配对照，比较学习型权重先验与智能体编写的编辑程序；尚不能据此认定文本条件生成新能力已经解决。
 
 - **[Towards Autoregressive Neural Network Parameter Generation](https://arxiv.org/abs/2611.25538)**（TMLR 2026）。**核心思路：**IGPG 训练权重 VQ-VAE 分词器和条件自回归生成器；部分留出结果衡量后续适应后的初始化收益。 **对未来权重编程的启发：**比较离散权重先验与智能体程序，并分别报告生成后的零样本性能及后续训练收益。
 
 - **[CrossGMN: Graph Metanetworks for Cross-Architecture Weight-Space Transformations](https://arxiv.org/abs/2610.01649)**（arXiv 预印本 2026）。**核心思路：**图元网络共同读取训练后的源权重和目标初始化，在蒸馏前生成压缩模型初始化。 **对未来权重编程的启发：**评估跨架构权重程序时，分别衡量源不变性、目标等变性及后续蒸馏过程。
 
-- **[HyperDiffusion: Generating Implicit Neural Fields with Weight-Space Diffusion](https://arxiv.org/abs/2303.17015)**（2023 preprint）。**核心思路：**在隐式神经场的 MLP 权重空间训练扩散生成模型。 **对未来权重编程的启发：**可以考虑用生成先验约束编辑，使修改更可能落在有效的功能区域。
+- **[HyperDiffusion: Generating Implicit Neural Fields with Weight-Space Diffusion](https://arxiv.org/abs/2303.17015)**（ICCV 2023）。**核心思路：**在隐式神经场的 MLP 权重空间训练扩散生成模型。 **对未来权重编程的启发：**可以考虑用生成先验约束编辑，使修改更可能落在有效的功能区域。
 
 - **[Neural Network Diffusion](https://arxiv.org/abs/2402.13144)**（2024 preprint）。**核心思路：**用潜在扩散模型合成性能较好的参数子集。 **对未来权重编程的启发：**启发基于参数先验生成或修复局部权重块。
 
@@ -109,11 +125,11 @@
 
 - **[Instruction-Guided Autoregressive Neural Network Parameter Generation](https://arxiv.org/abs/2504.02012)**（2025）。**核心思路：**受指令条件控制，自回归生成神经网络参数。 **对未来权重编程的启发：**可比较直接生成参数与生成可复用程序的差异。
 
-- **[Drag-and-Drop LLMs: Zero-Shot Prompt-to-Weights](https://arxiv.org/abs/2506.16406)**（2025）。**核心思路：**探索文本提示条件下的零样本参数生成。 **对未来权重编程的启发：**与将语言知识转换为持久参数变化的目标直接相关。
+- **[Drag-and-Drop LLMs: Zero-Shot Prompt-to-Weights](https://arxiv.org/abs/2506.16406)**（NeurIPS 2025）。**核心思路：**探索文本提示条件下的零样本参数生成。 **对未来权重编程的启发：**与将语言知识转换为持久参数变化的目标直接相关。
 
 - **[Recurrent Diffusion for Large-Scale Parameter Generation](https://arxiv.org/abs/2501.11587)**（NeurIPS 2025）。**核心思路：**以循环扩散和参数分块扩展权重生成规模。 **对未来权重编程的启发：**启发对大模型进行分块、结构化的编辑或修复。
 
-- **[Text2Weight: Bridging Natural Language and Neural Network Weight Spaces](https://arxiv.org/abs/2508.13633)**（2025）。**核心思路：**根据自然语言任务描述生成任务相关权重。 **对未来权重编程的启发：**适合作为文本到权重程序的泛化对照。
+- **[Text2Weight: Bridging Natural Language and Neural Network Weight Spaces](https://arxiv.org/abs/2508.13633)**（ACM MM 2025）。**核心思路：**根据自然语言任务描述生成任务相关权重。 **对未来权重编程的启发：**适合作为文本到权重程序的泛化对照。
 
 - **[Diffusion-based Neural Network Weights Generation](https://proceedings.iclr.cc/paper_files/paper/2025/hash/f74d79573d71078848973009d0e99bdb-Abstract-Conference.html)**（ICLR 2025）。**核心思路：**利用任务、数据与架构条件生成网络参数。 **对未来权重编程的启发：**有助于界定训练式多条件生成器与权重程序的能力边界。
 
@@ -126,11 +142,21 @@
 
 *多个参数变化如何组合，才能避免破坏已有能力？*
 
+- **[Steering Language Models with Weight Arithmetic](https://arxiv.org/abs/2511.05408)**（ICLR 2026）。**核心思路：**将诱导相反行为的两个小规模微调权重相减，分离出行为方向后再加入或移除；其分布外泛化常优于激活引导。 **对未来权重编程的启发：**可在写入行为编辑前用对比差分抵消微调中的共同成分；实验任务较简单，副作用测量范围也有限。 [[代码](https://github.com/safety-research/weight-steering)] ![GitHub stars](https://img.shields.io/github/stars/safety-research/weight-steering.svg?logo=github&label=Stars)
+
+- **[From Collapse to Composition: Canonical Generators for Weight-Space Merging](https://arxiv.org/abs/2612.32113)**（AAAI 2027）。**核心思路：**指出生成器平均后坍缩，是因为输出分布相同的模型可能采用不同的噪声到样本映射；为此固定共享参考映射和冻结特征，只训练线性头，使权重平均等同于函数平均。 **对未来权重编程的启发：**若多次编辑日后需要合并，可考虑写入共享的线性坐标；该保证只适用于这类单步生成器，不适用于任意预训练模型。 [[代码](https://github.com/csccm-iitd/CLRG)] ![GitHub stars](https://img.shields.io/github/stars/csccm-iitd/CLRG.svg?logo=github&label=Stars)
+
+- **[Training-Free Task Vectors for LLM Behavioral Control](https://arxiv.org/abs/2609.09054)**（NeurIPS 2026）。**核心思路：**利用对比提示的前向统计量构造秩一权重编辑，并通过加、减与组合控制 Llama-3.1-8B-Instruct 和 Qwen-2.5-7B-Instruct 的行为特征。 **对未来权重编程的启发：**可作为大模型所写行为编辑的免训练强基线；效果取决于所编辑的层与模块，较强或组合的编辑仍会损害通用能力。 [[项目主页](https://tftv-llm.github.io)] [[代码](https://github.com/gabjp/training-free-task-vectors)] ![GitHub stars](https://img.shields.io/github/stars/gabjp/training-free-task-vectors.svg?logo=github&label=Stars)
+
+- **[Evolutionary Optimization of Model Merging Recipes](https://arxiv.org/abs/2403.13187)**（Nature Machine Intelligence 2025）。**核心思路：**用进化算法搜索合并系数与层间路由方案，由现有检查点得到 7B 日语数学模型和日语视觉语言模型。 **对未来权重编程的启发：**可作为大模型设计合并方案时的黑盒搜索基线；按适应度筛选需配合留出测试，且合并模型会继承源模型的缺陷。 [[代码](https://github.com/SakanaAI/evolutionary-model-merge)] ![GitHub stars](https://img.shields.io/github/stars/SakanaAI/evolutionary-model-merge.svg?logo=github&label=Stars)
+
+- **[ZipIt! Merging Models from Different Tasks without Training](https://arxiv.org/abs/2305.03053)**（ICLR 2024）。**核心思路：**不仅跨模型、也在各模型内部合并相关特征，并可在指定层停止以保留多头结构，从而免训练合并初始化不同、任务不相交的模型。 **对未来权重编程的启发：**提示可先合并宿主中的冗余特征，为移入的技能腾出空间；证据来自图像分类器，且合并层数越多准确率越低。 [[代码](https://github.com/gstoica27/ZipIt)] ![GitHub stars](https://img.shields.io/github/stars/gstoica27/ZipIt.svg?logo=github&label=Stars)
+
 - **[SkillVec: Extracting Composable Skills via Weight-Space Editing](https://arxiv.org/abs/2612.02295)**（arXiv 预印本 2026）。**核心思路：**将独立训练的 LoRA 适配器转化为技能向量：去除其对公共输入方向（冻结基座模型的激活均值，主要取自对话模板位置）的响应，并保留三个随机种子之间共享的输出方向。六个技能向量直接相加后，在六个开源权重模型上平均得分 70.5%，最强合并基线 Iso-C 为 61.3%，联合多任务训练为 77.2%。 **对未来权重编程的启发：**可检验：把每个权重编辑从宿主模型共享的对话模板输入方向上投影掉，能否让独立编写的权重程序直接相加；本文中仅对单个适配器做这一投影，平均即达 72.7%，高于三种子版本。结果仅覆盖梯度训练的秩 16 LoRA 适配器与互不冲突的技能，且技能向量只适用于其基座模型；人工编写的编辑与相互冲突的技能尚未检验。 [[代码](https://github.com/Rituraj003/SkillVec)] ![GitHub stars](https://img.shields.io/github/stars/Rituraj003/SkillVec.svg?logo=github&label=Stars)
 
 - **[One Offset, Many Models: A Weight-Space Audit of Decision Models](https://arxiv.org/abs/2611.39674)**（arXiv 预印本 2026）。**核心思路：**将已发布微调模型的权重更新拆分为常量偏移（更新作用于校准输入均值的结果）与依赖输入的剩余部分。31 个决策模型发布的偏移可以互换，其平均值无需训练即可使未改动的基座在 Decision Index 上提升 8.8 至 10.5 分。 **对未来权重编程的启发：**评估权重程序收益时，可用共享常量偏移作为参照，因为相当一部分决策收益不需要依赖提示内容的计算。结果仅覆盖单一提示下的决策基准，未检验广泛的能力保持。 [[代码](https://github.com/knoveleng/one-offset)] ![GitHub stars](https://img.shields.io/github/stars/knoveleng/one-offset.svg?logo=github&label=Stars)
 
-- **[Latent Merger: Latent-Space Composition of Hypernetwork-Generated LoRAs](https://arxiv.org/abs/2611.33048)**（arXiv 预印本 2026）。**核心思路：**学习型合并器先组合超网络潜变量，再解码为固定秩 LoRA；其几何结构不同于直接微调的适配器。 **对未来权重编程的启发：**检验共享编辑生成器是否提供更合适的组合空间；学习型潜合并不能等同于任意程序的直接相加。
+- **[Latent Merger: Latent-Space Composition of Hypernetwork-Generated LoRAs](https://arxiv.org/abs/2611.33048)**（NeurIPS 2026）。**核心思路：**学习型合并器先组合超网络潜变量，再解码为固定秩 LoRA；其几何结构不同于直接微调的适配器。 **对未来权重编程的启发：**检验共享编辑生成器是否提供更合适的组合空间；学习型潜合并不能等同于任意程序的直接相加。
 
 - **[Large-scale Model Merging via Recovery-aware Task Weighting](https://arxiv.org/abs/2611.33315)**（arXiv 预印本 2026）。**核心思路：**RaTW 依据可恢复的专家能力赋权，并在 CLIPMerge-100 同时评估均值和尾部任务保持。 **对未来权重编程的启发：**多程序验收可加入尾部任务保持指标，并公开权重计算所需的标注验证数据。 [[代码](https://github.com/kaiyangli-ml/ratw-merging)] ![GitHub stars](https://img.shields.io/github/stars/kaiyangli-ml/ratw-merging.svg?logo=github&label=Stars)
 
@@ -146,7 +172,7 @@
 
 - **[Language Models are Super Mario: Absorbing Abilities from Homologous Models as a Free Lunch](https://arxiv.org/abs/2311.03099)**（ICML 2024）。**核心思路：**提出 DARE，对微调增量随机丢弃和重缩放后再合并。 **对未来权重编程的启发：**提示能力增量可能有较强冗余，但稀疏增量并不等于可执行程序。
 
-- **[AdaMerging: Adaptive Model Merging for Multi-Task Learning](https://arxiv.org/abs/2310.02575)**（2023 preprint）。**核心思路：**借助无监督目标自适应学习任务级或层级的合并系数。 **对未来权重编程的启发：**启发在连续编辑冲突时，采用任务或层级相关的组合策略。
+- **[AdaMerging: Adaptive Model Merging for Multi-Task Learning](https://arxiv.org/abs/2310.02575)**（ICLR 2024）。**核心思路：**借助无监督目标自适应学习任务级或层级的合并系数。 **对未来权重编程的启发：**启发在连续编辑冲突时，采用任务或层级相关的组合策略。
 
 - **[Merging Models with Fisher-Weighted Averaging](https://proceedings.neurips.cc/paper_files/paper/2022/hash/70c26937fbf3d4600b69a129031b66ec-Abstract-Conference.html)**（NeurIPS 2022）。**核心思路：**根据 Fisher 重要性对模型参数进行加权合并。 **对未来权重编程的启发：**可启发多能力更新中的重要参数保护与冲突加权。
 
@@ -167,9 +193,17 @@
 
 *程序究竟该改哪些参数、方向或子网络？*
 
+- **[LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685)**（ICLR 2022）。**核心思路：**冻结预训练权重，将任务更新表示为两个低秩矩阵之积进行学习，并可合并回宿主模型。 **对未来权重编程的启发：**为生成或手写的更新提供紧凑且可合并的目标格式；有效编辑是否低秩仍需按任务检验。 [[代码](https://github.com/microsoft/LoRA)] ![GitHub stars](https://img.shields.io/github/stars/microsoft/LoRA.svg?logo=github&label=Stars)
+
+- **[Weight-sparse transformers have interpretable circuits](https://arxiv.org/abs/2511.13653)**（ICML 2026）。**核心思路：**训练大部分权重为零的 Transformer，并剪枝得到小型任务电路；在预训练损失相当时，其规模约为稠密模型电路的十六分之一。 **对未来权重编程的启发：**为编辑可逐个解读的权重提供试验平台；此类模型训练效率低，与现有稠密模型的桥接仍属初步结果。 [[代码](https://github.com/openai/circuit_sparsity)] ![GitHub stars](https://img.shields.io/github/stars/openai/circuit_sparsity.svg?logo=github&label=Stars)
+
+- **[Interpretability in Parameter Space: Minimizing Mechanistic Description Length with Attribution-based Parameter Decomposition](https://arxiv.org/abs/2501.14926)**（arXiv 预印本 2025）。**核心思路：**将网络参数分解为若干分量，使其总和还原原始权重，且每个输入只用到少量简单分量；在玩具模型中可恢复已知机制。 **对未来权重编程的启发：**提示以单个机制分量而非整层或神经元作为编辑单位；证据仅限玩具模型，作者也指出计算成本和超参数敏感性是其局限。 [[代码](https://github.com/ApolloResearch/apd)] ![GitHub stars](https://img.shields.io/github/stars/ApolloResearch/apd.svg?logo=github&label=Stars)
+
+- **[The Surprising Effectiveness of Deleting Weights in LLM Post-Training](https://arxiv.org/abs/2611.10866)**（NeurIPS 2026）。**核心思路：**学习一个二值掩码，仅将大模型门控投影中不到 0.05% 的权重置零；在所测最大规模上，其效果在强化学习、监督微调与在线策略蒸馏三种设定下均与全量微调相当。 **对未来权重编程的启发：**提示可将“删除清单”作为大模型编辑器的紧凑、可审计编辑语言；文中掩码由梯度训练得到，仅凭剪枝评分几乎没有提升。
+
 - **[The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks](https://arxiv.org/abs/1803.03635)**（ICLR 2019）。**核心思路：**在大网络中寻找具有训练潜力的稀疏子网络。 **对未来权重编程的启发：**启发研究新能力能否安装在受限的计算子结构中。
 
-- **[Knowledge Neurons in Pretrained Transformers](https://arxiv.org/abs/2104.08696)**（2021 preprint）。**核心思路：**通过归因定位与特定事实知识相关的神经元。 **对未来权重编程的启发：**提供由行为定位编辑位置的路径，但仍需因果验证。
+- **[Knowledge Neurons in Pretrained Transformers](https://arxiv.org/abs/2104.08696)**（ACL 2022）。**核心思路：**通过归因定位与特定事实知识相关的神经元。 **对未来权重编程的启发：**提供由行为定位编辑位置的路径，但仍需因果验证。
 
 - **[DoRA: Weight-Decomposed Low-Rank Adaptation](https://arxiv.org/abs/2402.09353)**（ICML 2024）。**核心思路：**将权重分解为幅值和方向以进行适应。 **对未来权重编程的启发：**启发在编写局部参数更新时区分幅值变化与方向变化。
 
@@ -179,12 +213,14 @@
 
 - **[A Simple and Effective Pruning Approach for Large Language Models](https://arxiv.org/abs/2306.11695)**（ICLR 2024）。**核心思路：**Wanda 根据权重幅值与输入激活的乘积选择待剪参数。 **对未来权重编程的启发：**编辑位点选择可比较激活感知与纯权重幅值方法。
 
-- **[SVD-LLM: Truncation-aware Singular Value Decomposition for Large Language Model Compression](https://arxiv.org/abs/2403.07378)**（2024）。**核心思路：**使用数据感知 SVD 与闭式补偿减小压缩损失。 **对未来权重编程的启发：**可启发改变目标子空间时同时实施功能保持补偿。
+- **[SVD-LLM: Truncation-aware Singular Value Decomposition for Large Language Model Compression](https://arxiv.org/abs/2403.07378)**（ICLR 2025）。**核心思路：**使用数据感知 SVD 与闭式补偿减小压缩损失。 **对未来权重编程的启发：**可启发改变目标子空间时同时实施功能保持补偿。
 
 <a id="wcr-retention"></a>
 ## 持续能力积累与旧能力保护
 
 *新能力应写到哪里？连续更新后哪些旧能力必须保持？*
+
+- **[Gradient Projection Memory for Continual Learning](https://arxiv.org/abs/2103.09762)**（ICLR 2021（Oral））。**核心思路：**对各层激活做 SVD，保存对既往任务重要的子空间，并沿与其正交的方向进行新的梯度更新。 **对未来权重编程的启发：**可检验将写入的编辑投影到已存激活子空间之外的效果；保护范围仅限采样输入，且会压缩后续编辑的可用空间。 [[代码](https://github.com/sahagobinda/GPM)] ![GitHub stars](https://img.shields.io/github/stars/sahagobinda/GPM.svg?logo=github&label=Stars)
 
 - **[Overcoming catastrophic forgetting in neural networks](https://arxiv.org/abs/1612.00796)**（PNAS 2017）。**核心思路：**通过保护对旧任务重要的参数来缓解遗忘（EWC）。 **对未来权重编程的启发：**启发估计旧能力的参数足迹，并在编辑中进行保护。
 
@@ -200,7 +236,7 @@
 
 - **[InfLoRA: Interference-Free Low-Rank Adaptation for Continual Learning](https://arxiv.org/abs/2404.00228)**（CVPR 2024）。**核心思路：**将低秩更新约束在减小旧任务干扰的子空间。 **对未来权重编程的启发：**适合作为连续权重写入的子空间保护基线。
 
-- **[C-LoRA: Continual Low-Rank Adaptation for Pre-trained Models](https://arxiv.org/abs/2502.17920)**（2025）。**核心思路：**通过路由与正交约束管理顺序低秩更新。 **对未来权重编程的启发：**启发跟踪多轮程序安装的子空间占用情况。
+- **[C-LoRA: Continual Low-Rank Adaptation for Pre-trained Models](https://arxiv.org/abs/2502.17920)**（NeurIPS 2026）。**核心思路：**通过路由与正交约束管理顺序低秩更新。 **对未来权重编程的启发：**启发跟踪多轮程序安装的子空间占用情况。
 
 - **[BECAME: Bayesian Continual Learning with Adaptive Model Merging](https://proceedings.mlr.press/v267/li25bk.html)**（ICML 2025）。**核心思路：**以贝叶斯持续学习推导自适应合并系数。 **对未来权重编程的启发：**为连续更新中的可塑性和保持权衡提供原则性对照。
 

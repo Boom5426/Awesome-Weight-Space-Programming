@@ -26,7 +26,11 @@
             "agentic-model-editing",
             "weight-coding-recommenders",
             "alter",
-            "agentmimic"
+            "agentmimic",
+            "r3-recursive-improver",
+            "cell2sentence-wsp",
+            "aspire-schur-absorption",
+            "dont-train-it-write-it"
           ]
         },
         {
@@ -42,7 +46,11 @@
             "game-theoretic-weight-reading",
             "weight-space-reading",
             "wsp-misalignment-audit",
-            "vision-weight-space-reasoning"
+            "vision-weight-space-reasoning",
+            "extinguishing-wsp-sparks",
+            "weight-change-page-reviewer",
+            "symbolic-features-from-weights",
+            "c2-rewiring-control"
           ]
         },
         {
@@ -66,7 +74,16 @@
             "materials-science-wsp",
             "bio-wsp",
             "coretab",
-            "llm-written-cxr-weights"
+            "llm-written-cxr-weights",
+            "wisp-dexterous-policies",
+            "post-cutoff-tabular-wsp",
+            "astraforge",
+            "har-wsp-from-scratch",
+            "kan-wsp-initialization",
+            "programmed-har-encoders",
+            "weight-space-response-oracles",
+            "from-code-to-weights",
+            "llm-inference-learning-rule"
           ]
         },
         {
@@ -108,7 +125,20 @@
             "unwsp",
             "drivesurgeon",
             "edit-robot-policies",
-            "weights2fix"
+            "weights2fix",
+            "thunderstorm-nowcasting-wsp",
+            "wsp-autonomous-driving-real-car",
+            "manicycle",
+            "wsp-toolkit",
+            "ccf-lora-drift-repair",
+            "modelrx",
+            "weight-space-model-pruning",
+            "in-place-cardinality-estimator-surgery",
+            "altum-looped-transformers",
+            "keel-vlm-repair",
+            "climate-emulator-weight-atlas",
+            "temporal-weight-surgery",
+            "worldedit-robot-policies"
           ]
         },
         {
@@ -130,7 +160,10 @@
             "bench-doremi",
             "patient-wm-agent-repair",
             "diagnosis-to-repair",
-            "awe-bench"
+            "awe-bench",
+            "open-weight-llm-wsp-benchmark",
+            "wsp-versus-grpo",
+            "beyond-loop-escape"
           ]
         },
         {
@@ -142,7 +175,9 @@
             "w-isa",
             "wsp-for-policies",
             "neuralos",
-            "spec2weights"
+            "spec2weights",
+            "wsp-safety-scalpel",
+            "hide-and-restore-facts"
           ]
         }
       ]

@@ -32,7 +32,7 @@ A concise guide to key research questions. See the [evaluation guide](docs/wsp-r
 | Research question | Selected work |
 | --- | --- |
 | **What can agents do?** | [WSP-Scope](https://arxiv.org/abs/2611.09382) [![GitHub stars](https://img.shields.io/github/stars/WSP-Scope/WSP-Scope-Project.svg?style=flat-square&logo=github&label=Stars)](https://github.com/WSP-Scope/WSP-Scope-Project) · [iWSP](https://arxiv.org/abs/2611.18114) [![GitHub stars](https://img.shields.io/github/stars/csinva/weight-space-programming-autoresearch.svg?style=flat-square&logo=github&label=Stars)](https://github.com/csinva/weight-space-programming-autoresearch) |
-| **Can capabilities be installed and retained?** | [WeightCode](https://arxiv.org/abs/2611.25476) [![GitHub stars](https://img.shields.io/github/stars/Gen-Verse/WeightCode.svg?style=flat-square&logo=github&label=Stars)](https://github.com/Gen-Verse/WeightCode) |
+| **Can capabilities be installed and retained?** | [WeightCode](https://arxiv.org/abs/2611.25476) [![GitHub stars](https://img.shields.io/github/stars/Gen-Verse/Weight-Intelligence.svg?style=flat-square&logo=github&label=Stars)](https://github.com/Gen-Verse/Weight-Intelligence) |
 | **Can edit programs transfer?** | [TowerBridge](https://arxiv.org/abs/2611.31233) |
 | **Can feedback guide weight editing?** | [HypoLoop](https://arxiv.org/abs/2611.23718) [![GitHub stars](https://img.shields.io/github/stars/limengran98/HypoLoop.svg?style=flat-square&logo=github&label=Stars)](https://github.com/limengran98/HypoLoop) · [WeightLoop](https://arxiv.org/abs/2611.07319) [![GitHub stars](https://img.shields.io/github/stars/limengran98/WeightLoop.svg?style=flat-square&logo=github&label=Stars)](https://github.com/limengran98/WeightLoop) |
 | **Does WSP work in deployed systems?** | [Weight Coding](https://arxiv.org/abs/2611.29613) · [Robot Foundation Model Repair](https://arxiv.org/abs/2611.31715) |
@@ -47,12 +47,82 @@ A concise guide to key research questions. See the [evaluation guide](docs/wsp-r
 <!-- AUTO:START direct -->
 Research directly involving programmatic inspection, construction, or modification of neural-network weights, with informative method and task tags.
 
-**95 papers and manuscripts** · [2026 (95)](#2026)
+**130 papers and manuscripts** · [2026 (130)](#2026)
 
 **Evidence audit:** [WSP Evidence Matrix](docs/wsp-evidence.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 95 papers
+### 🗓️ 2026 — 130 papers
+
+- **[R^3]** `[Recursive Self-Editing]` `[Editor Selection]` R^3 = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.35479)]
+
+- **[Thunderstorm Nowcasting WSP]** `[Weather Nowcasting]` `[Recalibration Baseline]` Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.35333)]
+
+- **[WISP]** `[Dexterous Hand]` `[Policies from Scratch]` WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.29333)]
+
+- **[Post-Cutoff Tabular WSP]** `[Post-Cutoff Data]` `[Memorisation Control]` Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.26234)] [[code](https://github.com/lusob/wsp-automl)] ![GitHub stars](https://img.shields.io/github/stars/lusob/wsp-automl.svg?logo=github&label=Stars)
+
+- **[WSP for Autonomous Driving]** `[Closed-Loop Driving]` `[Edit Transfer]` Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.19363)]
+
+- **[Extinguishing the Sparks]** `[Counterfactual Controls]` `[Limits]` Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.07194)]
+
+- **[Cell2Sentence WSP]** `[Single-Cell Model]` `[Simple Baselines]` Initial Controlled Studies of Weight Space Programming in Biological Foundation Models (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.02470)] [[code](https://github.com/daanishaqureshi/weight-space-biology)] ![GitHub stars](https://img.shields.io/github/stars/daanishaqureshi/weight-space-biology.svg?logo=github&label=Stars)
+
+- **[WSP versus GRPO]** `[GRPO Comparison]` `[Format Repair]` Can Weight-Space Programming Replace GRPO for LLM Post-Training? (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.25872)]
+
+- **[CCF]** `[Fine-Tuning Drift]` `[Agent to Algorithm]` From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.31817)]
+
+- **[Beyond Loop Escape]** `[Mechanism Audit]` `[Forced Termination]` Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.19633)] [[code](https://github.com/skethz/beyond-loop-escape)] ![GitHub stars](https://img.shields.io/github/stars/skethz/beyond-loop-escape.svg?logo=github&label=Stars)
+
+- **[When the Model Holds the Scalpel]** `[Safety Tampering]` `[Weight Locks]` When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.35476)]
+
+- **[ModelRx]** `[Release Gates]` `[Quiet-Neuron Repair]` ModelRx: A Structured and Auditable Weight-Space Programming Framework for LLM Repair (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.32829)]
+
+- **[Weight-Space Model Pruning]** `[Structured Pruning]` `[Sealed Test]` Weight-Space Model Pruning (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.32566)]
+
+- **[ASPIRE (G-Schur)]** `[Channel Reuse]` `[Conditional Rules]` ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.29914)] [[project](https://nju3dv-humanoidgroup.github.io/ASPIRE/)]
+
+- **[Don't Train It, Write It]** `[New Capabilities]` `[Exact Arithmetic]` Don't Train It, Write It: An AI Agent Writes New Capabilities into Language Model Weights (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.28483)]
+
+- **[Hide and Restore Facts]** `[Unlearning Audit]` `[Blind Auditor]` Coding Agents Can Hide and Restore Facts in Model Weights (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.15395)]
+
+- **[Altum]** `[Looped Transformer]` `[Hesitation Edit]` Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.38273)]
+
+- **[Keel]** `[Vision-Language]` `[Thinking Loops]` Keel: A Frontier Model Teaches a Vision-Language Model by Rewriting Its Weights (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.25257)]
+
+- **[Climate Emulator Weight Atlas]** `[Climate Emulators]` `[Weight Atlas]` Language-model agents map and edit the weights of climate emulators (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.41428)]
+
+- **[Temporal Weight Surgery]** `[Video Grounding]` `[Failure Diagnosis]` Temporal Weight Surgery: Repairing Video Grounding with LLM Editors (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.33339)]
+
+- **[Weight-Page Reviewer]** `[Backdoor Review]` `[Weight Difference]` Can an LLM Find a Backdoor by Reading a Model's Weights? Reviewing Finetuned Updates from a One-Page Summary of the Weight Change (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.35561)]
+
+- **[AstraForge]** `[Multi-Task Policy]` `[Rollout-Gated Repair]` AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.21586)]
+
+- **[WSP for Activity Recognition]** `[Wearable Sensors]` `[Cost Accounting]` Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.29121)] [[code](https://github.com/IoTUniurb/weight_space_programming)] ![GitHub stars](https://img.shields.io/github/stars/IoTUniurb/weight_space_programming.svg?logo=github&label=Stars)
+
+- **[Open-Weight LLMs as Weight Programmers]** `[Open-Weight Editors]` `[Reading and Writing]` Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.27474)]
+
+- **[WSP Initialization for KANs]** `[Kolmogorov-Arnold Networks]` `[Written Initialization]` Initializing Kolmogorov-Arnold Networks by Weight-Space Programming (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.23884)]
+
+- **[ManiCycle]** `[Robot Manipulation]` `[Edit or Retrain]` ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.30834)] [[project](https://manicycle.github.io/)]
+
+- **[wsp_toolkit]** `[Agent Toolkit]` `[WeightBench]` Weight-Space Programming Needs a Standard Library (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.22773)] [[code](https://github.com/Exorust/wsp-toolkit)] ![GitHub stars](https://img.shields.io/github/stars/Exorust/wsp-toolkit.svg?logo=github&label=Stars)
+
+- **[Programmed HAR Encoders]** `[Reusable Encoders]` `[Label Scarcity]` Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.28354)]
+
+- **[WSRO]** `[Multi-Agent Games]` `[Exact Verification]` Weight-Space Response Oracles: Generalizing Program Equilibrium from Code to Neural Weights (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.26840)]
+
+- **[In-Place Estimator Surgery]** `[Database Optimiser]` `[Closed-Form Repair]` In-Place Weight-Space Surgery for Learned Cardinality Estimators Under Long-Tail Errors and Data Drift (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.19953)]
+
+- **[From Code to Weights]** `[Algorithm Compilation]` `[Cloud Scheduling]` From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Resource Management (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.25465)] [[code](https://github.com/MosesSymeonidis/from-code-to-weights)] ![GitHub stars](https://img.shields.io/github/stars/MosesSymeonidis/from-code-to-weights.svg?logo=github&label=Stars)
+
+- **[Symbolic Features from Weights]** `[Symbolic Recovery]` `[Scientific Models]` LLMs can discover symbolic features by looking at the weights of trained neural networks (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.24624)]
+
+- **[C2 Rewiring Control]** `[Reading Controls]` `[Shortcut Test]` When Can a Rewiring Control Test LLM Weight Readers? C2 and an Eligibility Protocol (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.29120)]
+
+- **[LLM Inference as a Learning Rule]** `[LLM as Optimizer]` `[Scalar Loss Only]` LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.22787)] [[code](https://github.com/dishierweidu/llm-inference-as-a-learning-rule)] ![GitHub stars](https://img.shields.io/github/stars/dishierweidu/llm-inference-as-a-learning-rule.svg?logo=github&label=Stars)
+
+- **[WorldEdit]** `[World-Model Checks]` `[Legged Robots]` WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.21440)]
 
 - **[MSP-Bench]** `[Architecture and Weight Edits]` `[Abstention]` MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.20369)] [[project](https://dengzhe-hou.github.io/Model-Space-Programming/)] [[code](https://github.com/dengzhe-hou/Model-Space-Programming)] ![GitHub stars](https://img.shields.io/github/stars/dengzhe-hou/Model-Space-Programming.svg?logo=github&label=Stars)
 
@@ -176,7 +246,7 @@ Research directly involving programmatic inspection, construction, or modificati
 
 - **[Self-Rewriting]** `[Self-Rewriting]` `[Continual Improvement]` Language Models Can Rewrite Their Own Weights (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.21885)] [[project](https://www.jiajunfan.com/projects/self-rewriting/)]
 
-- **[WeightCode]** `[Capability Installation]` `[Program Reuse]` WeightCode: Installing New Capabilities into Neural Networks via Weight-Space Programming (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.25476)] [[code](https://github.com/Gen-Verse/WeightCode)] ![GitHub stars](https://img.shields.io/github/stars/Gen-Verse/WeightCode.svg?logo=github&label=Stars)
+- **[WeightCode]** `[Capability Installation]` `[Program Reuse]` WeightCode: Installing New Capabilities into Neural Networks via Weight-Space Programming (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.25476)] [[code](https://github.com/Gen-Verse/Weight-Intelligence)] ![GitHub stars](https://img.shields.io/github/stars/Gen-Verse/Weight-Intelligence.svg?logo=github&label=Stars)
 
 - **[WSP Beyond Transformers]** `[Architecture Design]` `[Sparse Associative Memory]` Weight-Space Programming Doesn't Need Transformers (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.22055)] [[code](https://github.com/effl-lab/Weight-Space-Programming)] ![GitHub stars](https://img.shields.io/github/stars/effl-lab/Weight-Space-Programming.svg?logo=github&label=Stars)
 
@@ -300,7 +370,7 @@ Research directly involving programmatic inspection, construction, or modificati
 
 Not all useful ideas for future weight programming come from editing papers. Our new **[Weight-Centric Research](docs/weight-centric-research.md)** reading series explores neural weights as objects to understand, represent, generate, compose, and protect. These studies are **inspirations and baselines**, not automatically direct WSP.
 
-**79 curated papers across six research tracks:**
+**97 curated papers across six research tracks:**
 
 | Track | Research question |
 | --- | --- |
@@ -323,9 +393,17 @@ These adjacent methods inform WSP, but are not automatically instances of direct
 
 Learned compilers, hypernetworks, and adapter generators that map instructions or data to model parameters, plus program-to-weight compilers.
 
+- **[Looped Transformers]** `[Constructed Weights]` `[Programmable Computer]` Looped Transformers as Programmable Computers (**ICML 2023**) [[paper](https://arxiv.org/abs/2301.13196)]
+
+- **[Transformer VM]** `[Program Compilation]` `[WebAssembly]` Can LLMs be computers? (**Percepta technical blog 2026**) [[paper](https://www.percepta.ai/blog/can-llms-be-computers)] [[project](https://www.percepta.ai/blog/constructing-llm-computer)] [[code](https://github.com/Percepta-Core/transformer-vm)] ![GitHub stars](https://img.shields.io/github/stars/Percepta-Core/transformer-vm.svg?logo=github&label=Stars)
+
+- **[A CPU Inside an LLM]** `[Circuit Compiler]` `[Exact Arithmetic]` A CPU Inside an LLM: Zero-Gradient Compilation of Exact Circuits into Pretrained Weights (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.26450)] · A five-stage compiler writes closed-form circuits for 4- to 8-digit addition, subtraction and multiplication into Granite 4.2 3B and Qwen 3.5 4B, without gradients or examples. Six-digit accuracy reaches 99.17% and 100%, against 42.2% and 61.7% for a LoRA trained on 12,800 samples. It widens the model and uses no LLM editor; one output format cut GSM8K on 60 problems from 68.3% to 36.7% before a revised format fixed it.
+
+- **[Decompiling Transformers to RASP]** `[Decompilation]` `[RASP]` Discovering Interpretable Algorithms by Decompiling Transformers to RASP (**ICML 2026**) [[paper](https://arxiv.org/abs/2602.08857)] [[code](https://github.com/lacoco-lab/decompiling_transformers)] ![GitHub stars](https://img.shields.io/github/stars/lacoco-lab/decompiling_transformers.svg?logo=github&label=Stars)
+
 - **[CLAM]** `[Parametric Memory]` `[Recurrent Hypernetwork]` Instant Weight-Space Consolidation for Long-Term Memory in LLMs (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.20759)] — A trained recurrent hypernetwork compiles session activations into a carried LoRA memory, alongside an episodic buffer. Deployment uses no gradients; the generator requires per-base-model training.
 
-- **[Adapters as Data]** `[LoRA]` `[Weight Representation]` Adapters as Data: The Latent Space of LoRAs (**arXiv 2026**) [[paper](https://arxiv.org/abs/2611.07775)]
+- **[Adapters as Data]** `[LoRA]` `[Weight Representation]` Adapters as Data: The Latent Space of LoRAs (**NeurIPS 2026 Workshop**) [[paper](https://arxiv.org/abs/2611.07775)]
 
 - **[SkillSmith]** `[Parametric Skill Synthesis]` `[Prefix Tuning]` SkillSmith: Learning to Compose Parametric Skills and Textual Knowledge (**arXiv 2026**) [[paper](https://arxiv.org/abs/2607.27497)]
 
@@ -355,9 +433,17 @@ Learned compilers, hypernetworks, and adapter generators that map instructions o
 
 Research on modifying facts or behaviors, parameter differences, symmetries, and learned weight representations.
 
+- **[Handcrafted Backdoors]** `[Manual Weight Editing]` `[Security]` Handcrafted Backdoors in Deep Neural Networks (**NeurIPS 2022 (Oral)**) [[paper](https://arxiv.org/abs/2106.04690)]
+
+- **[Localization vs. Editing]** `[Causal Tracing]` `[Edit Localization]` Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models (**NeurIPS 2023 (Spotlight)**) [[paper](https://arxiv.org/abs/2301.04213)] [[code](https://github.com/google/belief-localization)] ![GitHub stars](https://img.shields.io/github/stars/google/belief-localization.svg?logo=github&label=Stars)
+
+- **[Lazarus]** `[Supply-Chain Security]` `[Dormant Neurons]` Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.15118)] · Shows that editing fewer than ten dormant neurons in the last layer can plant a triggered behaviour in agent models from 8B to 31B, with weights set in closed form and optionally refined by gradients. The authors say Claude Code found the core idea on its own. Their detector flags 91.4% of edited test models at a 9.7% false-alarm rate, but only for this family of edits, and attacks were scored on recorded contexts, not live runs.
+
+- **[Reverse-Engineering Model Editing]** `[Edit Inference]` `[Privacy]` Reverse-Engineering Model Editing on Language Models (**ICML 2026**) [[paper](https://arxiv.org/abs/2602.10134)] [[code](https://github.com/reanatom/EditingAttack)] ![GitHub stars](https://img.shields.io/github/stars/reanatom/EditingAttack.svg?logo=github&label=Stars)
+
 - **[WeFix]** `[VLM Debiasing]` `[Closed-form Editing]` What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.18990)]
 
-- **[StratEdit]** `[Fisher Static Edit]` `[Overthinking Repair]` StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.04220)] · One answer-free update along length-coupled Fisher directions edits 0.28% of Qwen3-8B and 0.24% of Qwen3.5-35B-A3B weights and cuts blind MATH thinking length by 57%, with accuracy 92.6%→92.3% (8B) and 83.3%→93.3% (35B, mostly from fewer 16k truncations). 8B WikiText-2 perplexity rises 16.1%, and a step-60 length-penalty RL checkpoint is shorter at 92.7%. Gradient-built and LLM-free, it is a repair baseline for loop and length edits, not gradient-free WSP.
+- **[StratEdit]** `[Fisher Static Edit]` `[Overthinking Repair]` StratEdit: Curbing Overthinking Across 8B-550B LLMs via <0.3% Static Weight Edits Without RL (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.04220)] · One static, answer-free update along length-coupled Fisher directions changes under 0.3% of the backbone weights at 8B, 35B, 284B and 550B (0.281% down to 0.030%). On the 550B model it shortens output by 21.15% on average over nine benchmarks and raises accuracy by 2.17 points, and the same delta carries over to the next checkpoint. Gradient-built and LLM-free, it is a repair baseline for loop and length edits, not gradient-free WSP.
 
 - **[Generator-Gap Repair]** `[Fisher Steering]` `[Jet Tagging]` Bridging the generator gap: weight-space repair of neural networks for jet tagging with Fisher steering (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.00181)] · Fisher scouting picks the two layers most sensitive to a Herwig/Pythia switch; K Fisher-direction and two logit-recalibration coefficients are fitted by L-BFGS on labelled target jets. With 10,000 jets, five directions recover 0.39 (Herwig→Pythia) and 0.50 (Pythia→Herwig) of ParticleNet's gluon-rejection gap at 70% quark efficiency, versus 0.55 and 0.65 for full fine-tuning. Scouting uses a further 100,000 labelled jets; gradient-based and LLM-free, this is a repair baseline, not gradient-free WSP.
 
@@ -389,7 +475,7 @@ Research on modifying facts or behaviors, parameter differences, symmetries, and
 
 - **[Refusal Direction]** `[Weight Orthogonalization]` `[Behavior Editing]` Refusal in Language Models Is Mediated by a Single Direction (**NeurIPS 2024**) [[paper](https://arxiv.org/abs/2406.11717)] [[code](https://github.com/andyrdt/refusal_direction)] ![GitHub stars](https://img.shields.io/github/stars/andyrdt/refusal_direction.svg?logo=github&label=Stars)
 
-- **[WISE]** `[Lifelong Editing]` `[Knowledge Memory]` WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models (**arXiv 2024**) [[paper](https://arxiv.org/abs/2405.14768)] [[code](https://github.com/zjunlp/EasyEdit)] ![GitHub stars](https://img.shields.io/github/stars/zjunlp/EasyEdit.svg?logo=github&label=Stars)
+- **[WISE]** `[Lifelong Editing]` `[Knowledge Memory]` WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models (**NeurIPS 2024**) [[paper](https://arxiv.org/abs/2405.14768)] [[code](https://github.com/zjunlp/EasyEdit)] ![GitHub stars](https://img.shields.io/github/stars/zjunlp/EasyEdit.svg?logo=github&label=Stars)
 
 - **[Deep Weight Space Alignment]** `[Weight Alignment]` `[Equivariant Networks]` Equivariant Deep Weight Space Alignment (**ICML 2024**) [[paper](https://arxiv.org/abs/2310.13397)] [[code](https://github.com/AvivNavon/deep-align)] ![GitHub stars](https://img.shields.io/github/stars/AvivNavon/deep-align.svg?logo=github&label=Stars)
 
@@ -415,6 +501,10 @@ Research on modifying facts or behaviors, parameter differences, symmetries, and
 
 Dynamic parameter states and self-modification; distinguish online memory from persistent capability installation.
 
+- **[FWEM]** `[Neural Memory]` `[Long Context]` Fast Weight External Memory (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.27029)] [[code](https://github.com/sdkyuanpanda/FWEM)] ![GitHub stars](https://img.shields.io/github/stars/sdkyuanpanda/FWEM.svg?logo=github&label=Stars) · A trained head lets Qwen3.5-4B write evicted text into a 52.4M-parameter external MLP by forward passes only and read it back through a gate. Memory stays at 12.4 GB up to 1M tokens and it beats no-document accuracy on 60K-token records, but on short documents it stays near that floor. The writer, reader and gate need about 521 GPU-hours of gradient training.
+
+- **[SEAL]** `[Self-Editing]` `[Reinforcement Learning]` Self-Adapting Language Models (**NeurIPS 2025**) [[paper](https://arxiv.org/abs/2506.10943)] [[project](https://jyopari.github.io/posts/seal)] [[code](https://github.com/Continual-Intelligence/SEAL)] ![GitHub stars](https://img.shields.io/github/stars/Continual-Intelligence/SEAL.svg?logo=github&label=Stars)
+
 - **[BaseRSI]** `[Harness Internalization]` `[Closed-form Regression]` BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.24578)] [[code](https://github.com/beita6969/BaseRSI)] ![GitHub stars](https://img.shields.io/github/stars/beita6969/BaseRSI.svg?logo=github&label=Stars) — ReGap/ReKey distill activation differences into selected neurons via regression and measured edit strength; distinguish this specified fitting rule from unrestricted agent-authored programs.
 
 - **[AutoHebb]** `[Hebbian Plasticity]` `[Meta-learning]` AutoHebb: Self-Modifying Neural Networks that Zero-Shot Infer and Continually Learn (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2610.40757)] — Meta-learned fixed weights control local Hebbian plasticity for online learning. This supplies a self-modification foundation rather than an LLM writing persistent edit programs.
@@ -425,11 +515,11 @@ Dynamic parameter states and self-modification; distinguish online memory from p
 
 - **[Using Fast Weights to Attend to the Recent Past]** `[Historical Foundation]` Using Fast Weights to Attend to the Recent Past (**Preprint 2016**) [[paper](https://arxiv.org/abs/1610.06258)] — Fast weights as transient associative memory; distinct from permanent capability installation.
 
-- **[Linear Transformers Are Secretly Fast Weight Programmers]** `[Historical Foundation]` Linear Transformers Are Secretly Fast Weight Programmers (**Preprint 2021**) [[paper](https://arxiv.org/abs/2102.11174)] — Shows the formal relation between linear attention and fast-weight programming.
+- **[Linear Transformers Are Secretly Fast Weight Programmers]** `[Historical Foundation]` Linear Transformers Are Secretly Fast Weight Programmers (**ICML 2021**) [[paper](https://arxiv.org/abs/2102.11174)] — Shows the formal relation between linear attention and fast-weight programming.
 
-- **[A Modern Self-Referential Weight Matrix That Learns to Modify Itself]** `[Historical Foundation]` A Modern Self-Referential Weight Matrix That Learns to Modify Itself (**Preprint 2022**) [[paper](https://arxiv.org/abs/2202.05780)] — Explores networks with runtime self-modifying parameter state.
+- **[A Modern Self-Referential Weight Matrix That Learns to Modify Itself]** `[Historical Foundation]` A Modern Self-Referential Weight Matrix That Learns to Modify Itself (**ICML 2022**) [[paper](https://arxiv.org/abs/2202.05780)] — Explores networks with runtime self-modifying parameter state.
 
-- **[Learning to (Learn at Test Time): RNNs with Expressive Hidden States]** `[Historical Foundation]` Learning to (Learn at Test Time): RNNs with Expressive Hidden States (**Preprint 2024**) [[paper](https://arxiv.org/abs/2407.04620)] — Test-time training treats part of a model as a learned, dynamically updated state.
+- **[Learning to (Learn at Test Time): RNNs with Expressive Hidden States]** `[Historical Foundation]` Learning to (Learn at Test Time): RNNs with Expressive Hidden States (**ICML 2025, Spotlight**) [[paper](https://arxiv.org/abs/2407.04620)] — Test-time training treats part of a model as a learned, dynamically updated state.
 
 ### Historical Program-to-Weights & Rule Insertion
 
@@ -445,9 +535,11 @@ Earlier analytical and symbolic routes to specifying neural computations through
 
 Ideas from robotics and interpretability that may inform portable programs and capability tracing.
 
-- **[Learning to Interpret Weight Differences in Language Models]** `[Historical Foundation]` Learning to Interpret Weight Differences in Language Models (**Preprint 2025**) [[paper](https://arxiv.org/abs/2510.05092)] — Trains Diff Interpretation Tuning to describe finetuning-induced weight changes; not direct WSP.
+- **[Optics as Code]** `[Optical Hardware]` `[Coding Agent]` In Situ Training of Optical Neural Networks by Coding Agents (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2611.23875)] [[project](https://ioguz.github.io/optics-as-code/)] · Claude Code tunes the phase masks of a real optical network using camera images only, without gradients or a calibrated model. On three MNIST digits it reaches 91.1% from the task description and 96.8% with notes from an earlier session, against about 52% for gradient-free baselines and 96.3% for backpropagation through a calibrated model. It programs physical masks, not stored digital weights, on one small device.
 
-- **[Domain Arithmetic: One-Shot VLA Adaptation under Environmental Shifts]** `[Historical Foundation]` Domain Arithmetic: One-Shot VLA Adaptation under Environmental Shifts (**Preprint 2026**) [[paper](https://arxiv.org/abs/2607.00666)] — Uses weight-vector arithmetic with subspace alignment for VLA domain shifts.
+- **[Learning to Interpret Weight Differences in Language Models]** `[Historical Foundation]` Learning to Interpret Weight Differences in Language Models (**ICLR 2026**) [[paper](https://arxiv.org/abs/2510.05092)] — Trains Diff Interpretation Tuning to describe finetuning-induced weight changes; not direct WSP.
+
+- **[Domain Arithmetic: One-Shot VLA Adaptation under Environmental Shifts]** `[Historical Foundation]` Domain Arithmetic: One-Shot VLA Adaptation under Environmental Shifts (**ECCV 2026**) [[paper](https://arxiv.org/abs/2607.00666)] — Uses weight-vector arithmetic with subspace alignment for VLA domain shifts.
 
 - **[Robotic Policy Adaptation via Weight-Space Meta-Learning]** `[Historical Foundation]` Robotic Policy Adaptation via Weight-Space Meta-Learning (**Preprint 2026**) [[paper](https://arxiv.org/abs/2606.07217)] — A learned meta-network predicts adaptation weights for robot policies.
 <!-- AUTO:END related -->
@@ -456,7 +548,7 @@ Ideas from robotics and interpretability that may inform portable programs and c
 ## 🧰 Resources & Tools
 
 <!-- AUTO:START resources -->
-- **[WeightCode]** Executable programs, reproduction scripts, and an agent skill. [[code](https://github.com/Gen-Verse/WeightCode)] ![GitHub stars](https://img.shields.io/github/stars/Gen-Verse/WeightCode.svg?logo=github&label=Stars)
+- **[WeightCode]** Executable programs, reproduction scripts, and an agent skill. [[code](https://github.com/Gen-Verse/Weight-Intelligence)] ![GitHub stars](https://img.shields.io/github/stars/Gen-Verse/Weight-Intelligence.svg?logo=github&label=Stars)
 
 - **[Weights-Only Replication]** Independent replication of selected MIT WSP weight-reading experiments, including reduced-context controls. [[code](https://github.com/jhpark94/weights-only-replication)] ![GitHub stars](https://img.shields.io/github/stars/jhpark94/weights-only-replication.svg?logo=github&label=Stars)
 
