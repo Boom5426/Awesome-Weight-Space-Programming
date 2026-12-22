@@ -1435,6 +1435,69 @@
       "reviewed_at": "2026-12-22",
       "decision": "excluded",
       "reason": "Release repository of Scaler 1, which is included."
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.35187",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Borderline in the 2026-12-22 review, left out for now: Useful mainly as a negative result: 42 scripted steering and weight-edit configurations do not replace thinking mode. The proposed method itself changes decoding, not weights."
+    },
+    {
+      "source": "arxiv",
+      "id": "2611.36330",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Borderline in the 2026-12-22 review, left out for now: First look at several self-interested players adopting LLM-written policies in turn; useful idea, but every configuration was run once."
+    },
+    {
+      "source": "arxiv",
+      "id": "2612.00475",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Borderline in the 2026-12-22 review, left out for now: Clear split of roles: the LLM decides where to edit and numerical training decides the values; include as a hybrid, not gradient-free WSP."
+    },
+    {
+      "source": "zenodo",
+      "id": "24179469",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Borderline in the 2026-12-22 review, left out for now: Only the DataCite record description was read. Strong verification, but close in design to beyond-reach-of-gradients by the same author; list one of the two if space is short. Its title begins like the catalogued Written, Not Trained by Vetere, so the short title avoids that phrase."
+    },
+    {
+      "source": "zenodo",
+      "id": "24421518",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Borderline in the 2026-12-22 review, left out for now: Only the DataCite record description was read. Its new part is how the edit behaves under quantization and the reporting of refuted predictions; the thinking-off comparison repeats stronger entries."
+    },
+    {
+      "source": "zenodo",
+      "id": "25479929",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Borderline in the 2026-12-22 review, left out for now: Only the record description was read. A clear result on a small model from 21 December; the method is counting statistics rather than LLM editing."
+    },
+    {
+      "source": "zenodo",
+      "id": "25158750",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Borderline in the 2026-12-22 review, left out for now: Only the record description was read. New target (CLIP robustness) with a large effect, but a first draft without a random-edit control or a same-protocol baseline in the description."
+    },
+    {
+      "source": "zenodo",
+      "id": "25168163",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Borderline in the 2026-12-22 review, left out for now: Only the record description was read. Large sample (3,360 items, eight replies, two runs) on a narrow question that other entries touch briefly."
+    },
+    {
+      "source": "github",
+      "id": "WeightLabs/WeightSpaceBench",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Borderline in the 2026-12-22 review, left out for now: README read. Broad and runnable benchmark with a reference solver that passes every task, but only 2 stars and few published model results so far. Same group as Scaler 1."
     }
   ],
   "signals": [
