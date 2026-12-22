@@ -218,6 +218,21 @@
       "render_zh": "- **[Weights That Lie]** `[权重读取]` `[对抗测试]` Weights That Lie: Exactly Function-Preserving Attacks on LLM Weight Readers, and a Canonicalization Defense（**GitHub 报告 2026**）[[报告](https://github.com/prem151105/weights-that-lie)] ![GitHub stars](https://img.shields.io/github/stars/prem151105/weights-that-lie.svg?logo=github&label=Stars) · 在完全不改变网络函数的前提下，隐藏或篡改 LLM 从权重中读到的信息。加入静默诱饵单元后，Claude Sonnet 5.5 在小网络上的正确率从 85% 跌至 5%；给出警示可恢复到 90%，完整规范化则使 Sonnet 恢复到 70%、Opus 5.5 恢复到 100%。所测网络仅 16 个隐藏单元，部分条件只有 8 至 10 次试验，且读取者均为 Claude 系列模型。"
     },
     {
+      "id": "muse-glimmer-wsp",
+      "group": "reports",
+      "section": "reports",
+      "title": "Muse-Glimmer WSP",
+      "url": "https://github.com/l4rp7/muse-glimmer-wsp",
+      "year": 2026,
+      "paper_title": "Muse-Glimmer-1.5-30B Zero-Training Weight-Space Programming (WSP) Bundle",
+      "published": "2026-12-21",
+      "source_updated": "2026-12-22",
+      "cataloged_on": "2026-12-22",
+      "reviewed_on": "2026-12-22",
+      "render_en": "- **[Muse-Glimmer WSP]** `[Quantization Alignment]` `[Overthinking Repair]` Muse-Glimmer-1.5-30B Zero-Training Weight-Space Programming (WSP) Bundle (**GitHub Report 2026**) [[report](https://github.com/l4rp7/muse-glimmer-wsp)] ![GitHub stars](https://img.shields.io/github/stars/l4rp7/muse-glimmer-wsp.svg?logo=github&label=Stars) · Two zero-gradient modules for the 30B Muse-Glimmer model. Permuting SwiGLU neurons to match INT4 quantization groups, stacked with trust-region conditioning, lowers INT4-G256 `down_proj` weight error by 5.9% on average, with all 52 layers improved. A contrast-pair edit of layers 48–51 against overthinking answers 10 of 12 held-out problems, against 9 of 12 for the original model, and cuts median tokens by 7.1%. Author-submitted ([#30](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/30)); the behavioural test is one seed on 12 problems, within sampling variance, and neither module uses an LLM editor or an independent baseline.",
+      "render_zh": "- **[Muse-Glimmer WSP]** `[量化对齐]` `[过度思考修复]` Muse-Glimmer-1.5-30B Zero-Training Weight-Space Programming (WSP) Bundle（**GitHub 报告 2026**）[[报告](https://github.com/l4rp7/muse-glimmer-wsp)] ![GitHub stars](https://img.shields.io/github/stars/l4rp7/muse-glimmer-wsp.svg?logo=github&label=Stars) · 面向 30B 的 Muse-Glimmer 模型的两个免梯度模块。按 INT4 量化分组重排 SwiGLU 神经元并叠加信赖域调节，使 INT4-G256 下 `down_proj` 的权重误差平均降低 5.9%，52 层全部改善。在第 48–51 层针对过度思考做对比对编辑后，12 道留出题答对 10 道（原模型为 9 道），中位 token 数减少 7.1%。作者自荐（[#30](https://github.com/Boom5426/Awesome-Weight-Space-Programming/issues/30)）；行为测试仅 12 道题、单个随机种子，差异在抽样误差范围内，两个模块都不使用 LLM 编辑器，也没有独立基线。"
+    },
+    {
       "id": "wsp-stratification",
       "group": "reports",
       "section": "reports",

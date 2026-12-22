@@ -703,13 +703,6 @@
     },
     {
       "source": "github",
-      "id": "l4rp7/muse-glimmer-wsp",
-      "reviewed_at": "2026-12-22",
-      "decision": "deferred",
-      "reason": "The weight-error gain is small (5.9% lower INT4 weight MSE), the behavioural edit is tested on 12 prompts with one seed (10 of 12 against 9 of 12), and there is no LLM editor or independent baseline; reconsider with a held-out multi-seed task evaluation."
-    },
-    {
-      "source": "github",
       "id": "l4rp7/chimera-forge",
       "reviewed_at": "2026-12-22",
       "decision": "excluded",

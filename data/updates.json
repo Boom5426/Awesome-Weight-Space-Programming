@@ -3,8 +3,8 @@
   "updates": [
     {
       "date": "2026-12-22",
-      "en": "Added 98 entries: 39 direct-WSP papers (including R^3, WISP, WSP versus GRPO, ModelRx, Weight-Space Model Pruning, a real-car driving study, safety and backdoor audits, and critical checks of the *Sparks* edits), 18 weight-centric papers and 11 related foundations such as LoRA, mode connectivity, LoRAcles, Looped Transformers and SEAL, 30 reports and resources. 35 direct papers have full-text evidence records; reports are not peer-reviewed. StratEdit moved to its retitled v2, 19 entries gained their published venue, and the WeightCode links follow the repository's new name. See the [dated review](docs/literature-update-2026-12-22.md).",
-      "zh": "新增 98 条：直接 WSP 论文 39 篇（包括 R^3、WISP、WSP 与 GRPO 的对比、ModelRx、权重空间剪枝、真实车辆驾驶研究、安全与后门审计，以及对 *Sparks* 编辑的批判性复核），权重相关研究 18 篇，相关基础 11 篇（如 LoRA、模式连通性、LoRAcles、Looped Transformers 和 SEAL），报告与资源 30 条。其中 35 篇直接 WSP 论文已依据全文整理实证记录。StratEdit 更新到改名后的 v2，19 条补上正式发表信息，WeightCode 链接改为仓库的新名称。详见[本轮整理](docs/literature-update-2026-12-22.md)。"
+      "en": "Added 99 entries: 39 direct-WSP papers (including R^3, WISP, WSP versus GRPO, ModelRx, Weight-Space Model Pruning, a real-car driving study, safety and backdoor audits, and critical checks of the *Sparks* edits), 18 weight-centric papers and 11 related foundations such as LoRA, mode connectivity, LoRAcles, Looped Transformers and SEAL, 31 reports and resources. 35 direct papers have full-text evidence records; reports are not peer-reviewed. StratEdit moved to its retitled v2, 19 entries gained their published venue, and the WeightCode links follow the repository's new name. See the [dated review](docs/literature-update-2026-12-22.md).",
+      "zh": "新增 99 条：直接 WSP 论文 39 篇（包括 R^3、WISP、WSP 与 GRPO 的对比、ModelRx、权重空间剪枝、真实车辆驾驶研究、安全与后门审计，以及对 *Sparks* 编辑的批判性复核），权重相关研究 18 篇，相关基础 11 篇（如 LoRA、模式连通性、LoRAcles、Looped Transformers 和 SEAL），报告与资源 31 条。其中 35 篇直接 WSP 论文已依据全文整理实证记录。StratEdit 更新到改名后的 v2，19 条补上正式发表信息，WeightCode 链接改为仓库的新名称。详见[本轮整理](docs/literature-update-2026-12-22.md)。"
     },
     {
       "date": "2026-12-15",

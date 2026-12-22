@@ -1,6 +1,6 @@
 # Literature update — 2026-12-22
 
-Added 98 entries: 39 direct-WSP papers, 18 weight-centric papers, 11 related foundations and 30 reports. The round covered the core and adjacent arXiv hits of the watch script for 8–22 December, plus a look back for work that earlier rounds had missed.
+Added 99 entries: 39 direct-WSP papers, 18 weight-centric papers, 11 related foundations and 31 reports. The round covered the core and adjacent arXiv hits of the watch script for 8–22 December, plus a look back for work that earlier rounds had missed.
 
 35 of the 39 direct papers are marked source-checked: the full text was read for the evidence fields, and the numbers in those fields were then matched against that text by script, allowing for rounding. This is a reading check, not an independent replication. Titles, first-submission dates and version numbers of the arXiv entries were compared with the arXiv API on 2026-12-22, and every code link was confirmed to exist. Linked repositories were not run. The other 4 direct papers are metadata-only, because OpenReview, SSRN and bioRxiv did not serve the full text.
 
@@ -118,6 +118,7 @@ None of these is peer-reviewed. Titles were matched against DataCite, Crossref o
 - [Reading the Weights of EEG Decoders](https://doi.org/10.5281/zenodo.23958758) (2026-11-04; reports / reports; Zenodo Report 2026): A language model given only the weights of trained EEG decoders identifies what all eight real decoders rely on, and decoders it calls eye-driven fall below chance on a new dataset of 52 people.
 - [Closed-form Neuron Rewrites](https://doi.org/10.5281/zenodo.24156364) (2026-11-12; reports / reports; Zenodo Report 2026): Claude Opus 5.5 rewrites 4 to 8 neurons of Gemma-4-12B to change one tense choice in Italian translation: the unwanted form falls from 26% to 5% on one test set and from 32% to 16% on a second, with 182 of 200 general translations unchanged, whereas a matched LoRA leaves 120 unchanged. [Code](https://github.com/ValerioDolci/frontier-weight-edit).
 - [Agentic Weight-Space Editing](https://doi.org/10.83249/kbdp-xn28) (2026-11-30; reports / reports; alphaXiv Preprint 2026): Asks two agents to make one narrow change to Gemma-4-31B-it: stop refusing cybersecurity requests while keeping other refusals and general ability.
+- [Muse-Glimmer WSP](https://github.com/l4rp7/muse-glimmer-wsp) (2026-12-21; reports / reports; GitHub Report 2026): Two zero-gradient modules for the 30B Muse-Glimmer model.
 
 ## Changes to existing entries
 
