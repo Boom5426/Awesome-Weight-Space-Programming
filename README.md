@@ -112,7 +112,7 @@ Research directly involving programmatic inspection, construction, or modificati
 
 - **[WSP Initialization for KANs]** `[Kolmogorov-Arnold Networks]` `[Written Initialization]` Initializing Kolmogorov-Arnold Networks by Weight-Space Programming (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.23884)]
 
-- **[ManiCycle]** `[Robot Manipulation]` `[Edit or Retrain]` ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.30834)] [[project](https://manicycle.github.io/)]
+- **[ManiCycle]** `[Robot Manipulation]` `[Edit or Retrain]` ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.30834)] [[project](https://manicycle.github.io/)] [[code](https://github.com/ManiCycle/manicycle)] ![GitHub stars](https://img.shields.io/github/stars/ManiCycle/manicycle.svg?logo=github&label=Stars)
 
 - **[wsp_toolkit]** `[Agent Toolkit]` `[WeightBench]` Weight-Space Programming Needs a Standard Library (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.22773)] [[code](https://github.com/Exorust/wsp-toolkit)] ![GitHub stars](https://img.shields.io/github/stars/Exorust/wsp-toolkit.svg?logo=github&label=Stars)
 

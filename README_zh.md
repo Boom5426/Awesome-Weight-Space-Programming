@@ -115,7 +115,7 @@
 
 - **[WSP Initialization for KANs]** `[Kolmogorov-Arnold 网络]` `[编写式初始化]` Initializing Kolmogorov-Arnold Networks by Weight-Space Programming（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.23884)]
 
-- **[ManiCycle]** `[机器人操作]` `[编辑或再训练]` ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.30834)] [[项目主页](https://manicycle.github.io/)]
+- **[ManiCycle]** `[机器人操作]` `[编辑或再训练]` ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.30834)] [[项目主页](https://manicycle.github.io/)] [[代码](https://github.com/ManiCycle/manicycle)] ![GitHub stars](https://img.shields.io/github/stars/ManiCycle/manicycle.svg?logo=github&label=Stars)
 
 - **[wsp_toolkit]** `[智能体工具包]` `[WeightBench 评测]` Weight-Space Programming Needs a Standard Library（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.22773)] [[代码](https://github.com/Exorust/wsp-toolkit)] ![GitHub stars](https://img.shields.io/github/stars/Exorust/wsp-toolkit.svg?logo=github&label=Stars)
 

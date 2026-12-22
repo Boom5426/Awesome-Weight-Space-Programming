@@ -1582,8 +1582,8 @@
       "source_version": "2612.30834v1",
       "cataloged_on": "2026-12-22",
       "reviewed_on": "2026-12-22",
-      "render_en": "- **[ManiCycle]** `[Robot Manipulation]` `[Edit or Retrain]` ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.30834)] [[project](https://manicycle.github.io/)]",
-      "render_zh": "- **[ManiCycle]** `[机器人操作]` `[编辑或再训练]` ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.30834)] [[项目主页](https://manicycle.github.io/)]",
+      "render_en": "- **[ManiCycle]** `[Robot Manipulation]` `[Edit or Retrain]` ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.30834)] [[project](https://manicycle.github.io/)] [[code](https://github.com/ManiCycle/manicycle)] ![GitHub stars](https://img.shields.io/github/stars/ManiCycle/manicycle.svg?logo=github&label=Stars)",
+      "render_zh": "- **[ManiCycle]** `[机器人操作]` `[编辑或再训练]` ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.30834)] [[项目主页](https://manicycle.github.io/)] [[代码](https://github.com/ManiCycle/manicycle)] ![GitHub stars](https://img.shields.io/github/stars/ManiCycle/manicycle.svg?logo=github&label=Stars)",
       "evidence": {
         "level": "preprint",
         "review": "source_checked",
