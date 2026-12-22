@@ -5,7 +5,7 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 
 本表整理原始来源报告的证据，并非独立复现实验。修复现有功能不等于安装此前缺失的能力。
 
-**Coverage:** 130 direct-WSP papers; 110 source-checked examples; 20 metadata-only entries.
+**Coverage:** 134 direct-WSP papers; 110 source-checked examples; 24 metadata-only entries.
 
 ## Source-checked examples / 已核对来源的案例
 
@@ -1227,6 +1227,10 @@ These entries have bibliographic metadata but their outcomes, controls and reten
 
 | Work | Source type | Verification status |
 | --- | --- | --- |
+| [What Do LLM-Written Weights Add?](https://openreview.net/forum?id=YSli0EYx9X) | manuscript | Metadata only / 未审查结果 |
+| [Label Bias over Visual Evidence](https://openreview.net/forum?id=ulQTu6Vac0) | manuscript | Metadata only / 未审查结果 |
+| [WSP on Biological Sequence Models](https://doi.org/10.64898/2026.12.10.772379) | preprint | Metadata only / 未审查结果 |
+| [WSP in Accounting](https://doi.org/10.2139/ssrn.7753408) | preprint | Metadata only / 未审查结果 |
 | [Unseen Token Editing](https://arxiv.org/abs/2612.17823) | preprint | Metadata only / 未审查结果 |
 | [Sim-to-Real Policy Repair](https://arxiv.org/abs/2612.17806) | preprint | Metadata only / 未审查结果 |
 | [ALTER](https://arxiv.org/abs/2612.16706) | preprint | Metadata only / 未审查结果 |

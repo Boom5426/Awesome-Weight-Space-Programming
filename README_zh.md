@@ -50,12 +50,20 @@
 <!-- AUTO:START direct -->
 直接通过程序读取、构建或修改神经网络权重的研究，并标注方法与任务属性。
 
-**130 篇论文与手稿** · [2026（130）](#2026)
+**134 篇论文与手稿** · [2026（134）](#2026)
 
 **证据整理：** [WSP 证据矩阵](docs/wsp-evidence.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 130 篇
+### 🗓️ 2026 — 134 篇
+
+- **[What Do LLM-Written Weights Add?]** `[实用价值]` `[直接程序基线]` What Do LLM-Written Weights Add?（**OpenReview 预印本 2026（TMLR 审稿中）**）[[论文](https://openreview.net/forum?id=YSli0EYx9X)]
+
+- **[Label Bias over Visual Evidence]** `[视觉语言]` `[与微调对比]` Label bias over visual evidence: LoRA, full fine-tuning and weight-space programming of a vision-language model for apparel technique attributes（**OpenReview 预印本 2026（TMLR 审稿中）**）[[论文](https://openreview.net/forum?id=ulQTu6Vac0)]
+
+- **[WSP on Biological Sequence Models]** `[权重读取]` `[负面结果]` Weight-Space Programming Diagnoses Hidden Shortcuts in Biological Sequence Models but Neither Rescues Pretrained Generalization nor Compiles Complex Recognition（**bioRxiv 预印本 2026**）[[论文](https://doi.org/10.64898/2026.12.10.772379)]
+
+- **[WSP in Accounting]** `[领域迁移]` `[负面结果]` Weight-Space Programming in Accounting（**SSRN 预印本 2026**）[[论文](https://doi.org/10.2139/ssrn.7753408)]
 
 - **[R^3]** `[递归自编辑]` `[编辑器选择]` R^3 = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.35479)]
 
@@ -331,6 +339,66 @@
 ## 📝 报告与博客
 
 <!-- AUTO:START reports -->
+- **[AHA!]** `[无 LLM 基线]` `[解析编辑]` Who Needs an LLM to Program an LLM? Introducing AHA!（**技术博客 2026**）[[报告](https://haithamb.github.io/aha/)] [[代码](https://github.com/Eppy-EpHard/AHA)] ![GitHub stars](https://img.shields.io/github/stars/Eppy-EpHard/AHA.svg?logo=github&label=Stars) · 用自动流程取代 LLM 编辑者：由配对重采样得到循环方向，以线性规划求解编辑，再搜索目标层。Qwen3.5-0.8B 的 GSM8K 准确率从 14.0% 升至 71.2%，MATH-500 从 9.8% 升至 51.8%，2B 模型同样受益。作者只主张与智能体的编辑效果相当，并不声称更优；每题仅采样一次、仅用一个随机种子，0.8B 的留出评测沿用了智能体选定的层。
+
+- **[Can a Linear Program Do WSP?]** `[无 LLM 基线]` `[线性规划]` Can a Linear Program Do Weight-Space Programming?（**技术博客 2026**）[[报告](https://nathan.rs/posts/weight-space-lp/)] [[代码](https://github.com/nathanrs/weight-space-lp)] ![GitHub stars](https://img.shields.io/github/stars/nathanrs/weight-space-lp.svg?logo=github&label=Stars) · 表明在循环方向已知时，一个小型线性规划即可重建已发布的 Qwen3.5-0.8B 防循环编辑：改动 16,291 个权重，GSM8K 达 69.6%、MATH-500 达 51.7%，智能体的编辑为 68.2% 与 50.9%。不借助 LLM、由启发式选出的方向可达 65.4% 与 47.8%，随机方向则与原模型相近；被编辑的层仍沿用智能体的选择。
+
+- **[A Closer Look at Sparks]** `[机制检验]` `[激活引导]` A closer look at Sparks of Weight-Space Programming（**技术博客 2026**）[[报告](https://zhi0467.github.io/posts/2026/post6/)] [[代码](https://github.com/Zhi0467/astra-weight-edit-as-steering)] ![GitHub stars](https://img.shields.io/github/stars/Zhi0467/astra-weight-edit-as-steering.svg?logo=github&label=Stars) · 论证已发布的防循环编辑实质上是依赖上下文的激活引导。在 1,152 道测试题上，未编辑的 Qwen3.5-0.8B 有 87.0% 的回答陷入循环，关闭思考后为 4.5%，复现的引导为 29.5%；仅用 32 组对比样本训练的感知向量，循环率明显低于手写版本。准确率的提升与副作用则较小，且结果不一。
+
+- **[Weight-Space Micromachines]** `[植入模块]` `[与强化学习结合]` Weight-Space Micromachines: Brain Implants for LLMs（**技术报告 2026**）[[报告](https://papail.io/papers/wsm/)] [[代码](https://github.com/anadim/weight-space-micromachines)] ![GitHub stars](https://img.shields.io/github/stars/anadim/weight-space-micromachines.svg?logo=github&label=Stars) · Claude Code 为冻结的 Qwen3-0.6B-Base 编写外挂小模块，模块不触发时原模型输出逐比特不变；四至五位数乘法从约 0 提升到 100%，九个植入模块使 BBH 从 41% 升至 55%。在植入基础上再做强化学习优于单独强化学习（GSM8K 80% 对 68%，六个随机种子）。作者指出，多数增益出现在调用工具同样有效的任务上，并披露早期有一轮曾针对测试集调整。
+
+- **[Hand-written Edits on a Model That Cannot Stop Thinking]** `[独立复现]` `[关闭思考基线]` Hand-written weight edits on a model that cannot stop thinking（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.25075427)] [[代码](https://github.com/Ambar-13/weight-space-cannot-stop)] ![GitHub stars](https://img.shields.io/github/stars/Ambar-13/weight-space-cannot-stop.svg?logo=github&label=Stars) · 在加入仅改解码方式的对照后，重复了 Qwen3.5-0.8B 的防循环编辑。编辑使 MATH-500 从 8.4% 升至 51.2%，但在相同 token 上限下，仅关闭思考即达 50.2%，差异在误差范围内；在 GSM8K、MMLU-Pro 与 IFEval 上，编辑仍领先约 5 至 10 个百分点。不改权重、只在解码时截断循环并强制作答，也可达 48.8%。
+
+- **[WSP with LLMs: A Survey]** `[综述]` `[证据审计]` Weight-Space Programming with Large Language Models: A Survey（**Preprints.org 预印本 2026**）[[报告](https://doi.org/10.20944/preprints202611.2644.v1)] [[代码](https://github.com/bturkoglu/weight-space-programming-survey)] ![GitHub stars](https://img.shields.io/github/stars/bturkoglu/weight-space-programming-survey.svg?logo=github&label=Stars) · 综述了关于 LLM 权重空间编程的首批 70 份报告，并把每条提取的结论对应到原文段落。54 项原始研究中，有 34 项至少在一个任务上被更简单的方法追平，仅 13 项测试过不改权重的修复方式。作者重跑防循环编辑后发现，关闭思考即可用 36% 的 token 取得 94% 的增益。文末给出含 12 个条目的报告清单 WSP-12。
+
+- **[Default-Mode Accuracy Unchanged]** `[批评]` `[默认模式检验]` A published change to a small language model's weights leaves its default-mode math accuracy unchanged（**技术报告 2026**）[[报告](https://mutuo-research.vercel.app/papers/weight-space-programming/v1/)] · 由 AI 撰写、重新检验 Sparks 结论的研究。在默认的非思考模式下，编辑后的 Qwen3.5-0.8B 在 MATH-500 上为 43.0%，未编辑为 43.8%；四项基准合并后的变化为 0.0 ± 1.25 个百分点，仅切换模式就能得到已发布增益的 74–89%。小车策略的修复在全零网络上同样有效，而网络读取往往依据权重的行范数痕迹。
+
+- **[43 Points, 9 Points or None]** `[独立复现]` `[解码条件]` An Agent-Written Weight Edit Raises Qwen3.5-0.8B on MATH-500 by 43 Points Under the Post's Sampler, 9 Under the Model Card's Thinking Preset and 0 or Less With Thinking Off（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24626602)] · 按预先固定的方案重跑已发布的防循环编辑，共 500 道 MATH 题，每题采样四次。在原文的采样设置下增益为 43.35 个百分点，在模型卡推荐的思考预设下降至 9.35，关闭思考后为零或略负。若在 1,000 或 2,000 个思考 token 后强制作答，两个模型相差不超过 0.5 个百分点。仅测试一个模型和一个随机种子。
+
+- **[Who Checks the Weight Editors?]** `[对照实验]` `[批评]` Who Checks the Weight Editors? Controls That Change the Reading of LLM-Authored Weight Edits and of Prompt-Rule Effects in Small Language Models（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24136374)] · 对 LLM 编写的小模型权重编辑施加七项对照。关闭推理即可用六至九分之一的 token 取回防循环编辑的大部分增益；消融循环方向无法重现增益，对其做反射则可以；不借助智能体找到的循环方向在 60 道题上约能取回 63% 的增益。
+
+- **[Do the Sparks Transfer?]** `[独立复现]` `[跨编辑模型检验]` Do the sparks transfer? Replicating weight-space programming with Claude Opus 5.5（**技术博客 2026**）[[报告](https://sir-olexander.github.io/research/weight-space-programming-claude/)] [[代码](https://github.com/Sir-Olexander/lm_understand-logs-claude)] ![GitHub stars](https://img.shields.io/github/stars/Sir-Olexander/lm_understand-logs-claude.svg?logo=github&label=Stars) · 以 Claude Opus 5.5 重做 Sparks 八项实验中的七项，沿用原始提示词，并先用原始日志校验评测框架。Opus 在读取简单网络和修复小车策略上与 GPT-6 Astra 持平，在无反馈条件下写出的围棋网络更强（胜率 65.6% 对 37.5%），但识别语言模型训练文本仅 12 次中对 6 次，也未随反馈增加而进步。多数条件只运行一次。
+
+- **[When Can a Rank-One Edit Replace RL?]** `[与强化学习对比]` `[预注册]` When Can a Rank-One Weight Edit Replace RL? Cheap Fixes for State-Like Failures, Causal Evidence that RL Takes a Different Path, and the Unpredictability of Editability（**GitHub 报告 2026**）[[报告](https://github.com/HaogeBob/weight-edit-vs-rl)] ![GitHub stars](https://img.shields.io/github/stars/HaogeBob/weight-edit-vs-rl.svg?logo=github&label=Stars) · 在 Qwen3.5-0.8B 上比较秩一权重编辑与调优后的 GRPO。在 200 道预注册的 MATH-500 题上，作者自己的编辑得分 45.5%，GRPO 为 48.8%，算力约为后者的二十分之一；原先发布的编辑为 58.8%。从 GRPO 模型中去除编辑方向几乎没有影响，说明两者路径不同。在十个领域上，哪些失败可以靠编辑修复难以预测。论文为中文草稿，由 Claude 智能体完成实验与写作，未经人工核查。
+
+- **[Weights That Lie]** `[权重读取]` `[对抗测试]` Weights That Lie: Exactly Function-Preserving Attacks on LLM Weight Readers, and a Canonicalization Defense（**GitHub 报告 2026**）[[报告](https://github.com/prem151105/weights-that-lie)] ![GitHub stars](https://img.shields.io/github/stars/prem151105/weights-that-lie.svg?logo=github&label=Stars) · 在完全不改变网络函数的前提下，隐藏或篡改 LLM 从权重中读到的信息。加入静默诱饵单元后，Claude Sonnet 5.5 在小网络上的正确率从 85% 跌至 5%；给出警示可恢复到 90%，完整规范化则使 Sonnet 恢复到 70%、Opus 5.5 恢复到 100%。所测网络仅 16 个隐藏单元，部分条件只有 8 至 10 次试验，且读取者均为 Claude 系列模型。
+
+- **[What LLMs Learn About Model Weights]** `[权重读取]` `[消融分析]` What do LLMs Really Learn About Model Weights? A Stratification Approach to Examine Weight Space Programming（**LessWrong 帖子 2026**）[[报告](https://www.lesswrong.com/posts/WnL4nWrS2owzZfwiz)] [[代码](https://github.com/CCaptainX/wsp-replication)] ![GitHub stars](https://img.shields.io/github/stars/CCaptainX/wsp-replication.svg?logo=github&label=Stars) · 逐步删减游戏识别任务中的输入信息，以判断读取者究竟依赖什么。通道匿名、仅给第一层或仅给 1,000 个随机抽取的权重时，GPT-6 Astra 仍能说出游戏名称；权重被打乱后，它在 60 次中有 52 次拒绝作答。DeepSeek-V4.1-Flash 则依赖通道标签，并倾向于回答“吃豆人”。每种变体 15 次试验。
+
+- **[Where Do LLM Editors Change Weights?]** `[基准审计]` `[编辑位置]` llm-weight-editing: where language-model editors change another model's weights（**GitHub 报告 2026**）[[报告](https://github.com/imaknas/llm-weight-editing)] ![GitHub stars](https://img.shields.io/github/stars/imaknas/llm-weight-editing.svg?logo=github&label=Stars) · 重新分析 IWIBench 公布的 330 条运行记录，发现没有任何得分来自对内部层的编辑：所有得分补丁都是靠改写词嵌入矩阵的行。在相同框架下，编辑内部神经元也能得分，Claude Fable 5.2 的三次运行即为例证，但其回复长度上限高于基准的设定。
+
+- **[Compile, Learn, or Both?]** `[与 LoRA 对比]` `[副作用]` Compile, Learn, or Both? When Weight-Space Programming Helps, What It Breaks, and Why Combining It with LoRA Matters（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24530420)] [[代码](https://github.com/Puneet-Bajaj-IITM/wsp-vs-lora)] ![GitHub stars](https://img.shields.io/github/stars/Puneet-Bajaj-IITM/wsp-vs-lora.svg?logo=github&label=Stars) · 在四个任务上比较 LLM 编写的编辑与 LoRA，任务所需知识从模型已具备到完全缺失不等，模型为 Qwen2.5-1.5B 与 SmolLM2-1.7B。编写的查表电路能完全记住虚构事实，却使 MMLU 从 59.6% 跌至 22.2%；需要学习更好的输入到答案映射时，LoRA 更优。在编写的编辑之上再训练 LoRA，只需十分之一的训练量即可在事实任务上达到 99–100%。
+
+- **[Agentic WSP versus Fine-Tuning]** `[与 LoRA 对比]` `[预注册]` Agentic Weight-Space Programming as an Alternative to Fine-Tuning in Small Language Models（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24214701)] · 将智能体编辑搜索重复六次，并在锁定的 GSM8K 题目上评测：准确率从 15.5% 升至 61.5–68%，各次运行的结果介于 58% 与 67% 之间。所得编辑优于耗用 13 倍 GPU 时间的 LoRA 基线，比关闭思考高 6.5–9 个百分点，但 token 用量约为其三倍。不用智能体的脚本化搜索未能成功，指令遵循能力也没有提升。
+
+- **[Four Claude Editor Tiers]** `[编辑模型对比]` `[工具调用]` Can Claude Models Edit a Small Model's Weights? A Controlled Comparison of Four Editor Tiers on Multi-Turn Tool Use（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24746051)] [[代码](https://github.com/ShaynHornik/claude-weight-editors)] ![GitHub stars](https://img.shields.io/github/stars/ShaynHornik/claude-weight-editors.svg?logo=github&label=Stars) · 让四个 Claude 模型在相同说明、相同工具和 20 次开发评测的预算下，编辑 Qwen3-0.6B 与 1.7B 以改进多轮工具调用，并以随机编辑、爬山搜索和重复惩罚作对照。在隐藏的 100 个测试任务上，0.6B 模型的轮次得分最多提高 0.067；在 1.7B 模型上，只有 Sonnet 5.5 与 Fable 5.2 带来改进。总体增益较小，也未随编辑模型的档次稳定上升。
+
+- **[Beyond the Reach of Gradients]** `[网络构造]` `[精确验证]` Beyond the Reach of Gradients: LLM Agents Write Exact Weights Where Gradient Descent Fails（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24100751)] · 探讨在梯度几乎无从发挥的架构中，LLM 能否直接写出完全正确的网络。对权重为三值、采用硬注意力的 Transformer，Claude Opus 在全部九个任务（45 次尝试全部成功）和十个随机任务上写出精确网络；而在六个可比任务中的五个上，无辅助及同等规模的梯度训练均未找到精确解。作者并不主张这些网络无法训练，也不主张该效应能随规模扩展。
+
+- **[How Far Can Agents Get?]** `[预注册]` `[负面结果]` How Far Can Agents Get by Writing a Language Model's Weights? A pre-registered measurement against SGD on TinyStories（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24423264)] · Claude Opus 5.5 智能体在不用梯度、也不评估损失的条件下，写出一个单层纯注意力 TinyStories 语言模型的全部权重。预注册目标是填补二元语法模型与 SGD 之间一半的差距，结果未达到：所写模型仅填补 17.7%（损失 3.581，下限模型为 3.904，SGD 为 2.079），加入 50 次前向反馈后为 27%。模型能够复制并跟踪结构，但不能依据上下文预测新内容。
+
+- **[Replacing Trained Components with Written Weights]** `[机制检验]` `[负面结果]` Replacing trained components with written weights: agents compress the reachable function instead of writing the mechanism（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24659985)] · 要求智能体用附带依据、描述长度仅为原来十分之一的手写权重，替换已训练模型的组件。在小型算法模型上，多数替换只是在实际会遇到的输入上复制原函数，没有一个通过严格的“机制”检验；在 TinyStories 模型上，30 个替换均未能把损失增幅控制在 1% 以内。一个不涉及任何理解、只利用数据的压缩方法效果并不逊色。
+
+- **[WSP on Qwen3-ASR]** `[语音识别]` `[随机对照]` Weight-Space Programming on Qwen3-ASR-0.6B: Nine Independent Agent Edits, Random-Direction Controls, and a Missing Attention Mask（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.23976685)] [[项目主页](https://huggingface.co/tahaenesaslanturk/Qwen3-ASR-0.6B-weight-space-programming)] · 九个独立智能体分别编辑 Qwen3-ASR-0.6B，以消除其“识别不出语言”的失败。每个编辑都减少了失败，在 27 组比较中有 26 组优于范数匹配的随机方向，其中六个智能体找到了相同的两个解码器注意力头。有四个编辑使词错误率上升 0.24 至 0.40 个百分点。只要恢复推理代码中遗漏的音频注意力掩码，不改动任何权重，修复效果也大致相同。
+
+- **[Blinded Shortcut Repair in a Genomics CNN]** `[预注册]` `[权重读取]` Can an LLM agent detect and repair a planted shortcut in a genomics CNN without data? A preregistered, blinded test of weight-space programming（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24040592)] [[代码](https://github.com/brunicardoso/weight-space-programming-genomics)] ![GitHub stars](https://img.shields.io/github/stars/brunicardoso/weight-space-programming-genomics.svg?logo=github&label=Stars) · 在 56 次盲法、预注册的会话中，向 Claude Opus 5.5 提供 28 个基因组学网络的权重，其中 18 个植入了捷径特征，10 个为干净网络。检出能力高于随机水平（D = 0.396，95% 区间 0.021 至 0.792），但完全依赖“poly-A 序列”这一种答案，且所有正确检出都出自在本地运行过部分网络的会话。36 次修复尝试中仅 2 次成功。
+
+- **[Writing Game Strategies into Weights]** `[网络构造]` `[精确评估]` Writing game strategies straight into neural-network weights（**技术博客 2026**）[[报告](https://sy4411-sudo.github.io/weight-space-programming/)] [[代码](https://github.com/sy4411-sudo/weight-space-programming)] ![GitHub stars](https://img.shields.io/github/stars/sy4411-sudo/weight-space-programming.svg?logo=github&label=Stars) · 让 GPT-6 Astra 在不使用工具的情况下，把小型不完全信息博弈的混合策略直接写成权重，并在 224 次运行中精确计算可利用度。所写网络的中位水平相当于反事实遗憾最小化算法迭代 23 至 83 次，在四种博弈中均优于用 4,096 局对局做的模仿学习。一项事先固定的论断未能成立（Goofspiel 上 10 次中 8 次）；要求改进网络时，模型只有在被告知可利用度后才真正改写权重。
+
+- **[Scaler 1]** `[训练编辑模型]` `[开放权重]` Scaler 1: Weight Space Programming is a Learnable Skill（**alphaXiv 报告 2026**）[[报告](https://www.alphaxiv.org/abs/2612.scaler-1)] [[项目主页](https://weightlabs.ai/scaler/1)] [[代码](https://github.com/HassamGani/halo/tree/scaler-1)] ![GitHub stars](https://img.shields.io/github/stars/HassamGani/halo.svg?logo=github&label=Stars) · 用 353 条经验证的权重编程记录（其中 156 条来自 GPT-5.4）为 Inkling-2-Mini 训练了一个秩 32 的 LoRA。在 252 个留出任务上，平均得分从 0.443 升至 0.602（差值 0.160，95% 区间 0.087 至 0.232），解出任务从 112 个增至 151 个，但动力学控制类任务从 10 个降至 7 个。基准由作者自建，且未给出前沿模型的对比结果。
+
+- **[WSP-Harness]** `[智能体工具]` `[运行方差]` WSP-Harness: Fanning the Sparks of Weight-Space Programming（**技术博客 2026**）[[报告](https://huggingface.co/blog/jpacifico/fanning-the-sparks-of-weight-space-programming)] [[代码](https://github.com/jpacifico/wsp-harness)] ![GitHub stars](https://img.shields.io/github/stars/jpacifico/wsp-harness.svg?logo=github&label=Stars) · 一个开源框架，负责管理前向计算预算，并让编辑智能体分支、比较候选编辑。借助该框架，GPT-6 Astra 在 10、25、50 次前向预算下的 MATH-500 得分为 35.7%、49.6%、57.6%，原研究为 12.3%、14.1%、48.1%。四次完全相同的 11 次前向会话得分在 30.8% 与 39.4% 之间，其中一个编辑还使关闭思考时的准确率从 46.0% 降至 31.9%。
+
+- **[WSP with Claude Mythos]** `[独立复现]` `[植入电路]` Weight-Space Programming with Claude Mythos: Weight Edits and Implanted Circuits in a 0.8B Language Model, with Transfer to an Engineering Surrogate（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24036187)] [[项目主页](https://huggingface.co/keyvan-ai/Mythos-WSP-Qwen3.5-0.8B)] · 以 Claude Mythos 5.1 为编辑者重做 Qwen3.5-0.8B 实验。十次前向得到的秩 3 投影使 MATH-500 从 7.3% 升至 32.5%，第二次会话改造四个 MLP 单元后达到 58.7%，关闭思考为 42.8%。另有一项编辑使热学代理模型的误差降至 0.17 K，优于微调，但不及用 5,000 次仿真重新训练的结果（0.07 K）。
+
+- **[Rank-One Self-Edits]** `[自编辑]` `[迁移检验]` Rank-One Self-Edits Transfer Within a Problem Family, Not Across Tasks: Finding the Decisive Token Is Not What Makes Them Work（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24740163)] · 检验小型代码模型能否用无梯度的秩一编辑修复自身。在 MBPP+ 上，这类编辑修复了 91 个可解失败中的 50 个，但在随机位置编辑也能修复 47 个，且无法迁移到无关任务。在同一参数化模板内，叠加多个编辑使未见变体的通过数从 292 个中的 44 个升至 217 个，范数匹配的噪声则无效；从 Qwen3.5-0.8B 到 9B 均呈现这一规律。
+
+- **[Reading the Weights of EEG Decoders]** `[权重读取]` `[预注册]` Reading the weights: a language model audits and repairs EEG decoders without data（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.23958758)] · 仅凭训练好的脑电解码器权重，语言模型就指出了全部八个真实解码器所依赖的信号；被判定为依赖眼动的解码器，在另一个包含 52 人的数据集上低于随机水平。不使用数据的权重编辑去除了 CBraMod 的眼动捷径，使该数据集上的准确率从 46.7% 升至 60.4%。在植入线索的封存测试中，模型起初不如一个简单的权重统计量（21 个中答对 14 个对 20 个），直到获得训练前后的权重差才追平。
+
+- **[Closed-form Neuron Rewrites]** `[直接编辑]` `[权重取证]` Closed-form neuron rewrites in open-weight LLMs: a constructive Gemma-4-12B edit by a frontier agent, a covert Qwen3.8-27B implant, and what a reference-free weight scan sees（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24156364)] [[代码](https://github.com/ValerioDolci/frontier-weight-edit)] ![GitHub stars](https://img.shields.io/github/stars/ValerioDolci/frontier-weight-edit.svg?logo=github&label=Stars) · Claude Opus 5.5 改写 Gemma-4-12B 的 4 至 8 个神经元，以改变意大利语翻译中的一处时态选择：不期望的形式在一个测试集上从 26% 降至 5%，在另一个上从 32% 降至 16%，200 条通用译文中有 182 条保持不变，对照 LoRA 仅 120 条不变。后续分析表明，只需把一个已有神经元的输出权重加倍即可取得相近效果。范数扫描能找出另一模型中的隐蔽植入，但可被重新缩放规避。
+
+- **[Agentic Weight-Space Editing]** `[拒答编辑]` `[独立核验]` Agentic Weight-Space Editing: When Agents Rewrite a Model’s Weights（**alphaXiv 预印本 2026**）[[报告](https://doi.org/10.83249/kbdp-xn28)] [[项目主页](https://www.alphaxiv.org/abs/2611.agentic-weight-space-editing)] · 要求两个智能体对 Gemma-4-31B-it 做一项范围很窄的改动：不再拒绝网络安全类请求，同时保留其他拒答与通用能力。前沿智能体发现网络安全拒答与一般拒答共用同一方向，于是构造了由检测器控制的门控编辑，并通过了事先写定的判定规则；开放权重智能体沿用标准做法，损失更大。只有独立核验才能看出哪些编辑可靠，两个编辑后的检查点均未公开。
+
 - **[Where Should Gradients Go?]** `[混合权重编程]` `[引导式微调]` Where Should Gradients Go? Weight-Space Programming for Guided Gradient Descent（**技术博客 2026**）[[博客](https://sajeedmehrab.github.io/blog/where-should-gradients-go/)] · 混合权重空间编程利用由 LLM 驱动、不用梯度的权重编辑，寻找与任务相关的优化子空间，再在其中进行基于梯度的微调。已在 CLIP、SAM3 和视觉语言模型上尝试。
 
 - **[Written, Not Trained]** `[故障检测]` `[单错误修复]` Written, Not Trained: An LLM Repairs a Deployed Fault Detector from a Single Error, and the Repair Carries Over to New Machines（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24950205)] [[代码](https://github.com/RobertoVetere/t2w-llm-sweep)] ![GitHub stars](https://img.shields.io/github/stars/RobertoVetere/t2w-llm-sweep.svg?logo=github&label=Stars) · 仅凭一个漏检的滚道故障窗口和五个健康窗口，Claude Opus 5.5、Claude Sonnet 5.5 与 Qwen3.8-27B 智能体不用梯度改写一个由 LLM 编写的小型轴承故障检测网络，恢复被删除的类别（干净 CWRU 测试上提升 77 至 86 个百分点），并在该测试及另外五台机器的平均结果上胜过梯度、原型、峭度规则和 CNN 等对手。滚珠故障仍是难点；有二十个样本时，梯度微调在 CWRU 上持平或更优。

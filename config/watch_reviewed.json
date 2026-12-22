@@ -252,6 +252,1189 @@
       "reviewed_at": "2026-12-22",
       "decision": "deferred",
       "reason": "Survey published in TMLR in 2026; belongs in resources rather than a weight-centric track."
+    },
+    {
+      "source": "zenodo",
+      "id": "25061157",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Companion data of 25075427, which is included."
+    },
+    {
+      "source": "zenodo",
+      "id": "25061156",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Concept record of 25061157, the companion data of 25075427."
+    },
+    {
+      "source": "zenodo",
+      "id": "25435919",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Now on arXiv as 2612.35476, which the arXiv pass includes."
+    },
+    {
+      "source": "zenodo",
+      "id": "25392967",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Machine-checked proofs for two fixed weight tables (Dyck-1 and a binary adder) without an LLM-editing experiment; reconsider with a larger verified network or an editing study."
+    },
+    {
+      "source": "zenodo",
+      "id": "25206118",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Early-stage narrative review; superseded by the larger survey with traceable claims (preprints202611.2644), and its repository is empty."
+    },
+    {
+      "source": "zenodo",
+      "id": "25068828",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Software and data of arXiv 2612.26234, which the arXiv pass includes."
+    },
+    {
+      "source": "zenodo",
+      "id": "25509026",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Interesting blind reading result, but the record has no attached manuscript; reconsider when a PDF or arXiv version is posted."
+    },
+    {
+      "source": "zenodo",
+      "id": "24286137",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Zenodo copy of catalogued arXiv 2611.21432."
+    },
+    {
+      "source": "zenodo",
+      "id": "24377675",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Dataset of catalogued arXiv 2611.27079."
+    },
+    {
+      "source": "zenodo",
+      "id": "24232319",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Presentation slides without a description or an experiment."
+    },
+    {
+      "source": "zenodo",
+      "id": "23989733",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Scenario essay without a weight-editing experiment."
+    },
+    {
+      "source": "zenodo",
+      "id": "25364140",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Monograph whose new numerical study is synthetic; earlier runs are only re-analysed."
+    },
+    {
+      "source": "zenodo",
+      "id": "25363668",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Illustrated book; its two Qwen3-4B edits lowered held-out arithmetic accuracy and there is no external baseline."
+    },
+    {
+      "source": "zenodo",
+      "id": "24359042",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Earlier version of the series decided under 25363668 and 25364140."
+    },
+    {
+      "source": "zenodo",
+      "id": "24321937",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Earlier version of the series decided under 25363668 and 25364140."
+    },
+    {
+      "source": "zenodo",
+      "id": "24570919",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Already catalogued as installed-not-trained."
+    },
+    {
+      "source": "zenodo",
+      "id": "24762478",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Software record of the project already catalogued as written-not-trained, whose summary covers the twenty-case result."
+    },
+    {
+      "source": "zenodo",
+      "id": "24713966",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Earlier version of 24762478, the software record of catalogued written-not-trained."
+    },
+    {
+      "source": "zenodo",
+      "id": "24398164",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "The catalog already lists this work as sgne-cc-v2-deepseek-r1."
+    },
+    {
+      "source": "zenodo",
+      "id": "24706651",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Release and benchmark record of a quantized model; the anti-loop edit has no separate control in the description."
+    },
+    {
+      "source": "zenodo",
+      "id": "24443543",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Replication on 50 to 100 problems whose comparison with thinking off is inconclusive (95% interval -16.3 to +2.3); reconsider with a larger audit-task test."
+    },
+    {
+      "source": "zenodo",
+      "id": "24540642",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Good question, but one run per condition (118, 109 and 98 of 128); reconsider with repeated runs."
+    },
+    {
+      "source": "zenodo",
+      "id": "24422781",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Another replication of the anti-loop edit, scored on 384 practice problems; reconsider with a standard held-out test."
+    },
+    {
+      "source": "zenodo",
+      "id": "24492836",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Closed-form transfer from a sibling model; the role of an LLM editor is unclear and only the description was read."
+    },
+    {
+      "source": "zenodo",
+      "id": "24652968",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Careful holdout tests, but a closed-form architecture repair whose edit fails on an unseen checkpoint; not an LLM-editor study. Consider for the related group after reading the paper."
+    },
+    {
+      "source": "zenodo",
+      "id": "24715944",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "One-step gradient-based update without an LLM editor; outside direct weight-space programming. Reconsider for the related editing section."
+    },
+    {
+      "source": "zenodo",
+      "id": "24544499",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Concept-grafting toolkit with author-run checks only and one star; reconsider with an independent evaluation."
+    },
+    {
+      "source": "zenodo",
+      "id": "25129951",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Supervised closed-form correction tested on 48 requests from a few task families."
+    },
+    {
+      "source": "zenodo",
+      "id": "25171756",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Theory of composing edits on a finite prediction table; no LLM editor and no model-scale test in the description."
+    },
+    {
+      "source": "zenodo",
+      "id": "25182237",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Artifact of an article that was not found; reconsider when the article is available."
+    },
+    {
+      "source": "zenodo",
+      "id": "24062698",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Useful negative result, but weight edits are only pilot screens in a study about verifying agents."
+    },
+    {
+      "source": "zenodo",
+      "id": "25454630",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Changes how attention is computed and leaves every weight unchanged."
+    },
+    {
+      "source": "zenodo",
+      "id": "24904206",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "The files are under embargo until December 2027."
+    },
+    {
+      "source": "zenodo",
+      "id": "24238478",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Preregistered test that ended inconclusive because every reader was weak at the task."
+    },
+    {
+      "source": "zenodo",
+      "id": "24237139",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "The record has no description and its files could not be opened, so it was not reviewed. Same author as three included reports; check it when Zenodo is reachable."
+    },
+    {
+      "source": "zenodo",
+      "id": "24486128",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Seven stored notes in one run, with no comparison against retrieval or fine-tuning in the description."
+    },
+    {
+      "source": "zenodo",
+      "id": "24241118",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Closed-form pruning repair with a sealed test of 24 prompts and no LLM editor."
+    },
+    {
+      "source": "zenodo",
+      "id": "24168084",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Compiled MLP branches for several model types; no independent baseline seen in the description."
+    },
+    {
+      "source": "zenodo",
+      "id": "24040671",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Weight-space safety repair without an LLM editor; consider for the related editing section after a full read."
+    },
+    {
+      "source": "zenodo",
+      "id": "24746618",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Same project as 24746619, already deferred because its own two-model gate failed."
+    },
+    {
+      "source": "zenodo",
+      "id": "25371069",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Method for mapping which edits preserve predictions; a candidate for the weight-centric structure section after a full read."
+    },
+    {
+      "source": "zenodo",
+      "id": "25328151",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Dataset about a gated activation intervention, not a weight edit."
+    },
+    {
+      "source": "zenodo",
+      "id": "25108733",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Only a commitment manifest is public; the manuscript is kept private."
+    },
+    {
+      "source": "zenodo",
+      "id": "24845154",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Mainly quantization and runtime engineering for a laptop; the software record is 24843949."
+    },
+    {
+      "source": "zenodo",
+      "id": "24843949",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Software record of 24845154."
+    },
+    {
+      "source": "zenodo",
+      "id": "23909303",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Code and data of a submitted paper that is not public yet; the edits are not written by an LLM."
+    },
+    {
+      "source": "zenodo",
+      "id": "24461266",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Proof collection without a readable paper in the record."
+    },
+    {
+      "source": "zenodo",
+      "id": "24344117",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Reporting format with no sign of outside use; reconsider for resources if other studies adopt it."
+    },
+    {
+      "source": "zenodo",
+      "id": "24654063",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Review essay without a new experiment."
+    },
+    {
+      "source": "zenodo",
+      "id": "25010128",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "The record gives a title and a speed claim only."
+    },
+    {
+      "source": "zenodo",
+      "id": "24566714",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Trained hypernetwork; consider for weight-centric generation after a full read."
+    },
+    {
+      "source": "zenodo",
+      "id": "24576010",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Knowledge injection through one model's embedding gate, without an LLM editor; only the description was read."
+    },
+    {
+      "source": "zenodo",
+      "id": "24526959",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Vendor specification snapshot without a controlled evaluation."
+    },
+    {
+      "source": "zenodo",
+      "id": "24673364",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Compiles optimization problems into transformer weights; a candidate for neural compilation after a full read."
+    },
+    {
+      "source": "zenodo",
+      "id": "23957194",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Version-control tool for weight patches with no sign of outside use."
+    },
+    {
+      "source": "zenodo",
+      "id": "24542441",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Extension of the HiveMind system design already excluded under 24682681."
+    },
+    {
+      "source": "zenodo",
+      "id": "24671082",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Same project as 24915405, already deferred until the manuscript is posted."
+    },
+    {
+      "source": "zenodo",
+      "id": "24638586",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Same project as 24915405, already deferred until the manuscript is posted."
+    },
+    {
+      "source": "zenodo",
+      "id": "24047726",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "All ten cells sit at chance with 24 items each, so the result says little beyond the two small models tested."
+    },
+    {
+      "source": "zenodo",
+      "id": "23958069",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "No method or result in the description."
+    },
+    {
+      "source": "zenodo",
+      "id": "23955394",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "The record has no description and was not reviewed."
+    },
+    {
+      "source": "zenodo",
+      "id": "25323782",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Model release without a controlled evaluation of the weight edit."
+    },
+    {
+      "source": "zenodo",
+      "id": "25140484",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Model release without a controlled evaluation of the weight edit."
+    },
+    {
+      "source": "zenodo",
+      "id": "24128861",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Self-reported embedding scheme without an outside baseline in the description."
+    },
+    {
+      "source": "github",
+      "id": "l4rp7/muse-glimmer-wsp",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "The weight-error gain is small (5.9% lower INT4 weight MSE), the behavioural edit is tested on 12 prompts with one seed (10 of 12 against 9 of 12), and there is no LLM editor or independent baseline; reconsider with a held-out multi-seed task evaluation."
+    },
+    {
+      "source": "github",
+      "id": "l4rp7/chimera-forge",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Other projects by the author of issue 30; model merging, quantized inference or caching without a controlled weight-programming result."
+    },
+    {
+      "source": "github",
+      "id": "l4rp7/pfrt_apex_3b",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Other projects by the author of issue 30; model merging, quantized inference or caching without a controlled weight-programming result."
+    },
+    {
+      "source": "github",
+      "id": "l4rp7/hybrid-blend",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Other projects by the author of issue 30; model merging, quantized inference or caching without a controlled weight-programming result."
+    },
+    {
+      "source": "github",
+      "id": "Keven-Crick/certified-iwsp-e2m1-lean4",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Code of Zenodo 25392967; see that record."
+    },
+    {
+      "source": "github",
+      "id": "PilferedParrot/certwsp",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Lean-verified written networks with sparsity-matched pruned baselines, released in one hour with no outside use; reconsider with a paper."
+    },
+    {
+      "source": "github",
+      "id": "ezafrir/verified-weight-space-programming",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Verification of written networks without a paper or outside use yet."
+    },
+    {
+      "source": "github",
+      "id": "RyanLin5967/wsp-chess",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Chess demo whose rating is self-reported and not checked independently."
+    },
+    {
+      "source": "github",
+      "id": "promptadvisers/weight-space-programming-arena",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo comparison of editors with one run each."
+    },
+    {
+      "source": "github",
+      "id": "tomcburkart/weight-space-programming-physics-models",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Physics models written in closed form beat trained operators in the author's own test, but the write-up link is a placeholder; reconsider when the report is public."
+    },
+    {
+      "source": "github",
+      "id": "whit3rabbit/qwen4-weight-lab",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Reports 18.5% fewer tokens on 48 problems; the sample is too small to judge accuracy."
+    },
+    {
+      "source": "github",
+      "id": "levenluo/weight-space-programming-reproduction",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "The MATH-500 replay agrees with other replications (+42.75 points) and all three independent car edits failed; a useful record, but the included replications cover more."
+    },
+    {
+      "source": "github",
+      "id": "vasanthsreeram/weight-space-lfm",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Gain of 5.8 points with a standard error of 3.6; reconsider with more problems."
+    },
+    {
+      "source": "github",
+      "id": "yusufcakmak/weight-space-lab",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Collection of small experiments without one finished controlled result."
+    },
+    {
+      "source": "github",
+      "id": "drdecurto/wsp-decomposition",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "The manuscript is not public."
+    },
+    {
+      "source": "github",
+      "id": "satwik-stp/theta-wsp-bench",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Evaluation harness for the Theta weight autoencoders, not for LLM editors; consider for weight-centric resources if others use it."
+    },
+    {
+      "source": "github",
+      "id": "aakalhor/model-surgery",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Interesting skill grafts (Persian, Devanagari and Chinese digits; Persian speech) from a project started on 17 December and still changing; reconsider when it is written up."
+    },
+    {
+      "source": "github",
+      "id": "pooryapzm/XWSP",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Teaches a small model an invented language task (0 to 17 of 27 held out, against 7 for the best prompt), while LoRA beats the edit on the larger test; no write-up beyond the README."
+    },
+    {
+      "source": "github",
+      "id": "karansaptarshi/qwen-weight-space-lab",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Search over 4-bit output rows on one simulated benchmark (99 to 111 of 144); not an LLM editor."
+    },
+    {
+      "source": "github",
+      "id": "turaco-research/qwenraco",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Honest account of a partial English-Kamtok edit that still loses meaning; small and without a fine-tuning baseline."
+    },
+    {
+      "source": "github",
+      "id": "rominamir/Robo-OpenModel",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Repairs do not beat the unchanged policy (92 of 108 each); reconsider if a paper appears."
+    },
+    {
+      "source": "github",
+      "id": "liaoyang235/PatchBridge",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Robot adaptation report with many scenes, but not checked against an independent baseline; reconsider with a paper."
+    },
+    {
+      "source": "github",
+      "id": "Nicolepcx/read_only_agent_weight_space_programming",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Companion code of a book chapter; the edit is one part of an agent-role experiment."
+    },
+    {
+      "source": "github",
+      "id": "Rajdeep-naha/protected-steering-diagnostic",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Preregistered negative result about activation steering, not weight edits."
+    },
+    {
+      "source": "github",
+      "id": "anonymous1081/WSP_vs_RL",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Anonymous artifact of a paper that is not public; one small model scored by one reward model."
+    },
+    {
+      "source": "github",
+      "id": "FastWSP/io",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Website source of FastWSP/fastwsp; see that entry."
+    },
+    {
+      "source": "github",
+      "id": "FastWSP/fastwsp",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Rust library before version 1.0 with no sign of outside use."
+    },
+    {
+      "source": "github",
+      "id": "MosesSymeonidis/from-code-to-weights",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Working experiment, but too small or without a strong baseline to add evidence to the catalog; reconsider with a report."
+    },
+    {
+      "source": "github",
+      "id": "ziyangyangg/WSP-compress-LLM-s-physical-understanding-into-World-Models",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Working experiment, but too small or without a strong baseline to add evidence to the catalog; reconsider with a report."
+    },
+    {
+      "source": "github",
+      "id": "arymandeshwal/flappy-net",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Working experiment, but too small or without a strong baseline to add evidence to the catalog; reconsider with a report."
+    },
+    {
+      "source": "github",
+      "id": "RITIK-12/wspx-anime",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Working experiment, but too small or without a strong baseline to add evidence to the catalog; reconsider with a report."
+    },
+    {
+      "source": "github",
+      "id": "gogoymh/self-improving-computer-use",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Working experiment, but too small or without a strong baseline to add evidence to the catalog; reconsider with a report."
+    },
+    {
+      "source": "github",
+      "id": "hashharit/bonsai-wsp-agentic",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Working experiment, but too small or without a strong baseline to add evidence to the catalog; reconsider with a report."
+    },
+    {
+      "source": "github",
+      "id": "MiFriRa/frc-weight-space-programming-experiment",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Working experiment, but too small or without a strong baseline to add evidence to the catalog; reconsider with a report."
+    },
+    {
+      "source": "github",
+      "id": "karuniaperjuangan/qwen35-ablation",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Working experiment, but too small or without a strong baseline to add evidence to the catalog; reconsider with a report."
+    },
+    {
+      "source": "github",
+      "id": "e1daru/cerebras-wsp",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "anilkumarchinaboina96/Weight_Space_Programming",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "antass391-beep/wsp-4gb-vram-qwen",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "conorreid/symposion",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "DrejcPesjak/weights-you-can-edit",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "elena-kalinina/weight-space-programming",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "io-flo/weight-space-programming",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "jhyeong687/robot-wsp",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "jonleinena/taladro",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "kmasterfleek/education-wsp",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "KyleDerZweite/skills",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "Lulzx/mnist-wsp",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "NakajimaAkemi/CausalWeightSpaceProgramming",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "noahclarkt/model-space-programming",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "onls294/fable-5-1-vs-5-2-weight-space",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "rumangsanya/synalinks-weightspace",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "JamorantAi/synalinks-weight-programmer",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "renwenzhou01-cyber/weight-surgeon",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "semihuzundal13/WSP-Surgeon",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "smartbiblia-solutions/pi-wsp",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "softwarewrighter/X_eTaL-WSP",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "Sridhar1030/weightspace",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "sxiii/MAD-FWSP",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "theduodecim/testing_small_models_with_Weight-Space-Programming",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "uttarasawantgh/agent48_wsp_pendulum_lerobot",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "uttarasawantgh/nexus-wsp-lerobot-arm-policy",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "varshneydevansh/scar-inheritance",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "FranprzDev/proofpatch",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "beau-warren/OpenSurgery",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "IshfaqKhawaja/jwsp-asr-samples",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "yosshstd/tdecision-jp",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "tspitbull1/CGE-Studio",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "tspitbull1/morblm-evolution-stage0",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "aitodayclub/weight-scalpel",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "inematds/programar-pesos",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "linnoff88-dev/arckhe-programar-pesos",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "Aditi0522/Cinder",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Demo, course material, audio samples or personal tool without a controlled evaluation or outside use."
+    },
+    {
+      "source": "github",
+      "id": "MrShahzebKhoso/Weight-Space-Programming",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "No readable README or result in the repository."
+    },
+    {
+      "source": "github",
+      "id": "ScratchingMyHead/wsp",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "No readable README or result in the repository."
+    },
+    {
+      "source": "github",
+      "id": "weightspace-programming/weightspace-programming.github.io",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Website source without a separate result."
+    },
+    {
+      "source": "github",
+      "id": "NeuroCRISPR/neurocrispr.github.io",
+      "reviewed_at": "2026-12-22",
+      "decision": "deferred",
+      "reason": "Project site whose paper PDF was not opened; not reviewed."
+    },
+    {
+      "source": "github",
+      "id": "ahmadsameh8/pix2text-mfr-finetune",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "AqeelAqeel/Liftoff",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "conreo/crstack",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "empero-org/intelligence-archive",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "felixsuarez0727/felixsuarez0727",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "LucaM185/lowrank-logit-draft",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "m-rui001/frontier-work-trajectories-zh",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "mohammadalfaiz/mohammadalfaiz",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "Nexusmill/sec-kb",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "qt715/zinfer",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "sanjivjha/self-improving-ai",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "shaahid-ahmed/dcase2026-task1-mamba-coattention",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "shaun-pexton/on-device-agentic-llm-training",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "sina3p2p/LLMeow",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "sngmng6506/research_rashomon_2",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "srangrej/llm-pulse",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "toejough/relay-td",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "unrolldev/unrolldev",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "wazootech/magistrate",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "Ambar-13/Ambar-13",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Keyword match only; not a weight-space programming project."
+    },
+    {
+      "source": "github",
+      "id": "Exorust/wsp-toolkit",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Code of arXiv 2612.22773; belongs on that entry."
+    },
+    {
+      "source": "github",
+      "id": "UM-ARM-Lab/wisp",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Code of arXiv 2612.29333; belongs on that entry, though it has no README yet."
+    },
+    {
+      "source": "github",
+      "id": "ManiCycle/manicycle",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Code of arXiv 2612.30834; belongs on that entry."
+    },
+    {
+      "source": "github",
+      "id": "IoTUniurb/weight_space_programming",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Code of arXiv 2612.29121; belongs on that entry, though it has no README yet."
+    },
+    {
+      "source": "github",
+      "id": "ZhecanJamesWang/RSI-Freedom",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Project repository of arXiv 2612.35479 (R^3); belongs on that entry."
+    },
+    {
+      "source": "github",
+      "id": "johnhalloran321/sand-steer",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Code of arXiv 2612.35187 (SAND); belongs on that entry."
+    },
+    {
+      "source": "github",
+      "id": "NJU3DV-HumanoidGroup/ASPIRE",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Appears to be a different ASPIRE from arXiv 2612.29914, and it has no README; do not link it."
+    },
+    {
+      "source": "github",
+      "id": "tomtommyyuan/BioWSP-EEG01",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Partial re-implementation of arXiv 2612.10537 by a third party."
+    },
+    {
+      "source": "github",
+      "id": "WeightLabs/Scaler-1",
+      "reviewed_at": "2026-12-22",
+      "decision": "excluded",
+      "reason": "Release repository of Scaler 1, which is included."
     }
   ],
   "signals": [

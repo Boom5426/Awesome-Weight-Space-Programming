@@ -163,7 +163,11 @@
             "awe-bench",
             "open-weight-llm-wsp-benchmark",
             "wsp-versus-grpo",
-            "beyond-loop-escape"
+            "beyond-loop-escape",
+            "what-llm-written-weights-add",
+            "apparel-vlm-label-bias",
+            "biological-sequence-wsp-limits",
+            "wsp-in-accounting"
           ]
         },
         {
