@@ -6879,6 +6879,16 @@
       "year": 2026,
       "render_en": "- **[Robotic Policy Adaptation via Weight-Space Meta-Learning]** `[Historical Foundation]` Robotic Policy Adaptation via Weight-Space Meta-Learning (**Preprint 2026**) [[paper](https://arxiv.org/abs/2606.07217)] — A learned meta-network predicts adaptation weights for robot policies.",
       "render_zh": "- **[Robotic Policy Adaptation via Weight-Space Meta-Learning]** `[历史基础]` Robotic Policy Adaptation via Weight-Space Meta-Learning（**预印本 2026**）[[论文](https://arxiv.org/abs/2606.07217)] — 学习型元网络为机器人策略生成适应性权重。"
+    },
+    {
+      "id": "wsp-turkish-audit",
+      "group": "resources",
+      "section": "resources",
+      "title": "wsp-turkish-audit",
+      "url": "https://github.com/Mohammed-Darrige/wsp-turkish-audit",
+      "year": 2026,
+      "render_en": "- **[wsp-turkish-audit]** Independent controlled audit of gradient-free weight editing on Turkish encoders and LLMs (110M-3.09B) with matched-L2 placebo and LoRA/FullFT baselines; not a peer-reviewed paper. [[code](https://github.com/Mohammed-Darrige/wsp-turkish-audit)] ![GitHub stars](https://img.shields.io/github/stars/Mohammed-Darrige/wsp-turkish-audit.svg?logo=github&label=Stars)",
+      "render_zh": "- **[wsp-turkish-audit]** 土耳其语编码器与大模型（110M-3.09B）上无梯度权重编辑的独立对照评测，包含同范数安慰剂与 LoRA/全量微调基线；并非同行评审论文。[[代码](https://github.com/Mohammed-Darrige/wsp-turkish-audit)] ![GitHub stars](https://img.shields.io/github/stars/Mohammed-Darrige/wsp-turkish-audit.svg?logo=github&label=Stars)"
     }
   ]
 }

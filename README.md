@@ -629,6 +629,8 @@ Ideas from robotics and interpretability that may inform portable programs and c
 - **[WSP-Scope]** Code and experiments for systematic evaluation. [[code](https://github.com/WSP-Scope/WSP-Scope-Project)] ![GitHub stars](https://img.shields.io/github/stars/WSP-Scope/WSP-Scope-Project.svg?logo=github&label=Stars)
 
 - **[wsp-kit]** Independent toolkit for bounded edits; not a peer-reviewed paper. [[code](https://github.com/AuremHQ/weight-space-programming)] ![GitHub stars](https://img.shields.io/github/stars/AuremHQ/weight-space-programming.svg?logo=github&label=Stars)
+
+- **[wsp-turkish-audit]** Independent controlled audit of gradient-free weight editing on Turkish encoders and LLMs (110M-3.09B) with matched-L2 placebo and LoRA/FullFT baselines; not a peer-reviewed paper. [[code](https://github.com/Mohammed-Darrige/wsp-turkish-audit)] ![GitHub stars](https://img.shields.io/github/stars/Mohammed-Darrige/wsp-turkish-audit.svg?logo=github&label=Stars)
 <!-- AUTO:END resources -->
 
 ### Related lists
