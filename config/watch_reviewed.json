@@ -150,31 +150,10 @@
     },
     {
       "source": "arxiv",
-      "id": "2612.31592",
-      "reviewed_at": "2026-12-22",
-      "decision": "deferred",
-      "reason": "Large weight-generation benchmark from this month, read at abstract level only; strongest candidate for the next generation-track update."
-    },
-    {
-      "source": "arxiv",
-      "id": "2612.32552",
-      "reviewed_at": "2026-12-22",
-      "decision": "deferred",
-      "reason": "Overview from the same first author as ParaGen-Bench; review the two together."
-    },
-    {
-      "source": "arxiv",
       "id": "2609.37731",
       "reviewed_at": "2026-12-22",
       "decision": "deferred",
       "reason": "Parameter-decomposition preprint read at abstract level; the line is represented by the proposed APD entry."
-    },
-    {
-      "source": "arxiv",
-      "id": "2612.00458",
-      "reviewed_at": "2026-12-22",
-      "decision": "deferred",
-      "reason": "Relevant critique of parameter decomposition seen by title and metadata only; needs a full read."
     },
     {
       "source": "arxiv",
