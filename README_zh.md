@@ -50,12 +50,48 @@
 <!-- AUTO:START direct -->
 直接通过程序读取、构建或修改神经网络权重的研究，并标注方法与任务属性。
 
-**134 篇论文与手稿** · [2026（134）](#2026)
+**152 篇论文与手稿** · [2026（152）](#2026)
 
 **证据整理：** [WSP 证据矩阵](docs/wsp-evidence.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 134 篇
+### 🗓️ 2026 — 152 篇
+
+- **[Systematic WSP Study]** `[Weight Reading]` `[Systematic Evaluation]` A Systematic Study into Weight-Space Programming (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.48142)] · 系统评估权重读取与写入：借助仅基于权重的 Python 计算恢复十个 CIFAR-10 类别，但依赖数据拟合的权重程序仍落后于反向传播，教师到学生的迁移也较弱.
+
+- **[Transferless Transfer Learning]** `[Cross-Architecture]` `[Closed-Form Transfer]` Transferless Transfer Learning: Zero-Gradient Cross-Architecture Skill Compilation in Weight Space (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.47920)] · 确定性解析方法将教师分类规则免梯度写入不同架构的接收模型；优于随机对照，但对提示变化敏感，无法改善自由生成.
+
+- **[MapWSP]** `[Perplexity]` `[Negative Transfer]` Evaluating Fluency and Knowledge Transfer in LLM Weight Editing (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.45923)] · MapWSP 在留出 WikiText-2 上最多降低困惑度 10%，但收益未迁移至其他文本与推理任务，四个编辑中三个降低下游准确率.
+
+- **[ForesightEdit]** `[Recursive Self-Editing]` `[Forward Feedback]` Self-Editing of Small Open-Weight Language Models with Trial Forward Passes (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.45929)] · ForesightEdit 在应用候选权重程序前试运行前向计算；Qwen3.5-4B/9B 四项分类任务平均提升 12–13 个百分点，基本递归编辑为 4–7 个百分点.
+
+- **[V2W]** `[Embodied Control]` `[Physical Rollouts]` V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.46069)] · 利用冻结视觉几何表征及实体反馈，智能体免梯度编写机器人控制策略；单一实体插头插入场景第五轮成功率 80.0%，第十四轮 95.5%.
+
+- **[wsp-compiler]** `[Deterministic Compiler]` `[Verification]` Weight-Space Programming as Compilation (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.46094)] [[代码](https://github.com/ahmedehabb/wsp-compiler)] ![GitHub stars](https://img.shields.io/github/stars/ahmedehabb/wsp-compiler.svg?logo=github&label=Stars) · 将可读 Python 程序确定性编译为网络权重，无需 SGD 或 LLM 逐项写浮点数；八项 WeightBench 平均报告 0.962，并验证循环计算，前提是算法已知.
+
+- **[Agentic Weight Programming]** `[Safety-Preserving Editing]` `[Agent Adaptation]` Agentic Weight Programming: Gradient-Free Fine-Tuning that Learns New Tasks While Preserving Safety (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.44735)] · 根据激活信息由智能体编写的编辑在 11 组模型—任务上显著提升准确率，并满足隐藏安全损害 +2.0 个百分点界限；常规 LoRA 在七组上不满足界限.
+
+- **[Counterfactual Unlearning]** `[Counterfactual Unlearning]` `[Retention]` Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.44693)] · 智能体对逐事实反事实目标编写免梯度遗忘编辑；改写问答损失与重训练相关性分别为 0.88（1B）/0.86（3B），训练基线最高 0.68.
+
+- **[When Agents Rewrite Weights]** `[Matched Editors]` `[Behavior Repair]` When Agents Can Rewrite Model Weights (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.44245)] · 四个编辑器在 48 组配对会话中可控制已有行为并修复故障，但新增推理能力证据有限；关闭思考模式几乎恢复既有数学编辑的增益.
+
+- **[LAW]** `[LAW]` `[Robot Policies]` Can Large Language Models Directly Construct Neural Robot Policies? (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.45610)] · LAW 利用指令和回放直接写入冻结的 ANN/SNN 策略，在 40 项 LIBERO 任务达到 91.60%/94.25%；后续 96.15% 的 ANN 结果含梯度调整.
+
+- **[QwenQPU]** `[Classical Simulation]` `[Compiled Circuit]` QwenQPU: A Large Language Model with an Internal Quantum Processing Unit (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.44012)] [[代码](https://github.com/xi-zhao/QwenQPU)] ![GitHub stars](https://img.shields.io/github/stars/xi-zhao/QwenQPU.svg?logo=github&label=Stars) · 免梯度将经典量子电路模拟器编译进四个 Qwen 层：启用后 48/48 正确，禁用时 4/48；外部 Qiskit 同样全部正确且更快，并非量子硬件.
+
+- **[Writing Features]** `[Zero-Shot Vision]` `[Feature Calibration]` Writing Features, Struggling to Classify: Inside Zero-Shot Weight-Space Programming (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.41919)] · 无工具、无数据的直接写权重视觉模型落后于监督训练；前层特征虽有作用，却不足以让 LLM 成功校准最终分类头.
+
+- **[LoopedWSP]** `[循环 Transformer]` `[算法构造]` Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.41432)] [[代码](https://github.com/mbzuai-oryx/LoopedWSP)] ![GitHub stars](https://img.shields.io/github/stars/mbzuai-oryx/LoopedWSP.svg?logo=github&label=Stars) · 将已知算法的单步计算免梯度编译到循环 Transformer；约 20K 权重在 1,000 个 Maze-Hard 测试迷宫中全部成功，而作者报告的训练基线未成功。算法事先已知。
+
+- **[WSP4VLA]** `[VLA Transfer]` `[Retention]` WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.41035)] [[代码](https://github.com/DSBA-Lab/WSP4VLA)] ![GitHub stars](https://img.shields.io/github/stars/DSBA-Lab/WSP4VLA.svg?logo=github&label=Stars) · 相机旋转条件下，直接复用数值增量为 58.0%，原模型 59.6%；按任务重运行编辑程序则为 77.7%。共享编辑改善 8 组中的 7 组，但其中 3 组干净任务下降.
+
+- **[Autonomous Detector Discovery]** `[Detector Discovery]` `[Diffusion Models]` An Autonomous Discovery Agent for Detecting Text-to-Image Entity Hallucination in Weight Space (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.43164)] · 七个智能体在三个文生图模型中发现 229 个免训练检测器；使用 200 个有标注实体选择后，冻结检测器在人工评测基准上平均 AUROC 为 0.832.
+
+- **[WSP Unlearning Strength]** `[Unlearning]` `[Edit Strength]` Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.37502)] · 智能体定位 MNIST 人工关联后，完全移除的编辑 46/47 更接近重训练，部分移除仅 14/47；定位正确不代表编辑强度校准正确.
+
+- **[WSP Knowledge Editing]** `[Knowledge Editing]` `[Agent Strategies]` Weight-Space Programming as Knowledge Editing: An Exploratory Study of Agent Strategies (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.36214)] [[代码](https://github.com/aip-hd-research/wsp_for_ke)] ![GitHub stars](https://img.shields.io/github/stars/aip-hd-research/wsp_for_ke.svg?logo=github&label=Stars) · 在 Pythia-14M/GPT-2 XL 上，智能体大多复用已有知识编辑技术而非从权重推导机制；较新颖的编辑构造仅部分可迁移.
+
+- **[WEAVER]** `[Security Evaluation]` `[Defense Audit]` Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor? (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.37432)] · 从安全评估角度研究权重编辑与事后防御；具备防御感知的编辑可能挑战传统去除方法，权重审计智能体可去除其中部分案例；不代表一般新任务学习能力.
 
 - **[What Do LLM-Written Weights Add?]** `[实用价值]` `[直接程序基线]` What Do LLM-Written Weights Add?（**OpenReview 预印本 2026（TMLR 审稿中）**）[[论文](https://openreview.net/forum?id=YSli0EYx9X)]
 
@@ -415,8 +451,6 @@
 
 - **[Knowing Is Not Committing]** `[复现]` `[真值门控反射]` Knowing Is Not Committing: Replicating MIT's weight-space edit and programming a truth-gated reflex into a 0.8B reasoning model（**Zenodo 报告 2026**）[[报告](https://doi.org/10.5281/zenodo.24601235)] [[代码](https://github.com/NeoCortex0815/knowing-is-not-committing)] [[WT-A 权重](https://huggingface.co/NeoCortex0815/Qwen3.5-0.8B-WT-A)] [[R-MLP 权重](https://huggingface.co/NeoCortex0815/Qwen3.5-0.8B-R-MLP)] ![GitHub stars](https://img.shields.io/github/stars/NeoCortex0815/knowing-is-not-committing.svg?logo=github&label=Stars) · 重建 *Sparks* 中的数学推理死循环修复编辑，并以拟合的真值探针为门控，向 16 个 MLP 神经元写入收尾反射，该反射在新题上的准确率低于原编辑。将预训练基座的 MLP 块拷回后训练模型可恢复在正确答案处收尾，但指令遵循下降。
 
-- **[LoopedWSP]** `[循环 Transformer]` `[算法构造]` Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning（**技术博客 2026**）[[博客](https://mbzuai-oryx.github.io/LoopedWSP/)] [[代码](https://github.com/mbzuai-oryx/LoopedWSP)] ![GitHub stars](https://img.shields.io/github/stars/mbzuai-oryx/LoopedWSP.svg?logo=github&label=Stars) · Claude Opus 5.5 不经训练，用代码写出单块循环 Transformer 的全部权重：以 19,936 个权重解对 1,000 个 Maze-Hard 测试迷宫（直接作答为 26%），在所测的 Sudoku-Extreme、汉诺塔和 GraphWalks 上也全部正确。所用算法事先已知；同一架构从随机权重训练则解不出任何测试迷宫。
-
 - **[Auto-WSP Part 1]** `[自我读取]` `[训练型读取器]` Auto Weight-Space Programming (Part 1): Defining the Problem and Initial Experiments（**技术博客 2026**）[[博客](https://atharva-naik.github.io/blog/awsp-part-1/)] [[代码](https://github.com/atharva-naik/auto-weight-space-programming)] ![GitHub stars](https://img.shields.io/github/stars/atharva-naik/auto-weight-space-programming.svg?logo=github&label=Stars) · 经 LoRA 训练的 Qwen3.5-4B 读取自身未见 MLP 神经元的 128 维切片（四选一测试 99.8%，打乱数字后为 26.3%）；写权重、电路追踪和激活预测仍接近随机水平。
 
 - **[EditLens]** `[机制审计]` `[复现]` What Did Astra's Edit Actually Do?（**技术博客 2026**）[[博客](https://xxlya.github.io/editlens/)] [[代码](https://github.com/assassin808/edit-lens)] ![GitHub stars](https://img.shields.io/github/stars/assassin808/edit-lens.svg?logo=github&label=Stars) — 检验循环修复的机制解释，并区分权重交换与激活修补。
@@ -443,7 +477,7 @@
 
 未来的权重编程不必只从模型编辑论文中寻找灵感。新增的 **[权重相关研究](docs/weight-centric-research_zh.md)** 系列把权重作为可理解、可表征、可生成、可组合和可保护的对象。这些论文提供**方法启发与比较基线**，不等于直接 WSP。
 
-**现收录 97 篇，分成六条研究线：**
+**现收录 102 篇，分成六条研究线：**
 
 | 研究线 | 关键问题 |
 | --- | --- |
@@ -505,6 +539,16 @@
 ### 模型编辑与权重空间基础
 
 研究知识与行为修改、参数增量复用、对称性以及网络权重表征。
+
+- **[Closed-Form Edit Controls]** `[Behavior Editing]` `[Negative Transfer]` Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.45750)] · 基于激活的解析编辑能改变 Qwen/DeepSeek 行为，但 MMLU 下降 0.8–5.9 个百分点，代码评测未能证实新增技能.
+
+- **[The Scalpel Edit]** `[Production Ranker]` `[Least-Squares Edit]` The Scalpel Edit: Targeted Weight Editing for LLM Rankers in Tencent Yuanbao Search（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.40698)] · 约束最小二乘编辑 1.32B 搜索排序模型；独立的两周在线 A/B 测试报告质量改善。属于闭式参数修复，不是 LLM 权重程序.
+
+- **[LoopEdit]** `[Loop Repair]` `[Optimization]` LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.48787)] · 优化式编辑在 Qwen 变体中减少约 79.5%–90.7% 的诊断推理循环；不是由 LLM 编写的纯免梯度 WSP.
+
+- **[Cross-Species Aging WSP]** `[Single-Cell Transfer]` `[Preservation]` Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.41682)] · 在 scGPT/Geneformer 上测试监督式解析对齐和读出编辑；严格保护原始人类性能时，跨物种收益微弱或为负，且并未评估 LLM 编辑智能体.
+
+- **[WSP for Super-Resolution]** `[Program-Guided Adaptation]` `[Gradient Fine-Tuning]` Weight-Space Programming for Super-Resolution under Unknown Imaging Degradations（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.44284)] [[代码](https://github.com/lizhuangzi/WSPSR)] ![GitHub stars](https://img.shields.io/github/stars/lizhuangzi/WSPSR.svg?logo=github&label=Stars) · 智能体编写退化诊断及适应程序，但 26 个有效会话全部使用梯度微调所有层。属于程序引导的混合适应，而非纯免梯度写权重.
 
 - **[Handcrafted Backdoors]** `[手工权重编辑]` `[安全]` Handcrafted Backdoors in Deep Neural Networks（**NeurIPS 2022（Oral）**）[[论文](https://arxiv.org/abs/2106.04690)]
 
