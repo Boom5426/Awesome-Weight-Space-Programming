@@ -632,6 +632,8 @@
 - **[WSP-Scope]** 系统性评测的代码与实验。[[代码](https://github.com/WSP-Scope/WSP-Scope-Project)] ![GitHub stars](https://img.shields.io/github/stars/WSP-Scope/WSP-Scope-Project.svg?logo=github&label=Stars)
 
 - **[wsp-kit]** 用于有界编辑的独立工具包；并非同行评审论文。[[代码](https://github.com/AuremHQ/weight-space-programming)] ![GitHub stars](https://img.shields.io/github/stars/AuremHQ/weight-space-programming.svg?logo=github&label=Stars)
+
+- **[wsp-turkish-audit]** 土耳其语编码器与大模型（110M-3.09B）上无梯度权重编辑的独立对照评测，包含同范数安慰剂与 LoRA/全量微调基线；并非同行评审论文。[[代码](https://github.com/Mohammed-Darrige/wsp-turkish-audit)] ![GitHub stars](https://img.shields.io/github/stars/Mohammed-Darrige/wsp-turkish-audit.svg?logo=github&label=Stars)
 <!-- AUTO:END resources -->
 
 ### 相关文献列表
