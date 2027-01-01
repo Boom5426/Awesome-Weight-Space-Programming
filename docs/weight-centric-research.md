@@ -4,7 +4,7 @@
 
 **Selection rule:** Include a paper when it offers a concrete, testable idea for reading or writing weights, transferring computations across networks, composing multiple updates, or preserving existing capabilities. General fine-tuning, compression, or optimization papers without such a connection are not included. A proposed connection is a research hypothesis, not an established result.
 
-**Current selection:** 97 papers across 6 research tracks. The original 21-paper selection has been supplemented by a systematic cross-keyword search, with entries retained only when they suggest a testable weight-programming idea. Papers already listed in the [main related-work catalog](../README.md#related-research) are not duplicated here.
+**Current selection:** 102 papers across 6 research tracks. The original 21-paper selection has been supplemented by a systematic cross-keyword search, with entries retained only when they suggest a testable weight-programming idea. Papers already listed in the [main related-work catalog](../README.md#related-research) are not duplicated here.
 
 ## Reading map
 
@@ -54,6 +54,8 @@
 
 *Can model properties be inferred from parameters without running the model on the original task?*
 
+- **[3D Localization from NeRF Weights]** `[3D Weight Reading]` `[NeRF]` Weight-Space 3D Object Localization on Real-World NeRFs (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.49149)] · A learned weight reader predicts 3D boxes from 12,491 triplane NeRFs without rendering. On 2,514 test scenes the mean 3D IoU is 0.301.
+
 - **[LoRAcles: Self-Supervised Weight-Space Interpretability at Scale](https://neurips.cc/virtual/2026/poster/154334)** (NeurIPS 2026 (Oral)). **Weight-centric idea:** Trains language models to take LoRA weights as input and answer natural-language questions about them, with self-supervision from LoRAs fitted to small sets of pretraining documents; the abstract reports state-of-the-art AuditBench results on Qwen-3-14B and Llama-3.3-70B. **Potential WSP inspiration:** Test a trained weight reader as an independent check on LLM-written edits; the authors report hallucinations and that only the most salient changes are recovered, so its answers need behavioral confirmation.
 
 - **[Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors](https://arxiv.org/abs/2612.28778)** (arXiv preprint 2026). **Weight-centric idea:** Audits one spectral LoRA backdoor detector by running the adapters: only 60 of 400 poisoned adapters fire reliably, 24 of those 60 are flagged, and adapters poisoned using the defender's own data mix pass undetected. **Potential WSP inspiration:** Check that weight readings predict behaviour, not the training recipe, before trusting them to guide or audit edits; only one detector was tested.
@@ -98,6 +100,10 @@
 ## Weight Generation & Synthesis
 
 *Can networks be generated as objects rather than optimized afresh for every task?*
+
+- **[LoRA Generation Audit]** `[LoRA Generation]` `[OOD Transfer]` LoRA Parameter Generation: What Works and What Comes Next (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.32552)] · Five LoRA generators and five baselines show good seen-task adaptation but limited generalization to new tasks; learned generator, not executable weight programming.
+
+- **[ParaGen-Bench]** `[Parameter Generation]` `[Benchmark]` ParaGen-Bench: A Benchmark for Neural Network Parameter Generation (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.31592)] · Compares 11 learned weight generators on 44,000 checkpoints across 41 architectures and 29 datasets; target complexity and generated LoRA adapters remain difficult.
 
 - **[Generative Modeling of Weights: Generalization or Memorization?](https://arxiv.org/abs/2506.07998)** (CVPR 2026). **Weight-centric idea:** Audits Hyper-Representations, G.pt, HyperDiffusion and p-diff, and finds that they mostly produce replicas or simple interpolations of training checkpoints and do not beat noise-added or ensembled baselines. **Potential WSP inspiration:** Require nearest-checkpoint distance and noise or averaging baselines before calling generated weights novel; the audit covers four earlier methods on small networks. [[project](https://boyazeng.github.io/weight_memorization)] [[code](https://github.com/boyazeng/weight_memorization)] ![GitHub stars](https://img.shields.io/github/stars/boyazeng/weight_memorization.svg?logo=github&label=Stars)
 
@@ -192,6 +198,10 @@
 ## Structured Parameters, Sparsity & Mechanism Localization
 
 *Which coordinates, directions, or subnetworks should a program modify?*
+
+- **[Sparse Importance vs Decomposition]** `[Interpretability]` `[Routing Check]` Sparse Importance Is Not a Sparse Decomposition: A Routing-Consistency Check for Parameter Decomposition (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.00458)] · Shows sparse importance scores need not identify isolated sparse mechanisms; routing consistency tests parameter subcomponents' cross-layer reads and writes.
+
+- **[Sparse Editability Theory]** `[Sparse Edit Theory]` `[Reparameterization]` How Programmable Is a Neural Network? A Theory of Sparse Weight Editing (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.41978)] · Derives bounds showing functionally equivalent networks may differ in sparse editability. Qwen2.5-0.5B results reveal a preservation-versus-editability trade-off.
 
 - **[LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685)** (ICLR 2022). **Weight-centric idea:** Freezes pretrained weights and learns the task update as a product of two low-rank matrices that can be merged into the host. **Potential WSP inspiration:** Provides a compact, mergeable target format for generated or hand-written updates; whether a useful edit is low-rank should be tested per task. [[code](https://github.com/microsoft/LoRA)] ![GitHub stars](https://img.shields.io/github/stars/microsoft/LoRA.svg?logo=github&label=Stars)
 
