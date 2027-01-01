@@ -2,6 +2,11 @@
   "version": 1,
   "updates": [
     {
+      "date": "2027-01-01",
+      "en": "Added 27 literature records: 17 direct-WSP preprints, five related editing/hybrid studies and five weight-centric studies, while converting LoopedWSP's existing technical-blog record into its arXiv preprint without duplication. Direct WSP now has 152 papers/manuscripts. Notable additions: deterministic WSP compilation, WSP4VLA transfer/preservation, agentic unlearning, evaluation limits, and systematic weight-generation benchmarks. New entries are abstract-checked metadata only, not full-text evidence audits. See [literature review](docs/literature-update-2027-01-01.md).",
+      "zh": "新增 27 条文献记录：17 篇直接 WSP 预印本、5 篇相关模型编辑与混合适应研究、5 篇权重空间相关研究；把 LoopedWSP 已有技术博客条目升级为 arXiv 预印本而不重复收录。直接 WSP 共 152 篇论文与手稿。重点包括确定性权重编译、WSP4VLA 的迁移与保持、Agent 遗忘研究、能力边界的系统评估及权重生成基准。新条目仅完成摘要和书目信息核验，未虚称全文证据审计。详见[文献更新记录](docs/literature-update-2027-01-01.md)。"
+    },
+    {
       "date": "2026-12-22",
       "en": "Added 99 entries: 39 direct-WSP papers (including R^3, WISP, WSP versus GRPO, ModelRx, Weight-Space Model Pruning, a real-car driving study, safety and backdoor audits, and critical checks of the *Sparks* edits), 18 weight-centric papers and 11 related foundations such as LoRA, mode connectivity, LoRAcles, Looped Transformers and SEAL, 31 reports and resources. 35 direct papers have full-text evidence records; reports are not peer-reviewed. StratEdit moved to its retitled v2, 19 entries gained their published venue, and the WeightCode links follow the repository's new name. See the [dated review](docs/literature-update-2026-12-22.md).",
       "zh": "新增 99 条：直接 WSP 论文 39 篇（包括 R^3、WISP、WSP 与 GRPO 的对比、ModelRx、权重空间剪枝、真实车辆驾驶研究、安全与后门审计，以及对 *Sparks* 编辑的批判性复核），权重相关研究 18 篇，相关基础 11 篇（如 LoRA、模式连通性、LoRAcles、Looped Transformers 和 SEAL），报告与资源 31 条。其中 35 篇直接 WSP 论文已依据全文整理实证记录。StratEdit 更新到改名后的 v2，19 条补上正式发表信息，WeightCode 链接改为仓库的新名称。详见[本轮整理](docs/literature-update-2026-12-22.md)。"
