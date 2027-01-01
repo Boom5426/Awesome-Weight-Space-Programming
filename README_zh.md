@@ -540,15 +540,15 @@
 
 研究知识与行为修改、参数增量复用、对称性以及网络权重表征。
 
-- **[Closed-Form Edit Controls]** `[Behavior Editing]` `[Negative Transfer]` Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.45750)] · 基于激活的解析编辑能改变 Qwen/DeepSeek 行为，但 MMLU 下降 0.8–5.9 个百分点，代码评测未能证实新增技能.
+- **[Closed-Form Edit Controls]** `[Behavior Editing]` `[Negative Transfer]` Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.45750)] · 行为编辑可能损害模型的通用能力。
 
-- **[The Scalpel Edit]** `[Production Ranker]` `[Least-Squares Edit]` The Scalpel Edit: Targeted Weight Editing for LLM Rankers in Tencent Yuanbao Search（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.40698)] · 约束最小二乘编辑 1.32B 搜索排序模型；独立的两周在线 A/B 测试报告质量改善。属于闭式参数修复，不是 LLM 权重程序.
+- **[The Scalpel Edit]** `[Production Ranker]` `[Least-Squares Edit]` The Scalpel Edit: Targeted Weight Editing for LLM Rankers in Tencent Yuanbao Search （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.40698)] · 通过解析式编辑改善已部署的搜索排序模型。
 
-- **[LoopEdit]** `[Loop Repair]` `[Optimization]` LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.48787)] · 优化式编辑在 Qwen 变体中减少约 79.5%–90.7% 的诊断推理循环；不是由 LLM 编写的纯免梯度 WSP.
+- **[LoopEdit]** `[Loop Repair]` `[Optimization]` LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.48787)] · 基于优化的单 token 编辑可打破重复推理循环。
 
-- **[Cross-Species Aging WSP]** `[Single-Cell Transfer]` `[Preservation]` Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.41682)] · 在 scGPT/Geneformer 上测试监督式解析对齐和读出编辑；严格保护原始人类性能时，跨物种收益微弱或为负，且并未评估 LLM 编辑智能体.
+- **[Cross-Species Aging WSP]** `[Single-Cell Transfer]` `[Preservation]` Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.41682)] · 解析式对齐在跨物种收益与源物种性能保持之间存在权衡。
 
-- **[WSP for Super-Resolution]** `[Program-Guided Adaptation]` `[Gradient Fine-Tuning]` Weight-Space Programming for Super-Resolution under Unknown Imaging Degradations（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.44284)] [[代码](https://github.com/lizhuangzi/WSPSR)] ![GitHub stars](https://img.shields.io/github/stars/lizhuangzi/WSPSR.svg?logo=github&label=Stars) · 智能体编写退化诊断及适应程序，但 26 个有效会话全部使用梯度微调所有层。属于程序引导的混合适应，而非纯免梯度写权重.
+- **[WSP for Super-Resolution]** `[Program-Guided Adaptation]` `[Gradient Fine-Tuning]` Weight-Space Programming for Super-Resolution under Unknown Imaging Degradations （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.44284)] [[代码](https://github.com/lizhuangzi/WSPSR)] ![GitHub stars](https://img.shields.io/github/stars/lizhuangzi/WSPSR.svg?logo=github&label=Stars) · 程序引导适应，但论文报告的编辑均使用梯度微调。
 
 - **[Handcrafted Backdoors]** `[手工权重编辑]` `[安全]` Handcrafted Backdoors in Deep Neural Networks（**NeurIPS 2022（Oral）**）[[论文](https://arxiv.org/abs/2106.04690)]
 
