@@ -146,21 +146,7 @@
       "id": "2611.11177",
       "reviewed_at": "2026-12-22",
       "decision": "deferred",
-      "reason": "Extends Neural Thickets to merging and is marked as accepted at ICLR 2027; reconsider when the proceedings version is available."
-    },
-    {
-      "source": "arxiv",
-      "id": "2612.31592",
-      "reviewed_at": "2026-12-22",
-      "decision": "deferred",
-      "reason": "Large weight-generation benchmark from this month, read at abstract level only; strongest candidate for the next generation-track update."
-    },
-    {
-      "source": "arxiv",
-      "id": "2612.32552",
-      "reviewed_at": "2026-12-22",
-      "decision": "deferred",
-      "reason": "Overview from the same first author as ParaGen-Bench; review the two together."
+      "reason": "Neural Thickets follow-up to merging, previously described as ICLR 2027 accepted. Official proceedings acceptance has not been verified; retain as deferred pending authoritative confirmation."
     },
     {
       "source": "arxiv",
@@ -168,13 +154,6 @@
       "reviewed_at": "2026-12-22",
       "decision": "deferred",
       "reason": "Parameter-decomposition preprint read at abstract level; the line is represented by the proposed APD entry."
-    },
-    {
-      "source": "arxiv",
-      "id": "2612.00458",
-      "reviewed_at": "2026-12-22",
-      "decision": "deferred",
-      "reason": "Relevant critique of parameter decomposition seen by title and metadata only; needs a full read."
     },
     {
       "source": "arxiv",

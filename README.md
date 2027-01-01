@@ -47,12 +47,48 @@ A concise guide to key research questions. See the [evaluation guide](docs/wsp-r
 <!-- AUTO:START direct -->
 Research directly involving programmatic inspection, construction, or modification of neural-network weights, with informative method and task tags.
 
-**134 papers and manuscripts** · [2026 (134)](#2026)
+**152 papers and manuscripts** · [2026 (152)](#2026)
 
 **Evidence audit:** [WSP Evidence Matrix](docs/wsp-evidence.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 134 papers
+### 🗓️ 2026 — 152 papers
+
+- **[Systematic WSP Study]** `[Weight Reading]` `[Systematic Evaluation]` A Systematic Study into Weight-Space Programming (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.48142)] · Systematic reading and writing tests: weight-only Python computations recover ten CIFAR-10 labels, but data-fitted weight programs still trail backpropagation and teacher-to-student transfer remains weak.
+
+- **[Transferless Transfer Learning]** `[Cross-Architecture]` `[Closed-Form Transfer]` Transferless Transfer Learning: Zero-Gradient Cross-Architecture Skill Compilation in Weight Space (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.47920)] · A deterministic closed-form procedure installs donor classification rules into a different recipient architecture without gradients. It beats random controls but is prompt-sensitive and fails on free-form generation.
+
+- **[MapWSP]** `[Perplexity]` `[Negative Transfer]` Evaluating Fluency and Knowledge Transfer in LLM Weight Editing (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.45923)] · MapWSP lowers held-out WikiText-2 perplexity by up to 10%, but gains fail to transfer to other text or reasoning, and three of four MapWSP edits lower task accuracy.
+
+- **[ForesightEdit]** `[Recursive Self-Editing]` `[Forward Feedback]` Self-Editing of Small Open-Weight Language Models with Trial Forward Passes (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.45929)] · ForesightEdit tests candidate programs with trial forward passes. On four classification tasks for Qwen3.5-4B/9B it improves accuracy by 12–13 points on average versus 4–7 for plain recursive editing.
+
+- **[V2W]** `[Embodied Control]` `[Physical Rollouts]` V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.46069)] · A multimodal agent uses frozen visual geometry and physical feedback to write a robot policy without gradients; plug insertion reports 80.0% at round five and 95.5% at round fourteen on one physical setup.
+
+- **[wsp-compiler]** `[Deterministic Compiler]` `[Verification]` Weight-Space Programming as Compilation (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.46094)] [[code](https://github.com/ahmedehabb/wsp-compiler)] ![GitHub stars](https://img.shields.io/github/stars/ahmedehabb/wsp-compiler.svg?logo=github&label=Stars) · Compiles readable Python logic into neural weights without SGD or LLM-written floating-point values. Reports 0.962 on eight WeightBench tasks and verified looped computation. Assumes the algorithm is already specified.
+
+- **[Agentic Weight Programming]** `[Safety-Preserving Editing]` `[Agent Adaptation]` Agentic Weight Programming: Gradient-Free Fine-Tuning that Learns New Tasks While Preserving Safety (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.44735)] · Activation-informed agent edits significantly raise test accuracy across 11 model-task pairs under a +2.0-point hidden harm bound; standard LoRA violates that bound in seven pairs.
+
+- **[Counterfactual Unlearning]** `[Counterfactual Unlearning]` `[Retention]` Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.44693)] · An LLM agent writes gradient-free unlearning edits toward per-fact retraining targets. Reworded-answer losses correlate with retraining at 0.88 (1B)/0.86 (3B), versus up to 0.68 for trained baselines.
+
+- **[When Agents Rewrite Weights]** `[Matched Editors]` `[Behavior Repair]` When Agents Can Rewrite Model Weights (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.44245)] · Four editors across 48 paired Qwen3.5 sessions can control existing behavior and repair faults, but show limited novel reasoning gains; a thinking-off control almost recovers a prior math-edit improvement.
+
+- **[LAW]** `[LAW]` `[Robot Policies]` Can Large Language Models Directly Construct Neural Robot Policies? (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.45610)] · LAW writes frozen ANN/SNN policies from instructions and rollouts, reaching 91.60%/94.25% across 40 LIBERO tasks. A later 96.15% ANN result uses gradient tuning and is not pure WSP.
+
+- **[QwenQPU]** `[Classical Simulation]` `[Compiled Circuit]` QwenQPU: A Large Language Model with an Internal Quantum Processing Unit (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.44012)] [[code](https://github.com/xi-zhao/QwenQPU)] ![GitHub stars](https://img.shields.io/github/stars/xi-zhao/QwenQPU.svg?logo=github&label=Stars) · A gradient-free classical quantum-circuit simulator occupies four Qwen layers: 48/48 specified circuits versus 4/48 with access disabled. External Qiskit also solves 48/48 faster; not quantum hardware.
+
+- **[Writing Features]** `[Zero-Shot Vision]` `[Feature Calibration]` Writing Features, Struggling to Classify: Inside Zero-Shot Weight-Space Programming (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.41919)] · Tool-free, data-free written vision networks trail supervised training; useful early-layer features do not imply that an LLM can calibrate a successful final classification head.
+
+- **[LoopedWSP]** `[Looped Transformers]` `[Algorithm Construction]` Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.41432)] [[code](https://github.com/mbzuai-oryx/LoopedWSP)] ![GitHub stars](https://img.shields.io/github/stars/mbzuai-oryx/LoopedWSP.svg?logo=github&label=Stars) · Writes an algorithmic step into a looped Transformer without gradient training. About 20K weights solve all 1,000 tested Maze-Hard mazes, while the reported trained baseline solves none; the algorithm is known in advance.
+
+- **[WSP4VLA]** `[VLA Transfer]` `[Retention]` WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.41035)] [[code](https://github.com/DSBA-Lab/WSP4VLA)] ![GitHub stars](https://img.shields.io/github/stars/DSBA-Lab/WSP4VLA.svg?logo=github&label=Stars) · Under camera rotation, copying a numeric edit gives 58.0% success versus 59.6% base; rerunning the edit program per task gives 77.7%. Shared edits help 7/8 settings but hurt clean tasks in three.
+
+- **[Autonomous Detector Discovery]** `[Detector Discovery]` `[Diffusion Models]` An Autonomous Discovery Agent for Detecting Text-to-Image Entity Hallucination in Weight Space (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.43164)] · Seven agents identify 229 eligible training-free detectors from three generators; selected frozen detectors average 0.832 AUROC on a human-rated benchmark, with 200 labeled entities for selection.
+
+- **[WSP Unlearning Strength]** `[Unlearning]` `[Edit Strength]` Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.37502)] · Agents localize planted MNIST associations; edits approach retraining in 46/47 full-removal cases but only 14/47 partial-removal cases. Location does not guarantee strength calibration.
+
+- **[WSP Knowledge Editing]** `[Knowledge Editing]` `[Agent Strategies]` Weight-Space Programming as Knowledge Editing: An Exploratory Study of Agent Strategies (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.36214)] [[code](https://github.com/aip-hd-research/wsp_for_ke)] ![GitHub stars](https://img.shields.io/github/stars/aip-hd-research/wsp_for_ke.svg?logo=github&label=Stars) · On Pythia-14M/GPT-2 XL, agents mostly reuse familiar editing strategies rather than derive mechanisms from weights; novel edit constructions transfer only partially.
+
+- **[WEAVER]** `[Security Evaluation]` `[Defense Audit]` Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor? (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.37432)] · A high-level study of adversarial WSP edits and post-hoc defenses: defense-aware edits challenge conventional removal, while capable weight auditors can remove some. Results concern security testing, not general task learning.
 
 - **[What Do LLM-Written Weights Add?]** `[Practical Value]` `[Direct-program Baseline]` What Do LLM-Written Weights Add? (**OpenReview Preprint 2026 (under review at TMLR)**) [[paper](https://openreview.net/forum?id=YSli0EYx9X)]
 
@@ -412,8 +448,6 @@ Research directly involving programmatic inspection, construction, or modificati
 
 - **[Knowing Is Not Committing]** `[Replication]` `[Truth-gated Reflex]` Knowing Is Not Committing: Replicating MIT's weight-space edit and programming a truth-gated reflex into a 0.8B reasoning model (**Zenodo Report 2026**) [[report](https://doi.org/10.5281/zenodo.24601235)] [[code](https://github.com/NeoCortex0815/knowing-is-not-committing)] [[WT-A weights](https://huggingface.co/NeoCortex0815/Qwen3.5-0.8B-WT-A)] [[R-MLP weights](https://huggingface.co/NeoCortex0815/Qwen3.5-0.8B-R-MLP)] ![GitHub stars](https://img.shields.io/github/stars/NeoCortex0815/knowing-is-not-committing.svg?logo=github&label=Stars) · Rebuilds the *Sparks* math-looping repair edit and writes a closing reflex, gated by a fitted truth probe, into 16 MLP neurons. The reflex trails that edit on fresh MATH problems. Copying the pre-trained base's MLP blocks into the post-trained model restores closing at correct answers but lowers instruction following.
 
-- **[LoopedWSP]** `[Looped Transformers]` `[Algorithm Construction]` Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning (**Technical Blog 2026**) [[blog](https://mbzuai-oryx.github.io/LoopedWSP/)] [[code](https://github.com/mbzuai-oryx/LoopedWSP)] ![GitHub stars](https://img.shields.io/github/stars/mbzuai-oryx/LoopedWSP.svg?logo=github&label=Stars) · Claude Opus 5.5 writes, in code and without training, every weight of single-block looped transformers: 100% on 1,000 Maze-Hard mazes with 19,936 weights (26% when it answers directly), and 100% on the tested Sudoku-Extreme, Tower of Hanoi and GraphWalks sets. The algorithms were known in advance, and the same architecture trained from random weights solved no test maze.
-
 - **[Auto-WSP Part 1]** `[Self-Reading]` `[Trained Reader]` Auto Weight-Space Programming (Part 1): Defining the Problem and Initial Experiments (**Technical Blog 2026**) [[blog](https://atharva-naik.github.io/blog/awsp-part-1/)] [[code](https://github.com/atharva-naik/auto-weight-space-programming)] ![GitHub stars](https://img.shields.io/github/stars/atharva-naik/auto-weight-space-programming.svg?logo=github&label=Stars) · A LoRA-trained Qwen3.5-4B reads held-out 128-number slices of its own MLP neurons (99.8% on a four-way test, 26.3% with shuffled numbers); weight writing, circuit tracing and activation prediction stay near chance.
 
 - **[EditLens]** `[Mechanistic Audit]` `[Replication]` What Did Astra's Edit Actually Do? (**Technical Blog 2026**) [[blog](https://xxlya.github.io/editlens/)] [[code](https://github.com/assassin808/edit-lens)] ![GitHub stars](https://img.shields.io/github/stars/assassin808/edit-lens.svg?logo=github&label=Stars) — Tests loop-repair explanations and contrasts weight swaps with activation patches.
@@ -440,7 +474,7 @@ Research directly involving programmatic inspection, construction, or modificati
 
 Not all useful ideas for future weight programming come from editing papers. Our new **[Weight-Centric Research](docs/weight-centric-research.md)** reading series explores neural weights as objects to understand, represent, generate, compose, and protect. These studies are **inspirations and baselines**, not automatically direct WSP.
 
-**97 curated papers across six research tracks:**
+**102 curated papers across six research tracks:**
 
 | Track | Research question |
 | --- | --- |
@@ -502,6 +536,16 @@ Learned compilers, hypernetworks, and adapter generators that map instructions o
 ### Model Editing & Weight-Space Foundations
 
 Research on modifying facts or behaviors, parameter differences, symmetries, and learned weight representations.
+
+- **[Closed-Form Edit Controls]** `[Behavior Editing]` `[Negative Transfer]` Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.45750)] · Closed-form activation-derived edits alter Qwen/DeepSeek behavior but lower MMLU by 0.8–5.9 points, and coding tests fail to establish new skills.
+
+- **[The Scalpel Edit]** `[Production Ranker]` `[Least-Squares Edit]` The Scalpel Edit: Targeted Weight Editing for LLM Rankers in Tencent Yuanbao Search (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.40698)] · Constrained least-squares adapts a 1.32B search ranker; a separate two-week online A/B test reports quality gains. Practical closed-form repair, not an LLM-written WSP program.
+
+- **[LoopEdit]** `[Loop Repair]` `[Optimization]` LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.48787)] · Optimized edits reduce diagnostic reasoning loops by 79.5%–90.7% in Qwen variants; the method is not LLM-authored gradient-free WSP.
+
+- **[Cross-Species Aging WSP]** `[Single-Cell Transfer]` `[Preservation]` Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.41682)] · Tests supervised closed-form alignment and readout edits in scGPT/Geneformer. With strict native-human retention, cross-species benefits are tiny or negative; no LLM weight-editing agent is evaluated.
+
+- **[WSP for Super-Resolution]** `[Program-Guided Adaptation]` `[Gradient Fine-Tuning]` Weight-Space Programming for Super-Resolution under Unknown Imaging Degradations (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.44284)] [[code](https://github.com/lizhuangzi/WSPSR)] ![GitHub stars](https://img.shields.io/github/stars/lizhuangzi/WSPSR.svg?logo=github&label=Stars) · An agent writes a degradation diagnosis and an adaptation program, but all 26 evaluated sessions fine-tune every layer with gradients. A hybrid baseline, not zero-gradient weight writing.
 
 - **[Handcrafted Backdoors]** `[Manual Weight Editing]` `[Security]` Handcrafted Backdoors in Deep Neural Networks (**NeurIPS 2022 (Oral)**) [[paper](https://arxiv.org/abs/2106.04690)]
 

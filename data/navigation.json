@@ -30,7 +30,12 @@
             "r3-recursive-improver",
             "cell2sentence-wsp",
             "aspire-schur-absorption",
-            "dont-train-it-write-it"
+            "dont-train-it-write-it",
+            "self-editing-trial-passes",
+            "qwenqpu",
+            "wsp4vla",
+            "agentic-weight-programming-safety",
+            "transferless-cross-architecture-skill"
           ]
         },
         {
@@ -50,7 +55,8 @@
             "extinguishing-wsp-sparks",
             "weight-change-page-reviewer",
             "symbolic-features-from-weights",
-            "c2-rewiring-control"
+            "c2-rewiring-control",
+            "autonomous-hallucination-detector"
           ]
         },
         {
@@ -83,7 +89,11 @@
             "programmed-har-encoders",
             "weight-space-response-oracles",
             "from-code-to-weights",
-            "llm-inference-learning-rule"
+            "llm-inference-learning-rule",
+            "wsp-compilation",
+            "v2w-dexterous",
+            "law-robot-policy-construction",
+            "looped-weight-space-programming"
           ]
         },
         {
@@ -138,7 +148,8 @@
             "keel-vlm-repair",
             "climate-emulator-weight-atlas",
             "temporal-weight-surgery",
-            "worldedit-robot-policies"
+            "worldedit-robot-policies",
+            "agentic-weight-programming-unlearning"
           ]
         },
         {
@@ -167,7 +178,13 @@
             "what-llm-written-weights-add",
             "apparel-vlm-label-bias",
             "biological-sequence-wsp-limits",
-            "wsp-in-accounting"
+            "wsp-in-accounting",
+            "systematic-study-wsp",
+            "fluency-knowledge-transfer-wsp",
+            "agents-rewrite-model-weights",
+            "zero-shot-writing-features",
+            "unlearning-edit-strength-agents",
+            "wsp-as-knowledge-editing"
           ]
         },
         {
@@ -181,7 +198,8 @@
             "neuralos",
             "spec2weights",
             "wsp-safety-scalpel",
-            "hide-and-restore-facts"
+            "hide-and-restore-facts",
+            "wsp-backdoor-defense-evaluation"
           ]
         }
       ]
