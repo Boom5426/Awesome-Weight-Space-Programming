@@ -5,7 +5,7 @@ This matrix summarizes source-reported evidence, not independently reproduced re
 
 本表整理原始来源报告的证据，并非独立复现实验。修复现有功能不等于安装此前缺失的能力。
 
-**Coverage:** 134 direct-WSP papers; 110 source-checked examples; 24 metadata-only entries.
+**Coverage:** 152 direct-WSP papers; 110 source-checked examples; 42 metadata-only entries.
 
 ## Source-checked examples / 已核对来源的案例
 
@@ -1227,6 +1227,24 @@ These entries have bibliographic metadata but their outcomes, controls and reten
 
 | Work | Source type | Verification status |
 | --- | --- | --- |
+| [Systematic WSP Study](https://arxiv.org/abs/2612.48142) | preprint | Metadata only / 未审查结果 |
+| [Transferless Transfer Learning](https://arxiv.org/abs/2612.47920) | preprint | Metadata only / 未审查结果 |
+| [MapWSP](https://arxiv.org/abs/2612.45923) | preprint | Metadata only / 未审查结果 |
+| [ForesightEdit](https://arxiv.org/abs/2612.45929) | preprint | Metadata only / 未审查结果 |
+| [V2W](https://arxiv.org/abs/2612.46069) | preprint | Metadata only / 未审查结果 |
+| [wsp-compiler](https://arxiv.org/abs/2612.46094) | preprint | Metadata only / 未审查结果 |
+| [Agentic Weight Programming](https://arxiv.org/abs/2612.44735) | preprint | Metadata only / 未审查结果 |
+| [Counterfactual Unlearning](https://arxiv.org/abs/2612.44693) | preprint | Metadata only / 未审查结果 |
+| [When Agents Rewrite Weights](https://arxiv.org/abs/2612.44245) | preprint | Metadata only / 未审查结果 |
+| [LAW](https://arxiv.org/abs/2612.45610) | preprint | Metadata only / 未审查结果 |
+| [QwenQPU](https://arxiv.org/abs/2612.44012) | preprint | Metadata only / 未审查结果 |
+| [Writing Features](https://arxiv.org/abs/2612.41919) | preprint | Metadata only / 未审查结果 |
+| [LoopedWSP](https://arxiv.org/abs/2612.41432) | preprint | Metadata only / 未审查结果 |
+| [WSP4VLA](https://arxiv.org/abs/2612.41035) | preprint | Metadata only / 未审查结果 |
+| [Autonomous Detector Discovery](https://arxiv.org/abs/2612.43164) | preprint | Metadata only / 未审查结果 |
+| [WSP Unlearning Strength](https://arxiv.org/abs/2612.37502) | preprint | Metadata only / 未审查结果 |
+| [WSP Knowledge Editing](https://arxiv.org/abs/2612.36214) | preprint | Metadata only / 未审查结果 |
+| [WEAVER](https://arxiv.org/abs/2612.37432) | preprint | Metadata only / 未审查结果 |
 | [What Do LLM-Written Weights Add?](https://openreview.net/forum?id=YSli0EYx9X) | manuscript | Metadata only / 未审查结果 |
 | [Label Bias over Visual Evidence](https://openreview.net/forum?id=ulQTu6Vac0) | manuscript | Metadata only / 未审查结果 |
 | [WSP on Biological Sequence Models](https://doi.org/10.64898/2026.12.10.772379) | preprint | Metadata only / 未审查结果 |
