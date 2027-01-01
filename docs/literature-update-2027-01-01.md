@@ -54,3 +54,8 @@ Additional adjacent arXiv entries flagged in [watch #34](https://github.com/Boom
 - No duplicate canonical arXiv URLs or IDs for new papers; LoopedWSP reclassified in place.
 - English/Chinese displays share stable labels and links. The generated evidence matrix keeps all new direct studies under **metadata-only**, not fabricated full-text extraction.
 - The interactive catalog, landscape, bilingual README and companion weight-centric files are generated from canonical entries.
+
+
+## Display and code-link cleanup
+
+The public bibliography now follows the repository's compact entry style: short labels, two topical tags, paper links and one brief evidence-focused clause. Official code repositories are linked with live GitHub Stars badges where verified. The [Systematic WSP repository](https://github.com/Jiawen-Dai/Systematic-Study-WSP) is linked but explicitly notes that code is coming soon; [ParaGen-Bench](https://github.com/ResurrectionV/ParaGen-Bench) and [WSPSR](https://github.com/lizhuangzi/WSPSR) provide public implementations. A project website or an independent audit repository is not mislabeled as the paper's code.

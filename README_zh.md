@@ -57,41 +57,41 @@
 <a id="2026"></a>
 ### 🗓️ 2026 — 152 篇
 
-- **[Systematic WSP Study]** `[Weight Reading]` `[Systematic Evaluation]` A Systematic Study into Weight-Space Programming (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.48142)] · 系统评估权重读取与写入：借助仅基于权重的 Python 计算恢复十个 CIFAR-10 类别，但依赖数据拟合的权重程序仍落后于反向传播，教师到学生的迁移也较弱.
+- **[Systematic WSP Study]** `[Weight Reading]` `[Systematic Evaluation]` A Systematic Study into Weight-Space Programming （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.48142)] [[代码](https://github.com/Jiawen-Dai/Systematic-Study-WSP)] ![GitHub stars](https://img.shields.io/github/stars/Jiawen-Dai/Systematic-Study-WSP.svg?logo=github&label=Stars) · Astra 可从权重读取类别语义，但写入模型仍不及反向传播；代码尚未发布。
 
-- **[Transferless Transfer Learning]** `[Cross-Architecture]` `[Closed-Form Transfer]` Transferless Transfer Learning: Zero-Gradient Cross-Architecture Skill Compilation in Weight Space (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.47920)] · 确定性解析方法将教师分类规则免梯度写入不同架构的接收模型；优于随机对照，但对提示变化敏感，无法改善自由生成.
+- **[Transferless Transfer Learning]** `[Cross-Architecture]` `[Closed-Form Transfer]` Transferless Transfer Learning: Zero-Gradient Cross-Architecture Skill Compilation in Weight Space （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.47920)] · 解析式跨架构分类迁移；提示敏感性限制了泛化。
 
-- **[MapWSP]** `[Perplexity]` `[Negative Transfer]` Evaluating Fluency and Knowledge Transfer in LLM Weight Editing (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.45923)] · MapWSP 在留出 WikiText-2 上最多降低困惑度 10%，但收益未迁移至其他文本与推理任务，四个编辑中三个降低下游准确率.
+- **[MapWSP]** `[Perplexity]` `[Negative Transfer]` Evaluating Fluency and Knowledge Transfer in LLM Weight Editing （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.45923)] · 困惑度最多改善 10%，但未迁移到推理任务。
 
-- **[ForesightEdit]** `[Recursive Self-Editing]` `[Forward Feedback]` Self-Editing of Small Open-Weight Language Models with Trial Forward Passes (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.45929)] · ForesightEdit 在应用候选权重程序前试运行前向计算；Qwen3.5-4B/9B 四项分类任务平均提升 12–13 个百分点，基本递归编辑为 4–7 个百分点.
+- **[ForesightEdit]** `[Recursive Self-Editing]` `[Forward Feedback]` Self-Editing of Small Open-Weight Language Models with Trial Forward Passes （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.45929)] · 试运行前向计算提升了四项分类任务中的递归编辑效果。
 
-- **[V2W]** `[Embodied Control]` `[Physical Rollouts]` V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.46069)] · 利用冻结视觉几何表征及实体反馈，智能体免梯度编写机器人控制策略；单一实体插头插入场景第五轮成功率 80.0%，第十四轮 95.5%.
+- **[V2W]** `[Embodied Control]` `[Physical Rollouts]` V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.46069)] · 通过实体执行反馈迭代修订灵巧机器人控制器权重。
 
-- **[wsp-compiler]** `[Deterministic Compiler]` `[Verification]` Weight-Space Programming as Compilation (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.46094)] [[代码](https://github.com/ahmedehabb/wsp-compiler)] ![GitHub stars](https://img.shields.io/github/stars/ahmedehabb/wsp-compiler.svg?logo=github&label=Stars) · 将可读 Python 程序确定性编译为网络权重，无需 SGD 或 LLM 逐项写浮点数；八项 WeightBench 平均报告 0.962，并验证循环计算，前提是算法已知.
+- **[wsp-compiler]** `[Deterministic Compiler]` `[Verification]` Weight-Space Programming as Compilation （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.46094)] [[代码](https://github.com/ahmedehabb/wsp-compiler)] ![GitHub stars](https://img.shields.io/github/stars/ahmedehabb/wsp-compiler.svg?logo=github&label=Stars) · 将已知 Python 算法确定性编译为神经网络权重，无需 SGD。
 
-- **[Agentic Weight Programming]** `[Safety-Preserving Editing]` `[Agent Adaptation]` Agentic Weight Programming: Gradient-Free Fine-Tuning that Learns New Tasks While Preserving Safety (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.44735)] · 根据激活信息由智能体编写的编辑在 11 组模型—任务上显著提升准确率，并满足隐藏安全损害 +2.0 个百分点界限；常规 LoRA 在七组上不满足界限.
+- **[Agentic Weight Programming]** `[Safety-Preserving Editing]` `[Agent Adaptation]` Agentic Weight Programming: Gradient-Free Fine-Tuning that Learns New Tasks While Preserving Safety （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.44735)] · 在 11 组模型—任务上提升准确率，并限制安全性能退化。
 
-- **[Counterfactual Unlearning]** `[Counterfactual Unlearning]` `[Retention]` Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.44693)] · 智能体对逐事实反事实目标编写免梯度遗忘编辑；改写问答损失与重训练相关性分别为 0.88（1B）/0.86（3B），训练基线最高 0.68.
+- **[Counterfactual Unlearning]** `[Counterfactual Unlearning]` `[Retention]` Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.44693)] · 以逐事实反事实重训练目标实现免梯度遗忘。
 
-- **[When Agents Rewrite Weights]** `[Matched Editors]` `[Behavior Repair]` When Agents Can Rewrite Model Weights (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.44245)] · 四个编辑器在 48 组配对会话中可控制已有行为并修复故障，但新增推理能力证据有限；关闭思考模式几乎恢复既有数学编辑的增益.
+- **[When Agents Rewrite Weights]** `[Matched Editors]` `[Behavior Repair]` When Agents Can Rewrite Model Weights （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.44245)] · 配对实验显示可修复既有行为，但新增推理能力证据有限。
 
-- **[LAW]** `[LAW]` `[Robot Policies]` Can Large Language Models Directly Construct Neural Robot Policies? (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.45610)] · LAW 利用指令和回放直接写入冻结的 ANN/SNN 策略，在 40 项 LIBERO 任务达到 91.60%/94.25%；后续 96.15% 的 ANN 结果含梯度调整.
+- **[LAW]** `[LAW]` `[Robot Policies]` Can Large Language Models Directly Construct Neural Robot Policies? （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.45610)] · LLM 根据任务指令和执行反馈构建冻结的机器人策略。
 
-- **[QwenQPU]** `[Classical Simulation]` `[Compiled Circuit]` QwenQPU: A Large Language Model with an Internal Quantum Processing Unit (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.44012)] [[代码](https://github.com/xi-zhao/QwenQPU)] ![GitHub stars](https://img.shields.io/github/stars/xi-zhao/QwenQPU.svg?logo=github&label=Stars) · 免梯度将经典量子电路模拟器编译进四个 Qwen 层：启用后 48/48 正确，禁用时 4/48；外部 Qiskit 同样全部正确且更快，并非量子硬件.
+- **[QwenQPU]** `[Classical Simulation]` `[Compiled Circuit]` QwenQPU: A Large Language Model with an Internal Quantum Processing Unit （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.44012)] [[代码](https://github.com/xi-zhao/QwenQPU)] ![GitHub stars](https://img.shields.io/github/stars/xi-zhao/QwenQPU.svg?logo=github&label=Stars) · 将经典量子电路模拟器编译进四个 Qwen 层。
 
-- **[Writing Features]** `[Zero-Shot Vision]` `[Feature Calibration]` Writing Features, Struggling to Classify: Inside Zero-Shot Weight-Space Programming (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.41919)] · 无工具、无数据的直接写权重视觉模型落后于监督训练；前层特征虽有作用，却不足以让 LLM 成功校准最终分类头.
+- **[Writing Features]** `[Zero-Shot Vision]` `[Feature Calibration]` Writing Features, Struggling to Classify: Inside Zero-Shot Weight-Space Programming （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.41919)] · 直接写入的特征有用，但最终分类头校准仍较弱。
 
-- **[LoopedWSP]** `[循环 Transformer]` `[算法构造]` Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.41432)] [[代码](https://github.com/mbzuai-oryx/LoopedWSP)] ![GitHub stars](https://img.shields.io/github/stars/mbzuai-oryx/LoopedWSP.svg?logo=github&label=Stars) · 将已知算法的单步计算免梯度编译到循环 Transformer；约 20K 权重在 1,000 个 Maze-Hard 测试迷宫中全部成功，而作者报告的训练基线未成功。算法事先已知。
+- **[LoopedWSP]** `[循环 Transformer]` `[算法构造]` Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.41432)] [[代码](https://github.com/mbzuai-oryx/LoopedWSP)] ![GitHub stars](https://img.shields.io/github/stars/mbzuai-oryx/LoopedWSP.svg?logo=github&label=Stars) · 将已知算法的单步计算编译进循环 Transformer。
 
-- **[WSP4VLA]** `[VLA Transfer]` `[Retention]` WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.41035)] [[代码](https://github.com/DSBA-Lab/WSP4VLA)] ![GitHub stars](https://img.shields.io/github/stars/DSBA-Lab/WSP4VLA.svg?logo=github&label=Stars) · 相机旋转条件下，直接复用数值增量为 58.0%，原模型 59.6%；按任务重运行编辑程序则为 77.7%。共享编辑改善 8 组中的 7 组，但其中 3 组干净任务下降.
+- **[WSP4VLA]** `[VLA Transfer]` `[Retention]` WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.41035)] [[代码](https://github.com/DSBA-Lab/WSP4VLA)] ![GitHub stars](https://img.shields.io/github/stars/DSBA-Lab/WSP4VLA.svg?logo=github&label=Stars) · 区分跨任务复用固定增量与重新执行编辑程序。
 
-- **[Autonomous Detector Discovery]** `[Detector Discovery]` `[Diffusion Models]` An Autonomous Discovery Agent for Detecting Text-to-Image Entity Hallucination in Weight Space (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.43164)] · 七个智能体在三个文生图模型中发现 229 个免训练检测器；使用 200 个有标注实体选择后，冻结检测器在人工评测基准上平均 AUROC 为 0.832.
+- **[Autonomous Detector Discovery]** `[Detector Discovery]` `[Diffusion Models]` An Autonomous Discovery Agent for Detecting Text-to-Image Entity Hallucination in Weight Space （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.43164)] · 从扩散模型权重与激活中发现免训练幻觉检测器。
 
-- **[WSP Unlearning Strength]** `[Unlearning]` `[Edit Strength]` Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.37502)] · 智能体定位 MNIST 人工关联后，完全移除的编辑 46/47 更接近重训练，部分移除仅 14/47；定位正确不代表编辑强度校准正确.
+- **[WSP Unlearning Strength]** `[Unlearning]` `[Edit Strength]` Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.37502)] · 表明定位可编辑权重比校准部分遗忘更容易。
 
-- **[WSP Knowledge Editing]** `[Knowledge Editing]` `[Agent Strategies]` Weight-Space Programming as Knowledge Editing: An Exploratory Study of Agent Strategies (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.36214)] [[代码](https://github.com/aip-hd-research/wsp_for_ke)] ![GitHub stars](https://img.shields.io/github/stars/aip-hd-research/wsp_for_ke.svg?logo=github&label=Stars) · 在 Pythia-14M/GPT-2 XL 上，智能体大多复用已有知识编辑技术而非从权重推导机制；较新颖的编辑构造仅部分可迁移.
+- **[WSP Knowledge Editing]** `[Knowledge Editing]` `[Agent Strategies]` Weight-Space Programming as Knowledge Editing: An Exploratory Study of Agent Strategies （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.36214)] [[代码](https://github.com/aip-hd-research/wsp_for_ke)] ![GitHub stars](https://img.shields.io/github/stars/aip-hd-research/wsp_for_ke.svg?logo=github&label=Stars) · 智能体往往复用已有编辑方法，而非从权重推导机制。
 
-- **[WEAVER]** `[Security Evaluation]` `[Defense Audit]` Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor? (**arXiv 预印本 2026**) [[论文](https://arxiv.org/abs/2612.37432)] · 从安全评估角度研究权重编辑与事后防御；具备防御感知的编辑可能挑战传统去除方法，权重审计智能体可去除其中部分案例；不代表一般新任务学习能力.
+- **[WEAVER]** `[Security Evaluation]` `[Defense Audit]` Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor? （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.37432)] · 评估对抗性权重编辑与事后防御之间的关系。
 
 - **[What Do LLM-Written Weights Add?]** `[实用价值]` `[直接程序基线]` What Do LLM-Written Weights Add?（**OpenReview 预印本 2026（TMLR 审稿中）**）[[论文](https://openreview.net/forum?id=YSli0EYx9X)]
 
@@ -540,15 +540,15 @@
 
 研究知识与行为修改、参数增量复用、对称性以及网络权重表征。
 
-- **[Closed-Form Edit Controls]** `[Behavior Editing]` `[Negative Transfer]` Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.45750)] · 基于激活的解析编辑能改变 Qwen/DeepSeek 行为，但 MMLU 下降 0.8–5.9 个百分点，代码评测未能证实新增技能.
+- **[Closed-Form Edit Controls]** `[Behavior Editing]` `[Negative Transfer]` Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.45750)] · 行为编辑可能损害模型的通用能力。
 
-- **[The Scalpel Edit]** `[Production Ranker]` `[Least-Squares Edit]` The Scalpel Edit: Targeted Weight Editing for LLM Rankers in Tencent Yuanbao Search（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.40698)] · 约束最小二乘编辑 1.32B 搜索排序模型；独立的两周在线 A/B 测试报告质量改善。属于闭式参数修复，不是 LLM 权重程序.
+- **[The Scalpel Edit]** `[Production Ranker]` `[Least-Squares Edit]` The Scalpel Edit: Targeted Weight Editing for LLM Rankers in Tencent Yuanbao Search （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.40698)] · 通过解析式编辑改善已部署的搜索排序模型。
 
-- **[LoopEdit]** `[Loop Repair]` `[Optimization]` LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.48787)] · 优化式编辑在 Qwen 变体中减少约 79.5%–90.7% 的诊断推理循环；不是由 LLM 编写的纯免梯度 WSP.
+- **[LoopEdit]** `[Loop Repair]` `[Optimization]` LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.48787)] · 基于优化的单 token 编辑可打破重复推理循环。
 
-- **[Cross-Species Aging WSP]** `[Single-Cell Transfer]` `[Preservation]` Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.41682)] · 在 scGPT/Geneformer 上测试监督式解析对齐和读出编辑；严格保护原始人类性能时，跨物种收益微弱或为负，且并未评估 LLM 编辑智能体.
+- **[Cross-Species Aging WSP]** `[Single-Cell Transfer]` `[Preservation]` Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.41682)] · 解析式对齐在跨物种收益与源物种性能保持之间存在权衡。
 
-- **[WSP for Super-Resolution]** `[Program-Guided Adaptation]` `[Gradient Fine-Tuning]` Weight-Space Programming for Super-Resolution under Unknown Imaging Degradations（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.44284)] [[代码](https://github.com/lizhuangzi/WSPSR)] ![GitHub stars](https://img.shields.io/github/stars/lizhuangzi/WSPSR.svg?logo=github&label=Stars) · 智能体编写退化诊断及适应程序，但 26 个有效会话全部使用梯度微调所有层。属于程序引导的混合适应，而非纯免梯度写权重.
+- **[WSP for Super-Resolution]** `[Program-Guided Adaptation]` `[Gradient Fine-Tuning]` Weight-Space Programming for Super-Resolution under Unknown Imaging Degradations （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.44284)] [[代码](https://github.com/lizhuangzi/WSPSR)] ![GitHub stars](https://img.shields.io/github/stars/lizhuangzi/WSPSR.svg?logo=github&label=Stars) · 程序引导适应，但论文报告的编辑均使用梯度微调。
 
 - **[Handcrafted Backdoors]** `[手工权重编辑]` `[安全]` Handcrafted Backdoors in Deep Neural Networks（**NeurIPS 2022（Oral）**）[[论文](https://arxiv.org/abs/2106.04690)]
 

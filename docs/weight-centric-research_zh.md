@@ -54,7 +54,7 @@
 
 *不运行原任务，仅靠参数能读出模型的哪些性质？*
 
-- **[3D Localization from NeRF Weights]** `[3D Weight Reading]` `[NeRF]` Weight-Space 3D Object Localization on Real-World NeRFs（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.49149)] · 通过学习型权重读取器直接从 12,491 个三平面 NeRF 预测 3D 包围盒而无需渲染；2,514 个测试场景平均 3D IoU 为 0.301.
+- **[3D Localization from NeRF Weights]** `[3D Weight Reading]` `[NeRF]` Weight-Space 3D Object Localization on Real-World NeRFs （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.49149)] · 无需渲染，直接从 NeRF 权重预测 3D 物体位置。
 
 - **[LoRAcles: Self-Supervised Weight-Space Interpretability at Scale](https://neurips.cc/virtual/2026/poster/154334)**（NeurIPS 2026（Oral））。**核心思路：**训练语言模型以 LoRA 权重为输入并用自然语言回答相关问题，监督信号来自在少量预训练文档上拟合的 LoRA；摘要报告其在 Qwen-3-14B 与 Llama-3.3-70B 上取得 AuditBench 最优结果。 **对未来权重编程的启发：**可检验能否用训练得到的权重读取器独立核查大模型写出的编辑；作者指出其会产生幻觉且只能读出最显著的变化，因此结论仍需行为层面的确认。
 
@@ -101,9 +101,9 @@
 
 *能否把网络作为可生成的对象，而不是每个任务都重新优化？*
 
-- **[LoRA Generation Audit]** `[LoRA Generation]` `[OOD Transfer]` LoRA Parameter Generation: What Works and What Comes Next（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.32552)] · 五种 LoRA 生成器与五项基线显示已见任务上效果尚可，但未见任务泛化受限；属于学习型生成器而非可执行权重编程.
+- **[LoRA Generation Audit]** `[LoRA Generation]` `[OOD Transfer]` LoRA Parameter Generation: What Works and What Comes Next （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.32552)] · 已见任务上的适应效果难以稳定泛化到未见任务。
 
-- **[ParaGen-Bench]** `[Parameter Generation]` `[Benchmark]` ParaGen-Bench: A Benchmark for Neural Network Parameter Generation（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.31592)] · 在 44,000 个检查点、41 种架构和 29 个数据集上比较 11 种学习型权重生成器；复杂目标和 LoRA 参数生成仍具挑战.
+- **[ParaGen-Bench]** `[Parameter Generation]` `[Benchmark]` ParaGen-Bench: A Benchmark for Neural Network Parameter Generation （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.31592)] [[代码](https://github.com/ResurrectionV/ParaGen-Bench)] ![GitHub stars](https://img.shields.io/github/stars/ResurrectionV/ParaGen-Bench.svg?logo=github&label=Stars) · 在 41 种架构、29 个数据集上评测学习型参数生成器。
 
 - **[Generative Modeling of Weights: Generalization or Memorization?](https://arxiv.org/abs/2506.07998)**（CVPR 2026）。**核心思路：**审计 Hyper-Representations、G.pt、HyperDiffusion 与 p-diff，发现其生成结果多为训练检查点的复制或简单插值，且不优于加噪或集成基线。 **对未来权重编程的启发：**在宣称生成权重具有新颖性之前，应报告与最近检查点的距离，并对比加噪和平均基线；该审计仅覆盖四种较早的小网络方法。 [[项目主页](https://boyazeng.github.io/weight_memorization)] [[代码](https://github.com/boyazeng/weight_memorization)] ![GitHub stars](https://img.shields.io/github/stars/boyazeng/weight_memorization.svg?logo=github&label=Stars)
 
@@ -199,9 +199,9 @@
 
 *程序究竟该改哪些参数、方向或子网络？*
 
-- **[Sparse Importance vs Decomposition]** `[Interpretability]` `[Routing Check]` Sparse Importance Is Not a Sparse Decomposition: A Routing-Consistency Check for Parameter Decomposition（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.00458)] · 表明稀疏重要性分数不等同于机制已被稀疏分解；通过跨层读取、写入的路由一致性检验增强参数解释.
+- **[Sparse Importance vs Decomposition]** `[Interpretability]` `[Routing Check]` Sparse Importance Is Not a Sparse Decomposition: A Routing-Consistency Check for Parameter Decomposition （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.00458)] · 稀疏重要性分数并不必然对应稀疏机制。
 
-- **[Sparse Editability Theory]** `[Sparse Edit Theory]` `[Reparameterization]` How Programmable Is a Neural Network? A Theory of Sparse Weight Editing（**arXiv 预印本 2026**）[[论文](https://arxiv.org/abs/2612.41978)] · 推导出功能等价的模型也可能具有不同的稀疏可编辑性；Qwen2.5-0.5B 的实验揭示保留原能力与可编辑范围的权衡.
+- **[Sparse Editability Theory]** `[Sparse Edit Theory]` `[Reparameterization]` How Programmable Is a Neural Network? A Theory of Sparse Weight Editing （**arXiv 预印本 2026**） [[论文](https://arxiv.org/abs/2612.41978)] · 从理论上刻画重参数化如何改变稀疏权重可编辑性。
 
 - **[LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685)**（ICLR 2022）。**核心思路：**冻结预训练权重，将任务更新表示为两个低秩矩阵之积进行学习，并可合并回宿主模型。 **对未来权重编程的启发：**为生成或手写的更新提供紧凑且可合并的目标格式；有效编辑是否低秩仍需按任务检验。 [[代码](https://github.com/microsoft/LoRA)] ![GitHub stars](https://img.shields.io/github/stars/microsoft/LoRA.svg?logo=github&label=Stars)
 

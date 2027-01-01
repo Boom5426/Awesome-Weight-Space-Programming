@@ -54,7 +54,7 @@
 
 *Can model properties be inferred from parameters without running the model on the original task?*
 
-- **[3D Localization from NeRF Weights]** `[3D Weight Reading]` `[NeRF]` Weight-Space 3D Object Localization on Real-World NeRFs (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.49149)] · A learned weight reader predicts 3D boxes from 12,491 triplane NeRFs without rendering. On 2,514 test scenes the mean 3D IoU is 0.301.
+- **[3D Localization from NeRF Weights]** `[3D Weight Reading]` `[NeRF]` Weight-Space 3D Object Localization on Real-World NeRFs (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.49149)] · Predicts 3D object locations directly from NeRF weights without rendering.
 
 - **[LoRAcles: Self-Supervised Weight-Space Interpretability at Scale](https://neurips.cc/virtual/2026/poster/154334)** (NeurIPS 2026 (Oral)). **Weight-centric idea:** Trains language models to take LoRA weights as input and answer natural-language questions about them, with self-supervision from LoRAs fitted to small sets of pretraining documents; the abstract reports state-of-the-art AuditBench results on Qwen-3-14B and Llama-3.3-70B. **Potential WSP inspiration:** Test a trained weight reader as an independent check on LLM-written edits; the authors report hallucinations and that only the most salient changes are recovered, so its answers need behavioral confirmation.
 
@@ -101,9 +101,9 @@
 
 *Can networks be generated as objects rather than optimized afresh for every task?*
 
-- **[LoRA Generation Audit]** `[LoRA Generation]` `[OOD Transfer]` LoRA Parameter Generation: What Works and What Comes Next (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.32552)] · Five LoRA generators and five baselines show good seen-task adaptation but limited generalization to new tasks; learned generator, not executable weight programming.
+- **[LoRA Generation Audit]** `[LoRA Generation]` `[OOD Transfer]` LoRA Parameter Generation: What Works and What Comes Next (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.32552)] · Seen-task adaptation does not reliably generalize to unseen tasks.
 
-- **[ParaGen-Bench]** `[Parameter Generation]` `[Benchmark]` ParaGen-Bench: A Benchmark for Neural Network Parameter Generation (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.31592)] · Compares 11 learned weight generators on 44,000 checkpoints across 41 architectures and 29 datasets; target complexity and generated LoRA adapters remain difficult.
+- **[ParaGen-Bench]** `[Parameter Generation]` `[Benchmark]` ParaGen-Bench: A Benchmark for Neural Network Parameter Generation (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.31592)] [[code](https://github.com/ResurrectionV/ParaGen-Bench)] ![GitHub stars](https://img.shields.io/github/stars/ResurrectionV/ParaGen-Bench.svg?logo=github&label=Stars) · Benchmarks learned parameter generators across 41 architectures and 29 datasets.
 
 - **[Generative Modeling of Weights: Generalization or Memorization?](https://arxiv.org/abs/2506.07998)** (CVPR 2026). **Weight-centric idea:** Audits Hyper-Representations, G.pt, HyperDiffusion and p-diff, and finds that they mostly produce replicas or simple interpolations of training checkpoints and do not beat noise-added or ensembled baselines. **Potential WSP inspiration:** Require nearest-checkpoint distance and noise or averaging baselines before calling generated weights novel; the audit covers four earlier methods on small networks. [[project](https://boyazeng.github.io/weight_memorization)] [[code](https://github.com/boyazeng/weight_memorization)] ![GitHub stars](https://img.shields.io/github/stars/boyazeng/weight_memorization.svg?logo=github&label=Stars)
 
@@ -199,9 +199,9 @@
 
 *Which coordinates, directions, or subnetworks should a program modify?*
 
-- **[Sparse Importance vs Decomposition]** `[Interpretability]` `[Routing Check]` Sparse Importance Is Not a Sparse Decomposition: A Routing-Consistency Check for Parameter Decomposition (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.00458)] · Shows sparse importance scores need not identify isolated sparse mechanisms; routing consistency tests parameter subcomponents' cross-layer reads and writes.
+- **[Sparse Importance vs Decomposition]** `[Interpretability]` `[Routing Check]` Sparse Importance Is Not a Sparse Decomposition: A Routing-Consistency Check for Parameter Decomposition (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.00458)] · Sparse importance scores do not necessarily isolate sparse mechanisms.
 
-- **[Sparse Editability Theory]** `[Sparse Edit Theory]` `[Reparameterization]` How Programmable Is a Neural Network? A Theory of Sparse Weight Editing (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.41978)] · Derives bounds showing functionally equivalent networks may differ in sparse editability. Qwen2.5-0.5B results reveal a preservation-versus-editability trade-off.
+- **[Sparse Editability Theory]** `[Sparse Edit Theory]` `[Reparameterization]` How Programmable Is a Neural Network? A Theory of Sparse Weight Editing (**arXiv preprint 2026**) [[paper](https://arxiv.org/abs/2612.41978)] · Formalizes how reparameterization changes sparse weight editability.
 
 - **[LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685)** (ICLR 2022). **Weight-centric idea:** Freezes pretrained weights and learns the task update as a product of two low-rank matrices that can be merged into the host. **Potential WSP inspiration:** Provides a compact, mergeable target format for generated or hand-written updates; whether a useful edit is low-rank should be tested per task. [[code](https://github.com/microsoft/LoRA)] ![GitHub stars](https://img.shields.io/github/stars/microsoft/LoRA.svg?logo=github&label=Stars)
 
