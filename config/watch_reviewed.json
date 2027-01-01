@@ -146,7 +146,7 @@
       "id": "2611.11177",
       "reviewed_at": "2026-12-22",
       "decision": "deferred",
-      "reason": "Extends Neural Thickets to merging and is marked as accepted at ICLR 2027; reconsider when the proceedings version is available."
+      "reason": "Neural Thickets follow-up to merging, previously described as ICLR 2027 accepted. Official proceedings acceptance has not been verified; retain as deferred pending authoritative confirmation."
     },
     {
       "source": "arxiv",
